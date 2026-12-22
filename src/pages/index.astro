@@ -1,141 +1,163 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { mindenIras, kisKep, olvasasiIdo } from '../data/irasok';
+import IrasSor from '../components/IrasSor.astro';
+import Dijak from '../components/Dijak.astro';
+import { mindenIras, kotetIrasai, irasMeta, temaLista } from '../data/irasok';
+import { kotetek } from '../data/kotetek';
+
 const irasok = await mindenIras();
-const ajanlott = irasok.filter((i) => i.data.valogatas);
-const kepes = ajanlott.filter((i) => i.data.kepek.length);
-const valogatas = (kepes.length >= 6 ? kepes : ajanlott).slice(0, 6);
+const [elso, ...tobbi] = irasok.slice(0, 5);
+// Az ajánlott írás első bekezdése, markdown-jelek nélkül.
+const kezdet = (elso.body ?? '').split(/\n\s*\n/).map((b) => b.trim()).find((b) => b && !/^[#>*\-_]+(\s|$)/.test(b))?.replace(/[*_\\]/g, '');
+const temak = temaLista(irasok);
+const kiemelt = ['pacsirta-a-diofan', 'tapicskolo', 'napijegy-a-holtagra', 'csendelet-tigrissel', 'bumerang', 'a-ket-lenkey'];
+const polc = kotetek.filter((k) => kiemelt.includes(k.id));
+const velemenyek = [
+  ['Felváltva olvassuk édesanyámmal. Szívig hatol, emlékeket idéz… megható', 'Evelin'],
+  ['Csodálatos a könyv, most fejeztem be, béke, szépség, szeretet. Csoda. Köszönöm!', 'Luca'],
+  ['Remekmű!', 'József'],
+  ['Lélekápoló!', 'Andrea'],
+];
 ---
 
-<Layout title="Kezdőlap" description="T. Ágoston László író, újságíró (1942-2017) hivatalos weboldala.">
-  <!-- Hero Section -->
-  <section
-    class="relative min-h-[100vh] md:min-h-[100vh] flex items-center justify-center bg-cover bg-center bg-fixed"
-    style="background-image: url('/images/hero-bg.jpg');"
-  >
-    <div class="relative z-10 text-center text-white px-5 max-w-[620px]">
-      <h1 class="text-4xl md:text-[3.2rem] font-bold leading-tight mb-4 drop-shadow-lg">
-        T. Ágoston László<br />
-        <span class="font-normal text-2xl md:text-3xl">író, újságíró</span>
-      </h1>
-      <p class="text-2xl md:text-3xl font-bold mb-8 drop-shadow-lg">(1942–2017)</p>
-      <a
-        href="/irasok"
-        class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 hover:bg-white/25 text-white font-semibold px-10 py-4 rounded-full text-lg transition-all shadow-lg hover:shadow-xl hover:scale-105"
-      >
-        Írások olvasása
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-        </svg>
-      </a>
-    </div>
-  </section>
-
-  <!-- Profán ima idézet -->
-  <section class="bg-bg-alt py-16 md:py-24">
-    <div class="max-w-[1000px] mx-auto px-5 grid md:grid-cols-[250px_1fr] gap-10 items-center">
-      <div class="flex justify-center">
-        <img
-          src="/images/Tagyostonlaszlo.jpg"
-          alt="T. Ágoston László"
-          class="w-[250px] rounded-lg object-cover shadow-lg"
-        />
-      </div>
-      <div>
-        <blockquote class="text-lg md:text-xl leading-relaxed text-text italic mb-6">
-          <p class="mb-4">
-            "És szólt az Úr, ujját levéve számról; mit láttál, most elmondhatod. Adott hozzá szót, ceruzát is, és maga
-            nézte át a kéziratot. És adott hű társat, aki segít, rendelt mellém jó barátokat. Kertet, madárdalt, szép
-            virágot, asztalomra kenyeret ─ no nem halomra, csak a mindennapit.
-          </p>
-          <p class="mb-4">
-            Majd jött a kór, a fájdalom, testembe kín hasít. Uram, kímélj meg tőle ─ kértem Őt, de nem hallotta óhajom.
-            Legyen hát meg az akarat, tégy szándékod szerint. A harcot lásd, én feladom, kezedbe adom sorsomat, s nem
-            kérek már mást, Uram. Csak egyet adj meg még nekem, mit senki más nem adhat; taníts meg úgy, ahogy csak Te
-            tudsz. Taníts, Uram, megbocsátani!"
-          </p>
-        </blockquote>
-        <p class="text-text-muted text-sm">
-          (T. Ágoston László: Profán ima – <em>részlet</em>)
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Válogatás az írásokból -->
-  <section class="py-16 md:py-24">
-    <div class="max-w-[1240px] mx-auto px-5">
-      <h2 class="mb-3"><span class="block text-2xl md:text-[1.8rem] font-bold">Ezekkel érdemes kezdeni</span></h2>
-      <p class="text-lg text-text-light mb-10 max-w-[62ch]">
-        A honlapon {irasok.length} írás olvasható. Válogathat <a href="/irasok" class="hivatkozas">téma és évjárat</a> szerint, vagy végigolvashat egy-egy <a href="/konyvek" class="hivatkozas">kötetet</a>.
+<Layout title="Kezdőlap" description="T. Ágoston László író, újságíró (1942-2017) hivatalos weboldala." kep="/images/hero-bg.jpg">
+  <section class="hos">
+    <img
+      class="hos-kep leul"
+      src="/images/tenger-hero.webp"
+      srcset="/images/tenger-hero-1200.webp 1200w, /images/tenger-hero.webp 2000w"
+      sizes="(width < 768px) 1267px, max(1344px, 100vw)"
+      width="2000"
+      height="1200"
+      alt="Naplemente a tengerparton, a vízparton két sétáló alakkal"
+      fetchpriority="high"
+    />
+    <div class="hos-szoveg keret">
+      <h1 class="fel fel-1 whitespace-nowrap">T. Ágoston László</h1>
+      <p class="fel fel-2 mt-2 text-[1.375rem] md:text-[1.75rem] text-[#e3e9ec]">író, újságíró (1942–2017)</p>
+      <span class="napvonal huz mt-5 md:mt-7"></span>
+      <p class="fel fel-3 mt-5 md:mt-7 max-w-[610px] text-[1.1875rem] md:text-[1.3125rem]">
+        A honlapon {irasok.length} írása olvasható: novellák, elbeszélések, szatírák, mesék és A két Lenkey című történelmi regény.
       </p>
-      <div class="grid md:grid-cols-2 gap-x-10 gap-y-10">
-        {valogatas.map((i) => (
-          <a href={`/irasok/${i.id}`} class="iras-sor group">
-            <span class="iras-kep">{i.data.kepek[0] && <img src={kisKep(i.data.kepek[0].fajl)} alt="" width="480" height="320" loading="lazy" decoding="async" />}</span>
-            <span class="block min-w-0">
-              <span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
-              <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
-              <span class="block mt-2 leading-relaxed text-text-light">{i.data.ajanlo}</span>
-            </span>
+      <div class="hos-gombok fel fel-4">
+        <a href="/irasok" class="gomb">Írások olvasása</a>
+        <a href="/konyvek" class="gomb gomb-feher">Kötetek</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kodos py-12 md:py-14">
+    <div class="keret">
+      <h2>Válogasson téma szerint</h2>
+      <p class="mt-2.5 max-w-[640px] md:text-xl">Falu, család, rendszerváltás, állatok: minden íráshoz témákat rendeltünk, így könnyű rátalálni arra, ami Önt érdekli.</p>
+      <div class="temak mt-[26px]">
+        {temak.slice(0, 12).map(([t, db], i) => (
+          <a href={`/irasok?tema=${encodeURIComponent(t)}`} class:list={['tema md:text-lg', i > 7 && 'max-md:hidden']}>{t}<span class="tema-db">{db}</span></a>
+        ))}
+      </div>
+      <p class="mt-[22px]"><a href="/irasok" class="font-semibold">Mind a {temak.length} téma és a többi szűrő</a></p>
+    </div>
+  </section>
+
+  <section class="sav">
+    <div class="keret">
+      <h2>Ezekkel érdemes kezdeni</h2>
+      <p class="mt-2.5 max-w-[700px] md:text-xl">
+        A honlapon {irasok.length} írás olvasható. Válogathat <a href="/irasok">téma és évjárat</a> szerint, vagy végigolvashat egy-egy <a href="/konyvek">kötetet</a>.
+      </p>
+      <div class="mt-8 grid lg:grid-cols-2 gap-x-14 gap-y-8">
+        <a href={`/irasok/${elso.id}`} class="csempe kodos flex! flex-col justify-between p-7 md:p-10 rounded-[3px]">
+          <div>
+            <p class="text-[1.0625rem] text-halvany">{irasMeta(elso.data)}</p>
+            <h3 class="sor-cim mt-2.5 text-[2rem]! md:text-[2.75rem]! leading-[1.15]!">{elso.data.title}</h3>
+            <p class="mt-[18px] text-[1.1875rem] md:text-[1.375rem] leading-[1.55]">{elso.data.ajanlo}</p>
+            {kezdet && (
+              <>
+                <p class="adat mt-[26px] pt-[22px] border-t border-vonal-sotet">Így kezdődik</p>
+                <p class="mt-1.5 italic md:text-[1.1875rem]">{kezdet}</p>
+              </>
+            )}
+          </div>
+          <span class="mt-7 text-[1.1875rem] font-semibold text-kek">Elolvasom</span>
+        </a>
+        <ul class="sorok border-t border-vonal">
+          {tobbi.map((i, n) => <li class:list={[n > 2 && 'max-md:hidden']}><IrasSor iras={i} /></li>)}
+        </ul>
+      </div>
+      <div class="gombsor gombsor-telj mt-9"><a href="/irasok" class="gomb">Mind a {irasok.length} írás</a></div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-20 bg-mely">
+    <div class="keret flex flex-wrap items-center gap-x-[72px] gap-y-8">
+      <figure class="flex-none w-[180px] md:w-[260px]">
+        <img src="/images/Tagyostonlaszlo.jpg" width="612" height="816" alt="T. Ágoston László a kertjében" loading="lazy" decoding="async" class="w-full h-auto rounded-[3px]" />
+        <figcaption class="mt-2.5 text-base text-mely-szoveg">T. Ágoston László</figcaption>
+      </figure>
+      <div class="flex-[1_1_300px] md:flex-[1_1_420px] max-w-[760px]">
+        <blockquote class="space-y-[18px] italic text-[1.1875rem] md:text-[1.3125rem] leading-[1.7] text-[#eef2f4]">
+          <p>"És szólt az Úr, ujját levéve számról; mit láttál, most elmondhatod. Adott hozzá szót, ceruzát is, és maga nézte át a kéziratot. És adott hű társat, aki segít, rendelt mellém jó barátokat. Kertet, madárdalt, szép virágot, asztalomra kenyeret ─ no nem halomra, csak a mindennapit.</p>
+          <p>Majd jött a kór, a fájdalom, testembe kín hasít. Uram, kímélj meg tőle ─ kértem Őt, de nem hallotta óhajom. Legyen hát meg az akarat, tégy szándékod szerint. A harcot lásd, én feladom, kezedbe adom sorsomat, s nem kérek már mást, Uram. Csak egyet adj meg még nekem, mit senki más nem adhat; taníts meg úgy, ahogy csak Te tudsz. Taníts, Uram, megbocsátani!"</p>
+        </blockquote>
+        <p class="mt-[18px] text-base text-mely-szoveg">(T. Ágoston László: Profán ima – részlet)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sav">
+    <div class="keret flex flex-wrap items-center gap-x-[72px] gap-y-9">
+      <a href="/konyvek/hazatert-liliomok" class="csempe mx-auto w-[220px] md:w-[330px]">
+        <img src="/images/hazatertliliomok.jpg" width="580" height="750" alt="Hazatért liliomok könyvborító" loading="lazy" decoding="async" class="fedel shadow-none! w-full h-auto rounded-[3px]" />
+      </a>
+      <div class="flex-[1_1_300px] md:flex-[1_1_420px]">
+        <h2>T. Ágoston László: Hazatért liliomok</h2>
+        <p class="mt-[18px] md:text-xl">
+          Az író 2017. július 13-án elhunyt, de írásai tovább élnek. 2017. október 14-én, T. Ágoston László születésének 75. évfordulóján jelent meg <strong>"Hazatért liliomok"</strong> című novelláskötete, amely termékeny írói pályájának legsikeresebb alkotásait tartalmazza.
+        </p>
+        <blockquote class="mt-7">
+          <p class="italic text-xl md:text-2xl leading-normal md:leading-normal text-tinta">"Valahogy mindig áhitat kerít hatalmába, ha olvasom. Bizony több dolgot is megkönnyeztem benne. Köszönöm az élményt és hogy olvashatom!"</p>
+          <p class="mt-2 text-halvany">(Enikő)</p>
+        </blockquote>
+        <div class="mt-6 grid md:grid-cols-2 gap-x-10 gap-y-3.5">
+          {velemenyek.map(([szoveg, nev]) => <p><span class="italic">"{szoveg}"</span> <span class="text-halvany">({nev})</span></p>)}
+        </div>
+        <div class="gombsor gombsor-telj mt-8">
+          <a href="/konyvek/hazatert-liliomok" class="gomb">A kötet {kotetIrasai(irasok, 'hazatert-liliomok').length} írása</a>
+          <a href="/kapcsolat" class="gomb gomb-sotet">Érdeklődöm a könyvről</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kodos py-14 md:py-20">
+    <div class="keret">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
+        <h2>Kötetek</h2>
+        <a href="/konyvek" class="text-[1.1875rem] font-semibold">Mind a {kotetek.length} kötet</a>
+      </div>
+      <p class="mt-2.5 max-w-[700px] md:text-xl">A kötetekben az írások abban a sorrendben olvashatók, ahogyan a szerző összeállította őket.</p>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-5 lg:gap-x-7 gap-y-8">
+        {polc.map((k, i) => (
+          <a href={k.mu ? `/irasok/${k.mu}` : `/konyvek/${k.id}`} class:list={['csempe', i > 3 && 'max-md:hidden']}>
+            <span class="flex items-end justify-center h-[200px] md:h-[250px]"><img src={k.borito} alt={`${k.cim} – borító`} loading="lazy" decoding="async" class="fedel max-w-full max-h-full" /></span>
+            <h3 class="sor-cim mt-4 text-[1.1875rem]!">{k.cim}</h3>
+            <p class="adat">{k.tipus}, {k.ev}</p>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- Hazatért liliomok -->
-  <section class="bg-bg-alt py-16 md:py-24">
-    <div class="max-w-[1240px] mx-auto px-5 grid md:grid-cols-[300px_1fr] gap-12 items-start">
-      <div class="flex justify-center">
-        <img
-          src="/images/hazatertliliomok.jpg"
-          alt="Hazatért liliomok könyvborító"
-          class="w-[250px] shadow-lg rounded"
-        />
-      </div>
-      <div>
-        <h2 class="text-2xl md:text-[1.8rem] font-bold text-text mb-4">T. Ágoston László: Hazatért liliomok</h2>
-        <p class="text-text leading-relaxed mb-6">
-          Az író 2017. július 13-án elhunyt, de írásai tovább élnek. 2017. október 14-én, T. Ágoston László
-          születésének 75. évfordulóján jelent meg <strong>"Hazatért liliomok"</strong> című novelláskötete, amely
-          termékeny írói pályájának legsikeresebb alkotásait tartalmazza.
-        </p>
-        <div class="space-y-3 text-text-light italic">
-          <p>"Felváltva olvassuk édesanyámmal. Szívig hatol, emlékeket idéz… megható" <em class="not-italic text-text-muted">(Evelin)</em></p>
-          <p>"Remekmű!" <em class="not-italic text-text-muted">(József)</em></p>
-          <p>"Lélekápoló!" <em class="not-italic text-text-muted">(Andrea)</em></p>
-          <p>"Valahogy mindig áhitat kerít hatalmába, ha olvasom. Bizony több dolgot is megkönnyeztem benne. Köszönöm az élményt és hogy olvashatom!" <em class="not-italic text-text-muted">(Enikő)</em></p>
-          <p>"Csodálatos a könyv, most fejeztem be, béke, szépség, szeretet. Csoda. Köszönöm!" <em class="not-italic text-text-muted">(Luca)</em></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Díjak -->
-  <section
-    id="dijak"
-    class="relative min-h-[500px] flex items-center bg-cover bg-center bg-fixed"
-    style="background-image: url('/images/hero-bg.jpg');"
-  >
-    <div class="absolute inset-0 bg-black/70"></div>
-    <div class="relative z-10 max-w-[1240px] mx-auto px-5 py-16 grid md:grid-cols-[1fr_1fr] gap-12 items-center w-full">
-      <div>
-        <img src="/images/dij1.jpg" alt="T. Ágoston László díjai" class="w-full rounded shadow-lg" />
-      </div>
-      <div class="text-white">
-        <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center">T. Ágoston László díjai</h2>
-        <ul class="text-lg md:text-xl space-y-2">
-          <li>Krúdy Emlékérem (1989)</li>
-          <li>a Szabad Magyar Újságírók Szövetsége /Washington/ dicsérő oklevele (1999)</li>
-          <li>Országos Milleniumi Pályázat – különdíj (2000)</li>
-          <li>Díj a Magyar Rádió irodalmi pályázatán (2002)</li>
-          <li>Fehér Mária alkotói díj (2005)</li>
-          <li>Lenkey – plakett (2013)</li>
-          <li>Bólya Péter alkotói díj (2015)</li>
-          <li>Litera-Túra életműdíj (2017 – posztumusz)</li>
-        </ul>
-      </div>
-    </div>
+  <section id="dijak" class="sav">
+    <div class="keret"><Dijak /></div>
   </section>
 </Layout>
+
+<style>
+  .hos-gombok { display: flex; gap: 10px; margin-top: 28px; }
+  .hos-gombok .gomb { flex: 1 1 0; min-width: 0; padding-inline: 10px; font-size: 1.0625rem; }
+  @media (width >= 768px) {
+    .hos-gombok { gap: 14px; margin-top: 36px; }
+    .hos-gombok .gomb { flex: none; width: 240px; font-size: 1.125rem; }
+  }
+</style>

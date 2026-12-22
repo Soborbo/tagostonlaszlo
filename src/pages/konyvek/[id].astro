@@ -1,7 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Borito from '../../components/Borito.astro';
-import { mindenIras, kotetIrasai, olvasasiIdo } from '../../data/irasok';
+import IrasSor from '../../components/IrasSor.astro';
+import { mindenIras, kotetIrasai } from '../../data/irasok';
 import { kotetek } from '../../data/kotetek';
 
 export async function getStaticPaths() {
@@ -14,24 +15,21 @@ export async function getStaticPaths() {
 const { kotet, irasok } = Astro.props;
 ---
 
-<Layout title={kotet.cim} description={`${kotet.cim} (${kotet.ev}), ${kotet.tipus}: ${irasok.length} írás a szerző sorrendjében.`}>
-  <section class="max-w-[1240px] mx-auto px-5 py-10 md:py-14 md:grid md:grid-cols-[260px_1fr] md:gap-14 items-start">
-    <div class="max-w-[200px] md:max-w-none mb-8 md:mb-0 md:sticky md:top-[100px]"><Borito kotet={kotet} /></div>
-    <div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-2">{kotet.cim}</h1>
-      <p class="text-text-muted text-lg mb-8">{kotet.tipus}, {kotet.ev}</p>
-      <ol class="kotet-lista">
-        {irasok.map((i) => (
-          <li>
-            <a href={`/irasok/${i.id}`} class="group block py-4">
-              <span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
-              <span class="block text-text-light mt-1">{i.data.ajanlo}</span>
-              <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
-            </a>
-          </li>
-        ))}
+<Layout title={kotet.cim} description={`${kotet.cim} (${kotet.ev}), ${kotet.tipus}: ${irasok.length} írás a szerző sorrendjében.`} kep={kotet.borito}>
+  <section class="oldal keret md:grid md:grid-cols-[minmax(200px,300px)_1fr] gap-x-10 lg:gap-x-[72px] items-start">
+    <div class="max-w-[200px] md:max-w-none mb-8 md:mb-0"><Borito kotet={kotet} nagy /></div>
+    <div class="min-w-0">
+      <p class="text-[1.0625rem]"><a href="/konyvek">Könyvek</a></p>
+      <h1 class="mt-2.5 md:text-[3.375rem]">{kotet.cim}</h1>
+      <p class="mt-3 md:text-xl text-halvany">{kotet.tipus}, {kotet.ev}, {irasok.length} írás a szerző sorrendjében</p>
+      <div class="gombsor gombsor-telj mt-[26px]">
+        <a href={`/irasok/${irasok[0].id}`} class="gomb">Olvasás az elejétől</a>
+        {kotet.rendelheto && <a href="/kapcsolat" class="gomb gomb-sotet">Érdeklődöm a könyvről</a>}
+      </div>
+      {kotet.rendelheto && <p class="adat mt-3">A könyv nyomtatva is kapható.</p>}
+      <ol class="sorok mt-10 border-t-2 border-tinta">
+        {irasok.map((i, n) => <li><IrasSor iras={i} szam={n + 1} cimszint="h2" /></li>)}
       </ol>
-      {kotet.rendelheto && <p class="mt-8">A könyv nyomtatva is kapható, a <a href="/kapcsolat" class="hivatkozas">Kapcsolat</a> oldalon érdeklődhet.</p>}
     </div>
   </section>
 </Layout>

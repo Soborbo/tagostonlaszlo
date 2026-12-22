@@ -12,6 +12,14 @@ export function evSzoveg(d: Iras['data']) {
   if (!d.ev) return '';
   return d.evPontos ? `${d.ev}` : `${d.ev} vagy korábban`;
 }
+export const irasMeta = (d: Iras['data'], olvasas = false) =>
+  [d.mufaj, evSzoveg(d), olvasasiIdo(d.szavak) + (olvasas ? ' olvasás' : '')].filter(Boolean).join(', ');
+/** A témák, a leggyakoribb elöl. */
+export function temaLista(l: Iras[]) {
+  const db = new Map<string, number>();
+  for (const t of l.flatMap((i) => i.data.temak)) db.set(t, (db.get(t) ?? 0) + 1);
+  return [...db].sort((a, b) => b[1] - a[1] || abc.compare(a[0], b[0]));
+}
 const abc = new Intl.Collator('hu');
 export async function mindenIras() {
   const l = await getCollection('irasok');

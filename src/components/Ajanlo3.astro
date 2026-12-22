@@ -1,0 +1,15 @@
+---
+import IrasSor from './IrasSor.astro';
+import { mindenIras } from '../data/irasok';
+interface Props { cim: string }
+const irasok = (await mindenIras()).slice(1, 4);
+---
+
+<section class="kodos pt-14 md:pt-16 pb-16 md:pb-[72px]">
+  <div class="keret">
+    <h2 class="text-[1.625rem]! md:text-3xl!">{Astro.props.cim}</h2>
+    <div class="mt-[18px] grid md:grid-cols-3 gap-x-12 border-t border-vonal-sotet">
+      {irasok.map((i) => <IrasSor iras={i} />)}
+    </div>
+  </div>
+</section>

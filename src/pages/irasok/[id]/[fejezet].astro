@@ -1,6 +1,8 @@
 ---
 import { getCollection, getEntry, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
+import Betumeret from '../../../components/Betumeret.astro';
+import { olvasasiIdo } from '../../../data/irasok';
 
 export async function getStaticPaths() {
   const mind = (await getCollection('fejezetek')).sort((a, b) => a.data.sorrend - b.data.sorrend);
@@ -19,13 +21,17 @@ const { Content } = await render(f);
 ---
 
 <Layout title={`${f.data.title} – ${mu.data.title}`} description={`${mu.data.title}, ${hanyadik}. fejezet a ${osszes}-ből.`}>
-  <article class="max-w-[760px] mx-auto px-5 py-10 md:py-14">
-    <p class="mb-2"><a href={`/irasok/${mu.id}`} class="hivatkozas">{mu.data.title}</a> <span class="text-text-muted">{hanyadik}. fejezet, összesen {osszes}</span></p>
-    <h1 class="text-3xl md:text-4xl font-bold mb-8">{f.data.title}</h1>
-    <div class="olvaso"><Content /></div>
+  <article class="oldal hasab">
+    <p class="text-[1.0625rem]"><a href={`/irasok/${mu.id}`}>{mu.data.title}</a><span class="text-halvany">, {hanyadik}. fejezet, összesen {osszes}</span></p>
+    <div class="mt-3 h-1.5 rounded-[3px] bg-kod" aria-hidden="true"><div class="huz h-full rounded-[3px] bg-kek" style={`width: ${(100 * hanyadik) / osszes}%`}></div></div>
+    <h1 class="mt-7">{f.data.title}</h1>
+    <p class="mt-3 text-halvany">{olvasasiIdo(f.data.szavak)} olvasás</p>
+    <Betumeret />
+    <div class="olvaso mt-9"><Content /></div>
     <nav class="lapozo" aria-label="Lapozás a fejezetek között">
-      {elozo ? <a href={`/irasok/${elozo.id}`}><span>Előző fejezet</span>{elozo.data.title}</a> : <i></i>}
-      {kovetkezo && <a href={`/irasok/${kovetkezo.id}`} class="text-right"><span>Következő fejezet</span>{kovetkezo.data.title}</a>}
+      {elozo ? <a href={`/irasok/${elozo.id}`}><span class="adat">Előző fejezet</span><span class="lapozo-cim">{elozo.data.title}</span></a> : <i></i>}
+      {kovetkezo ? <a href={`/irasok/${kovetkezo.id}`} class="lapozo-kov"><span class="adat">Következő fejezet</span><span class="lapozo-cim">{kovetkezo.data.title}</span></a> : <i></i>}
     </nav>
+    <p class="mt-6 text-center"><a href={`/irasok/${mu.id}`} class="font-semibold">Az összes fejezet</a></p>
   </article>
 </Layout>

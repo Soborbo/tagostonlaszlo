@@ -1,0 +1,27 @@
+<div class="betumeret" role="group" aria-label="Betűméret">
+  <span class="mr-1.5">Betűméret</span>
+  <button type="button" class="tema font-semibold" data-lepes="-1">Kisebb</button>
+  <button type="button" class="tema font-semibold" data-lepes="1">Nagyobb</button>
+</div>
+
+<style>
+  .betumeret { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; padding-block: 14px; border-block: 1px solid var(--color-vonal); }
+</style>
+
+<script>
+  // A választott betűméret a következő írásnál is megmarad.
+  const [MIN, MAX, KULCS] = [-2, 4, 'betumeret'];
+  const gombok = [...document.querySelectorAll<HTMLButtonElement>('.betumeret button')];
+  let most = 0;
+  try { most = Number(localStorage.getItem(KULCS)) || 0; } catch {}
+  const beallit = (n: number) => {
+    most = Math.min(MAX, Math.max(MIN, n));
+    document.documentElement.style.setProperty('--betu', String(most));
+    gombok.forEach((g) => (g.disabled = Number(g.dataset.lepes) < 0 ? most === MIN : most === MAX));
+  };
+  beallit(most);
+  gombok.forEach((g) => g.addEventListener('click', () => {
+    beallit(most + Number(g.dataset.lepes));
+    try { localStorage.setItem(KULCS, String(most)); } catch {}
+  }));
+</script>
