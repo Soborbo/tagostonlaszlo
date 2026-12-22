@@ -1,16 +1,21 @@
 ---
-title: "T. Ágoston László: Az egyetlen meggyfa"
-date: "2017-02-24"
-category: "Írások"
-excerpt: "Tavaszodott. Eltűntek a kertekből az utolsó makacs hófoltok is. Az egyre világosabb kék égen egymásba hömpölygő bárányfelhők váltották fel a hópelyhek"
-heroImage: "/images/posts/meggyfa.jpg"
+title: "Az egyetlen meggyfa"
+ajanlo: "Gerincműtét után hazatér a férj, és tavasz lévén egyre csak az egyetlen meggyfa permetezésén jár az esze. A felesége hallani sem akar róla."
+mufaj: "novella"
+temak: ["Öregség", "Szerelem és házasság", "Betegség és halál", "Horgászat és természet"]
+kulcsszavak: ["meggyfa", "permetező", "gerincműtét", "idős házaspár", "kert"]
+ev: 2012
+kor: "2005–2017"
+helyszin: "kertvárosi lakás kis kerttel"
+korosztaly: "idősebb felnőtt (50+)"
+kotetek: [{"id": "a-negylabu-ember", "sorrend": 15}]
+szavak: 972
+valogatas: 50
 ---
 
 Tavaszodott. Eltűntek a kertekből az utolsó makacs hófoltok is. Az egyre világosabb kék égen egymásba hömpölygő bárányfelhők váltották fel a hópelyhektől terhes, sötét borulást. És észak helyett délről fújt a langyos szellő. Bodor Péter kinézett az ablakon, megvakarta lisztes üstökét és halkan odaszólt asszonyának:
-
 – Más években ilyenkor már a lemosó permetezéshez készülődtünk.
 – Más években igen – bólintott az asszony. – Más években örültünk, hogy mehetünk végre a hegyre friss levegőt szívni, fákat nyesni, szőlőt metszeni. Most meg örülünk, hogy lyuk van a hátsó felünkön, meg hogy kiengedtek a kórházból.
-
 – De végtére is kiengedtek, és ez a fontos – lépett közelebb az ablakhoz a férfi. – Itthon vagyok, van egy meggyfánk és jön a tavasz…
 – Ha azzal folytatod, hogy azt is meg kell permetezni, nagyon megharagszom rád, Péter. Nem rég még azért imádkoztunk, hogy sikerüljön a műtét. Aztán azért, hogy az operált gerinceddel fel tudj csoszogni a lépcsőn, most meg arról ábrándozol, hogy fákat fogsz permetezni?
 – No de drága Marikám, hát miről álmodozzon a magamfajta egyetlen meggyfás városi paraszt gyerek ilyenkor, tavasz idején? Mars-expedícióról, vagy mélytengeri búvárkodásról?
@@ -20,11 +25,9 @@ Ezzel nagyjából le is lehetett volna zárni a vitát, ha a pincében nem állt
 
 Eladták a telket a kis piroscserepes bungalóval, a ballonokat, melyekben a borukat tárolták, a szerszámokat, mindent. Illetve azért a két kis kapát, a metszőollót, meg a permetezőt megtartották. Miért éppen ezek kerültek az új pince szerszámos polcára? Talán azért, mert olyan öregek voltak, mint a gazdáik. Vagy még öregebbek. Meg is jegyezte az egyik vevő, hogy ezeket nem árulni kellene, hanem felajánlani valamelyik múzeumnak. Ekkor Péter megsimogatta a vén permetező hátát és halkan annyit motyogott: „öreg pajtás, mi együtt vonulunk be az örökkévalóságba.”
 
-[![](/images/posts/permetezo.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/02/permetezo.jpg)
 ([A kép forrása](http://galeriasavaria.hu/termekek/reszletek/egyeb-regiseg/1281970/Regi-voros-rez-permetezo-46cm-magas-36cm-szeles./))
 
 Aztán jött ez a fránya gerinc műtét. Egy ideig moccanni se tudott az ágyon. Aztán a gyógytornász, meg a mankó. Újra tanult járni, mint egy csecsemő… Most meg itt a tavasz, meg kellene permetezni ezt az egyetlen megmaradt meggyfát. Prézsmitál az asszony. Rendben van, az a dolga, de hát mégis csak meg kellene permetezni azt a szerencsétlen meggyfát!...
-
 – Arra gondoltam – simogatta meg az asszony haját –, hogy a fürdőszobában megkeverhetnénk a permetszert, kézben levihetnénk a lépcsőn, és a kertben öntenénk bele a gépbe. Így egyikkel se kell cipekedni. Az a néhány perc meg, amíg kiszórom azt a kevés permetlevet… Észre se veszi a gerincem. Csak a meggyfára, a három szőlőtőkére, no meg legföljebb a rózsára egy kicsit. Ennyi, semmi több!
 – A pincelépcső olyan meredek, hogy a közelébe se engedhetlek.
 – Jó, de az nincs megtiltva, hogy te fölhozd a permetezőt…

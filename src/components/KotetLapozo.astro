@@ -1,0 +1,18 @@
+---
+import { mindenIras, kotetIrasai, type Iras } from '../data/irasok';
+import { kotetek } from '../data/kotetek';
+interface Props { iras: Iras }
+const { iras } = Astro.props;
+// Több kötet esetén a legkésőbbi összeállítás szerint lapozunk.
+const kotet = kotetek.find((k) => iras.data.kotetek.some((x) => x.id === k.id));
+const sor = kotet ? kotetIrasai(await mindenIras(), kotet.id) : [];
+const i = sor.findIndex((x) => x.id === iras.id);
+const [elozo, kovetkezo] = [sor[i - 1], sor[i + 1]];
+---
+
+{kotet && (elozo || kovetkezo) && (
+  <nav class="lapozo" aria-label={`Lapozás: ${kotet.cim}`}>
+    {elozo ? <a href={`/irasok/${elozo.id}`}><span>Előző a kötetben</span>{elozo.data.title}</a> : <i></i>}
+    {kovetkezo && <a href={`/irasok/${kovetkezo.id}`} class="text-right"><span>Következő a kötetben</span>{kovetkezo.data.title}</a>}
+  </nav>
+)}

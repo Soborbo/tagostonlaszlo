@@ -1,0 +1,28 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Borito from '../../components/Borito.astro';
+import { mindenIras, kotetIrasai } from '../../data/irasok';
+import { kotetek } from '../../data/kotetek';
+const irasok = await mindenIras();
+const lista = kotetek.map((k) => ({ ...k, db: k.mu ? 0 : kotetIrasai(irasok, k.id).length })).filter((k) => k.mu || k.db > 1);
+---
+
+<Layout title="Könyvek" description="T. Ágoston László kötetei, az írásokkal az eredeti sorrendben.">
+  <section class="max-w-[1240px] mx-auto px-5 py-10 md:py-14">
+    <h1 class="text-3xl md:text-4xl font-bold mb-3">Könyvek</h1>
+    <p class="text-text-light text-lg max-w-[62ch] mb-10">
+      A kötetekben az írások abban a sorrendben olvashatók, ahogyan a szerző összeállította őket. A rendelhető könyvekről a
+      <a href="/kapcsolat" class="hivatkozas">Kapcsolat</a> oldalon érdeklődhet.
+    </p>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
+      {lista.map((k) => (
+        <a href={k.mu ? `/irasok/${k.mu}` : `/konyvek/${k.id}`} class="group block">
+          <Borito kotet={k} />
+          <h2 class="mt-4"><span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{k.cim}</span></h2>
+          <p class="text-text-muted text-sm">{k.tipus}, {k.ev}{k.db ? `, ${k.db} írás` : ''}</p>
+          {k.rendelheto && <p class="text-sm font-semibold">Rendelhető</p>}
+        </a>
+      ))}
+    </div>
+  </section>
+</Layout>

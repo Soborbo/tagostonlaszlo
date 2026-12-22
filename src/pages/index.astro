@@ -1,5 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { mindenIras, kisKep, olvasasiIdo } from '../data/irasok';
+const irasok = await mindenIras();
+const ajanlott = irasok.filter((i) => i.data.valogatas);
+const kepes = ajanlott.filter((i) => i.data.kepek.length);
+const valogatas = (kepes.length >= 6 ? kepes : ajanlott).slice(0, 6);
 ---
 
 <Layout title="Kezdőlap" description="T. Ágoston László író, újságíró (1942-2017) hivatalos weboldala.">
@@ -57,8 +62,30 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
-  <!-- Hazatért liliomok -->
+  <!-- Válogatás az írásokból -->
   <section class="py-16 md:py-24">
+    <div class="max-w-[1240px] mx-auto px-5">
+      <h2 class="mb-3"><span class="block text-2xl md:text-[1.8rem] font-bold">Ezekkel érdemes kezdeni</span></h2>
+      <p class="text-lg text-text-light mb-10 max-w-[62ch]">
+        A honlapon {irasok.length} írás olvasható. Válogathat <a href="/irasok" class="hivatkozas">téma és évjárat</a> szerint, vagy végigolvashat egy-egy <a href="/konyvek" class="hivatkozas">kötetet</a>.
+      </p>
+      <div class="grid md:grid-cols-2 gap-x-10 gap-y-10">
+        {valogatas.map((i) => (
+          <a href={`/irasok/${i.id}`} class="iras-sor group">
+            <span class="iras-kep">{i.data.kepek[0] && <img src={kisKep(i.data.kepek[0].fajl)} alt="" width="480" height="320" loading="lazy" decoding="async" />}</span>
+            <span class="block min-w-0">
+              <span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
+              <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
+              <span class="block mt-2 leading-relaxed text-text-light">{i.data.ajanlo}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Hazatért liliomok -->
+  <section class="bg-bg-alt py-16 md:py-24">
     <div class="max-w-[1240px] mx-auto px-5 grid md:grid-cols-[300px_1fr] gap-12 items-start">
       <div class="flex justify-center">
         <img

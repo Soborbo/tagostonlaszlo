@@ -1,9 +1,16 @@
 ---
-title: "T. Ágoston László: Költözés hóesésben"
-date: "2017-02-24"
-category: "Írások"
-excerpt: "Március… Rügyfakasztó, esőáztatta március. A költöző madarak hónapja… Vagy éppen hófelhőkergető, mint amikor Keresztúrra költöztünk húsz évvel ezelőtt"
-heroImage: "/images/posts/koltozes.jpg"
+title: "Költözés hóesésben"
+ajanlo: "Két költözés, két márciusi hóesés, közte közel két évtized. Bútorszállítók, elfelejtett sör és ragasztóba ülő kisfiú után a szerző egy kis kertben keresi, hol vert végre gyökeret."
+mufaj: "önéletrajzi írás"
+temak: ["Budapest és a lakótelep", "Család", "Durci, a macska"]
+kulcsszavak: ["költözés", "hóesés", "Rákoshegy", "Keresztúr", "otthon", "kert"]
+ev: 2007
+evPontos: true
+kor: "2005–2017"
+helyszin: "Budapest, Rákosmente"
+korosztaly: "idősebb felnőtt (50+)"
+kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 7}, {"id": "eltekozolt-evek", "sorrend": 24}]
+szavak: 1061
 ---
 
 Március… Rügyfakasztó, esőáztatta március. A költöző madarak hónapja… Vagy éppen hófelhőkergető, mint amikor Keresztúrra költöztünk húsz évvel ezelőtt. Március elseje volt nyolcvanhétben. Úgy gondoltuk, akkorra már elolvad a hó, panyókára vethetjük a kabátot,és ragyogó napsütésben kocsikázhatunk át Újpalotáról. Néhány nappal előbb még ezzel kecsegtetett az időjárás. Aztán fordult egyet a szél, és a költözködés napján elkezdett esni a hó.
@@ -13,7 +20,6 @@ A bútorszállítók, mint mindig, ha szorít az idő, késtek. Ott toporogtunk 
 Már túl voltunk a formaságokon. Aláírtuk a lakáscsere papírokat, kifizettük a lelépést, sőt az áldomást is megittuk Laci bácsival, a cserepartnerrel a Napsugár ABC mögötti kis presszóban. Siettem volna tovább, mert aznap kezdtem az új szerkesztőségben és az íróasztalomon feltornyozva vártak a nyomdába küldendő kéziratok. Ő azonban ráért. Nagyon ráért. Inni akart, elmesélni a lábán terjedő fekély történetét, meg a szomszédot, akivel vigyázni kell, de legfőképp megmutatni az állomás melletti kocsmát, ahol az asszony se találta meg, és ahol soha se vizezik a cseresznye pálinkát. Ez pedig nagy dolog manapság. Az orvos meg mondhat, amit akar, szart se érnek a pirulái, de ha bekap egy-két felest, rögtön könnyebb lesz ez a rosszlány élet. A smirglikövét nekem adta, azzal könnyebb lecsiszolni a falat, ha kicseréljük a tapétát.
 
 Aztán befutottak végre. Négyen voltak, de a sofőr nem rakodik. Igaz, ő sört se ihat. Legföljebb haza viszi a részét. No igen, a sör… Amikor négy évvel előbb a Dembinszky utcából Újpalotára cseréltünk, hajnalig pakoltunk, kötözgettük össze a dobozokat. Végül holtfáradtan leroskadtunk a szoba közepére és elkezdtük találgatni, vajon mit mulasztottunk el.
-
 – A sör – csaptam a homlokomra, mert a kollégák figyelmeztettek, hogy az a legfontosabb. „ Amikor belép a lakásba a szállító, a kezébe nyomsz egy üveg sört, és megy minden, mint a karikacsapás.”
 – Miféle sör? – nézett rám a feleségem kerekre nyílt karikás szemekkel.
 – Hát a szállítóknak. Hol lehet ilyenkor sört kapni? – kérdeztem, s már indultam volna kifelé a szatyorral.
@@ -23,8 +29,6 @@ A sofőr a platón állt és irányított. Meg nem fogta volna, csak mondta, ho
 
 Gabi barátom félre lökte, s átvette az irányítást. Mi pakoltunk, ők nézték, s végül a Lada tetőcsomagtartóján elhoztuk az ebédlő asztalt is.
 Laci fiunk alig volt kilenc hónapos, még holdkomppal közlekedett. Afféle kör alakú járóka volt ez, amelyikbe beleült a gyerek, s bármerre indulhatott. Akkor is ezzel futkározott a lakásban, amikor nekifogtunk a tapétázásnak. Éppen a csíkokat vágtuk méretre, a tizenöt literes lavórban ázott a ragasztó. Tisztába kellett tenni a fiút. Közben csöngettek. Gondolt egyet, lecsusszant a heverőről, s megnézte, mi van a lavórban. Langyos volt a massza. Tetszett neki, beleült.
-
-[![](/images/posts/abc.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/02/abc.jpg)
 
 Tizenhét év Keresztúron ötvenhat négyzetméter panelban, a város peremén. Közben felnőtt egy új nemzedék, s elkoptunk mi, régiek… Laci bácsival nem találkoztam többé, s az állomás, meg a mellette lévő kocsma is bezárt anélkül, hogy megkóstoltam volna a vizezetlen felesüket. Megtanultam az erkélyládában virágot nevelni, tenyérből etetni a papagájt, s a postást lesni, mikor hozza a munkanélküli segélyt.
 

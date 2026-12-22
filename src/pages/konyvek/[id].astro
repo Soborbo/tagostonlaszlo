@@ -1,0 +1,37 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Borito from '../../components/Borito.astro';
+import { mindenIras, kotetIrasai, olvasasiIdo } from '../../data/irasok';
+import { kotetek } from '../../data/kotetek';
+
+export async function getStaticPaths() {
+  const irasok = await mindenIras();
+  return kotetek
+    .filter((k) => !k.mu)
+    .map((kotet) => ({ params: { id: kotet.id }, props: { kotet, irasok: kotetIrasai(irasok, kotet.id) } }))
+    .filter((p) => p.props.irasok.length > 1);
+}
+const { kotet, irasok } = Astro.props;
+---
+
+<Layout title={kotet.cim} description={`${kotet.cim} (${kotet.ev}), ${kotet.tipus}: ${irasok.length} írás a szerző sorrendjében.`}>
+  <section class="max-w-[1240px] mx-auto px-5 py-10 md:py-14 md:grid md:grid-cols-[260px_1fr] md:gap-14 items-start">
+    <div class="max-w-[200px] md:max-w-none mb-8 md:mb-0 md:sticky md:top-[100px]"><Borito kotet={kotet} /></div>
+    <div>
+      <h1 class="text-3xl md:text-4xl font-bold mb-2">{kotet.cim}</h1>
+      <p class="text-text-muted text-lg mb-8">{kotet.tipus}, {kotet.ev}</p>
+      <ol class="kotet-lista">
+        {irasok.map((i) => (
+          <li>
+            <a href={`/irasok/${i.id}`} class="group block py-4">
+              <span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
+              <span class="block text-text-light mt-1">{i.data.ajanlo}</span>
+              <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      {kotet.rendelheto && <p class="mt-8">A könyv nyomtatva is kapható, a <a href="/kapcsolat" class="hivatkozas">Kapcsolat</a> oldalon érdeklődhet.</p>}
+    </div>
+  </section>
+</Layout>

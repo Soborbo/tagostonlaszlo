@@ -1,0 +1,15 @@
+---
+import type { Iras } from '../data/irasok';
+import { nagyKep } from '../data/irasok';
+interface Props { kep: Iras['data']['kepek'][number]; elso?: boolean }
+const { kep, elso = false } = Astro.props;
+---
+
+<figure class="mb-8">
+  <img src={nagyKep(kep.fajl)} alt={kep.alt} width="1200" height="800" loading={elso ? 'eager' : 'lazy'} decoding="async" class="w-full h-auto rounded-[3px]" />
+  {kep.szerzo && (
+    <figcaption class="text-sm text-text-muted mt-2">
+      Fotó: <a href={kep.szerzoUrl} rel="noopener" class="hover:text-primary">{kep.szerzo}</a>, <a href={kep.oldal} rel="noopener" class="hover:text-primary">{kep.forras}</a>
+    </figcaption>
+  )}
+</figure>

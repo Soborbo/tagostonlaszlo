@@ -1,9 +1,16 @@
 ---
-title: "T. Ágoston László: Tüzijáték"
-date: "2017-06-14"
-category: "Írások"
-excerpt: "Két alig tizenéves kiskamasz ballagott a poros dűlőúton a szőlőhegy felé. Időnként szórakozottan belerúgtak egy-egy fűcsomóba, aztán zavartan fölnevet"
-heroImage: "/images/posts/tuzijatek.jpg"
+title: "Augusztusok"
+ajanlo: "Egy férfi négy augusztusa: dinnyelopás, randevú a Duna-parton, magányos evezés a Balatonon és egy csendes vacsora. A rendszerek és szerelmek változnak, a dinnye valahogy mindig előkerül."
+mufaj: "novella"
+temak: ["Gyerekkor", "Szerelem és házasság", "Öregség", "Ünnepek"]
+kulcsszavak: ["augusztus 20", "dinnye", "tűzijáték", "válás", "múló idő", "dinnyelopás"]
+ev: 2016
+kor: "2005–2017"
+helyszin: "falu, Budapest, Balaton"
+korosztaly: "felnőtt"
+kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 20}]
+szavak: 1811
+valogatas: 42
 ---
 
 Két alig tizenéves kiskamasz ballagott a poros dűlőúton a szőlőhegy felé. Időnként szórakozottan belerúgtak egy-egy fűcsomóba, aztán zavartan fölnevettek. Olyan dologra készültek, amiben egyiküknek se volt még gyakorlata. Dinnyét akartak lopni a határban. Nem azért mintha otthon nem kaphatták volna meg, ha éppen arra fájt a foguk, hanem az izgalom, a kihívás miatt. Milyen érzés lehet elvenni valamit, ami nem a tiéd, aztán futni, bújni, nehogy elkapjanak. Futni a csősz elől, esetleg másnap a rendőr szemébe mondani rezzenéstelen arccal, hogy te még életedben nem is jártál azon a kör-nyéken, ahol ez történt. A falubeli srácok többsége már átesett ezen a tűzkeresztségen, de ők, az iparos gyerekek még nem. Hát akkor legalább egy dinnyét el kell lopni, hogy ne gúnyolhassák őket a többiek.
@@ -24,8 +31,6 @@ A negyvenes éveit taposó férfi faágakból, meg nádból készített magának
 ─ Jól van, hát látom én, amit látok ─ támaszkodott a botjára Kalapos. ─ Azt is látom, hogy te a kovács fia vagy, te meg az asztalosé. Mindkettő jó barát. Miért pont az én dinnyémet lopnák? Hanem az a dinnye még nem elég érett. Gyertek velem, adok én nektek olyat, hogy a fületek is ketté áll tőle!
 
 A két fiú irult-pirult, de nem volt mit tenni, követték a dinnyést a kunyhóhoz. Ott aztán beszólt a férfi a lányának.
-
-[![parasztgyerekek](/images/posts/parasztgyerek.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/06/parasztgyerek.jpg)
 
 ─ Marikám, kislányom! Hozd ki azt a két magdinnyét a fiúknak, amit délelőtt kiválogattunk! Olyan mézédeset még úgy se kóstoltak. Hanem a magját le ne nyeljétek! Az utolsó szemig köpjétek ide, ebbe a tálba! Ebből lesz a jövő évi vetőmag. Én adom a dinnyét, ti meg a magjával fizettek.
 

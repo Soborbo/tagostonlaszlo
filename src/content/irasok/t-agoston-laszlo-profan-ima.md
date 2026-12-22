@@ -1,13 +1,17 @@
 ---
-title: "T. Ágoston László: Profán ima"
-date: "2018-11-03"
-category: "Írások"
-excerpt: "Uram! Én nem csak teli tüdőből, de teljes szívből énekeltem a templomodban, hogy „Tebenned bíztunk eleitől fogva…” Mert gazdagnak teremtettél, Uram. A"
-heroImage: "/images/posts/ima.jpg"
+title: "Profán ima"
+ajanlo: "Vallomás Istennek egy egész életről: gyermeki bizalomról, lázadásról, árulásról és betegségről. Zsoltáros hangú, őszinte perlekedés."
+mufaj: "egyéb"
+temak: ["Hit és Biblia", "Betegség és halál", "Írói lét"]
+kulcsszavak: ["ima", "istennel perlekedés", "zsoltár", "megbocsátás", "hadiárvák", "betegség"]
+ev: 2011
+kor: "időtlen"
+korosztaly: "idősebb felnőtt (50+)"
+kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 23}, {"id": "tapicskolo", "sorrend": 16}, {"id": "hazatert-liliomok", "sorrend": 28}]
+szavak: 523
 ---
 
 Uram! Én nem csak teli tüdőből, de teljes szívből énekeltem a templomodban, hogy „Tebenned bíztunk eleitől fogva…” Mert gazdagnak teremtettél, Uram. A sok mezítlábas hadiárva közt nekem volt apám, aki az asztalra tegye a kenyeret, és volt Atyám, aki naponta megáldotta azt. Én azt is tudtam, hogy Te vagy, aki napközben vigyázod óvatlan lépteimet, s ha leszáll a Nap, megóvod álmomat. Soha nem robbant elhagyott akna a lábam alatt, és a szememet is megóvtad a színes robbanóceruzáktól, melyeket gonosz kezek szórtak a kíváncsi gyermekek közé.
-
 
 Én akkor is hittem Benned, amikor azt mondták, nem vagy, és nem is léteztél soha. A véletlenek titokzatos törvényei alkották meg a világot, és az emberi ész uralkodik mindenek felett. Az emberi ész, mely Téged is megteremtett. És Te mindezt mosolyogva eltűrted, Uram… Nem vitatkoztál, nem szálltál perbe, nem sújtott le bosszúálló karod. Mintha csak azt mondtad volna: „Lássuk, mire mentek nélkülem!”
 

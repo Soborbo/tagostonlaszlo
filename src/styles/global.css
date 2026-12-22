@@ -97,3 +97,61 @@ h4 {
   margin-top: 1.2em;
   margin-bottom: 0.4em;
 }
+
+/* Írások: lista, olvasó, lapozó */
+@layer components {
+  .mezo {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--color-text);
+    background: #fff;
+    border: 1px solid #b9b9b9;
+    border-radius: 3px;
+  }
+  .gomb {
+    min-height: 48px;
+    padding: 0.6rem 1.75rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--color-primary);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+  }
+  .gomb:hover { background: var(--color-primary-dark); transform: translateY(-1px); }
+  .gomb:active { transform: scale(0.98); }
+  .mezo:focus-visible, .gomb:focus-visible, a:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+  .hivatkozas { color: var(--color-primary); }
+  .hivatkozas:hover { color: var(--color-primary-dark); text-decoration: underline; text-underline-offset: 3px; }
+
+  .iras-sor { display: grid; grid-template-columns: 34% 1fr; gap: 1.25rem; align-items: start; }
+  .iras-sor-kicsi { grid-template-columns: 110px 1fr; gap: 1rem; }
+  .iras-kep { display: block; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 3px; background: var(--color-bg-alt); }
+  /* Amíg egy íráshoz nincs kép, a sor csak szöveg. */
+  .iras-sor:not(:has(.iras-kep img)) { display: block; }
+  .iras-kep:not(:has(img)) { display: none; }
+  .iras-kep img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+  .iras-sor:hover .iras-kep img { transform: scale(1.03); }
+  .iras-ajanlo { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+
+  .olvaso { font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.75; color: #2b2b2b; overflow-wrap: break-word; }
+  .olvaso p { margin-bottom: 1.05em; text-wrap: pretty; }
+  .olvaso h2, .olvaso h3 { font-size: 1.5rem; font-weight: 700; margin: 2em 0 0.8em; }
+  .olvaso hr { width: 80px; margin: 2.2em auto; border: 0; border-top: 2px solid var(--color-border); }
+  .olvaso ul, .olvaso ol { padding-left: 1.5em; margin-bottom: 1.05em; list-style: revert; }
+
+  .lapozo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-weight: 600; }
+  .lapozo span { display: block; font-size: 0.9rem; font-weight: 400; color: var(--color-text-muted); }
+  .lapozo a:hover { color: var(--color-primary); }
+
+  .kotet-lista { counter-reset: s; }
+  .kotet-lista li { counter-increment: s; display: grid; grid-template-columns: 2.6rem 1fr; border-bottom: 1px solid var(--color-border); }
+  .kotet-lista li::before { content: counter(s) '.'; padding-top: 1.1rem; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gomb, .iras-kep img { transition: none; }
+  .gomb:hover, .iras-sor:hover .iras-kep img { transform: none; }
+}

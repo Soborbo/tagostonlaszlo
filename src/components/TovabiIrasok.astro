@@ -1,42 +1,29 @@
 ---
-import { getCollection } from 'astro:content';
-
-interface Props {
-  currentId: string;
-}
-
-const { currentId } = Astro.props;
-const allPosts = await getCollection('irasok');
-const withImage = allPosts.filter((p) => p.id !== currentId && p.data.heroImage);
-
-// Pick 2 random posts that have images
-const recommended = withImage
-  .sort(() => Math.random() - 0.5)
-  .slice(0, 2);
+import { mindenIras, kisKep, olvasasiIdo, type Iras } from '../data/irasok';
+interface Props { iras: Iras }
+const { iras } = Astro.props;
+const t = new Set(iras.data.temak);
+const kozos = (i: Iras) => i.data.temak.filter((x) => t.has(x)).length + (i.data.mufaj === iras.data.mufaj ? 0.5 : 0);
+// Egyező témák száma szerint; azonos pontszámnál az ajánlott sorrend dönt (a lista eleve úgy jön).
+const hasonlo = (await mindenIras())
+  .filter((i) => i.id !== iras.id && kozos(i) >= 1)
+  .map((i, n) => ({ i, p: kozos(i) - n / 1000 }))
+  .sort((a, b) => b.p - a.p)
+  .slice(0, 4)
+  .map((x) => x.i);
 ---
 
-{recommended.length > 0 && (
-  <section class="mt-12 pt-8 border-t border-border">
-    <h2 class="text-xl font-bold mb-6">További írások</h2>
-    <div class="grid sm:grid-cols-2 gap-6">
-      {recommended.map((post) => (
-        <a
-          href={`/irasok/${post.id}`}
-          class="group flex gap-4 p-4 rounded-lg border border-border hover:border-primary/30 hover:bg-bg-alt transition-colors"
-        >
-          <img
-            src={post.data.heroImage}
-            alt={post.data.title}
-            class="w-24 h-24 rounded object-cover shrink-0"
-          />
-          <div class="min-w-0">
-            <h3 class="font-semibold group-hover:text-primary transition-colors mb-1 line-clamp-2">
-              {post.data.title}
-            </h3>
-            {post.data.excerpt && (
-              <p class="text-sm text-text-muted line-clamp-2">{post.data.excerpt}</p>
-            )}
-          </div>
+{hasonlo.length > 0 && (
+  <section class="mt-14">
+    <h2 class="text-2xl font-bold mb-6">Hasonló témájú írások</h2>
+    <div class="grid sm:grid-cols-2 gap-x-8 gap-y-6">
+      {hasonlo.map((i) => (
+        <a href={`/irasok/${i.id}`} class="iras-sor iras-sor-kicsi group">
+          <span class="iras-kep">{i.data.kepek[0] && <img src={kisKep(i.data.kepek[0].fajl)} alt="" width="480" height="320" loading="lazy" decoding="async" />}</span>
+          <span class="block min-w-0">
+            <span class="block font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
+            <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
+          </span>
         </a>
       ))}
     </div>
