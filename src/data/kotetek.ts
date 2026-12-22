@@ -17,7 +17,7 @@ export const kotetek: Kotet[] = [
   { id: 'harangszo-elott', cim: 'Harangszó előtt', ev: 2017, tipus: 'novellák' },
   { id: 'pacsirta-a-diofan', cim: 'Pacsirta a diófán', ev: 2016, tipus: 'novellák', borito: '/images/posts/pacsirta.jpg' },
   { id: 'durci', cim: 'Durci', ev: 2016, tipus: 'macskatörténetek' },
-  { id: 'tapicskolo', cim: 'Tapicskoló', ev: 2014, tipus: 'novellák', borito: '/images/tapicskolo.jpg', rendelheto: true },
+  { id: 'tapicskolo', cim: 'Tapicskoló', ev: 2014, tipus: 'novellák', borito: '/images/tapicskolo-borito.jpg', rendelheto: true },
   { id: 'napijegy-a-holtagra', cim: 'Napijegy a holtágra', ev: 2014, tipus: 'horgásztörténetek', borito: '/images/Napijegy_a_holtágra.jpg', rendelheto: true },
   { id: 'arany-betuk-a-kartonlapon', cim: 'Arany betűk a kartonlapon', ev: 2014, tipus: 'novellák' },
   { id: 'a-kiraly-nem-meztelen', cim: 'A király nem meztelen', ev: 2013, tipus: 'humoros írások' },
@@ -28,7 +28,7 @@ export const kotetek: Kotet[] = [
   { id: 'tukorponty-a-harangozonak', cim: 'Tükörponty a harangozónak', ev: 2011, tipus: 'novellák' },
   { id: 'csendelet-tigrissel', cim: 'Csendélet tigrissel', ev: 2010, tipus: 'állattörténetek', borito: '/images/posts/csendélet_tigrissel.jpg' },
   { id: 'tuzpiros-rozsak-aginak', cim: 'Tűzpiros rózsák Áginak', ev: 2010, tipus: 'novellák' },
-  { id: 'bumerang', cim: 'Bumeráng', ev: 2009, tipus: 'novellák', borito: '/images/bumerang.jpg', rendelheto: true },
+  { id: 'bumerang', cim: 'Bumeráng', ev: 2009, tipus: 'novellák', borito: '/images/posts/bumerang.jpg', rendelheto: true },
   { id: 'eltekozolt-evek', cim: 'Eltékozolt évek', ev: 2008, tipus: 'novellák', borito: '/images/posts/eltekozoltevek.jpg' },
   { id: 'a-ket-lenkey', cim: 'A két Lenkey', ev: 2007, tipus: 'történelmi regény', borito: '/images/A_két_lenkey.jpg', rendelheto: true, mu: 'a-ket-lenkey' },
 ];

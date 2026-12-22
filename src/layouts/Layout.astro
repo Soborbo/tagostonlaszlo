@@ -26,7 +26,7 @@ const { title, description = 'T. Ágoston László író hivatalos weboldala', k
     {kep && <meta property="og:image" content={new URL(kep, Astro.site)} />}
     <title>{title} | T. Ágoston László</title>
   </head>
-  <body class="bg-bg min-h-screen flex flex-col">
+  <body class="min-h-screen flex flex-col">
     <Header />
     <main class="flex-1">
       <slot />

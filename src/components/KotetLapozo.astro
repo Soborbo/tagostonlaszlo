@@ -12,7 +12,7 @@ const [elozo, kovetkezo] = [sor[i - 1], sor[i + 1]];
 
 {kotet && (elozo || kovetkezo) && (
   <nav class="lapozo" aria-label={`Lapozás: ${kotet.cim}`}>
-    {elozo ? <a href={`/irasok/${elozo.id}`}><span>Előző a kötetben</span>{elozo.data.title}</a> : <i></i>}
-    {kovetkezo && <a href={`/irasok/${kovetkezo.id}`} class="text-right"><span>Következő a kötetben</span>{kovetkezo.data.title}</a>}
+    {elozo ? <a href={`/irasok/${elozo.id}`}><span class="adat">Előző a kötetben</span><span class="lapozo-cim">{elozo.data.title}</span></a> : <i></i>}
+    {kovetkezo && <a href={`/irasok/${kovetkezo.id}`} class="lapozo-kov"><span class="adat">Következő a kötetben</span><span class="lapozo-cim">{kovetkezo.data.title}</span></a>}
   </nav>
 )}

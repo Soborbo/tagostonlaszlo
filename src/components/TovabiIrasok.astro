@@ -1,5 +1,6 @@
 ---
-import { mindenIras, kisKep, olvasasiIdo, type Iras } from '../data/irasok';
+import IrasSor from './IrasSor.astro';
+import { mindenIras, type Iras } from '../data/irasok';
 interface Props { iras: Iras }
 const { iras } = Astro.props;
 const t = new Set(iras.data.temak);
@@ -14,18 +15,10 @@ const hasonlo = (await mindenIras())
 ---
 
 {hasonlo.length > 0 && (
-  <section class="mt-14">
-    <h2 class="text-2xl font-bold mb-6">Hasonló témájú írások</h2>
-    <div class="grid sm:grid-cols-2 gap-x-8 gap-y-6">
-      {hasonlo.map((i) => (
-        <a href={`/irasok/${i.id}`} class="iras-sor iras-sor-kicsi group">
-          <span class="iras-kep">{i.data.kepek[0] && <img src={kisKep(i.data.kepek[0].fajl)} alt="" width="480" height="320" loading="lazy" decoding="async" />}</span>
-          <span class="block min-w-0">
-            <span class="block font-bold leading-snug group-hover:text-primary transition-colors">{i.data.title}</span>
-            <span class="block text-sm text-text-muted mt-1">{i.data.mufaj}, {olvasasiIdo(i.data.szavak)}</span>
-          </span>
-        </a>
-      ))}
-    </div>
+  <section class="mt-16">
+    <h2 class="text-[1.625rem] md:text-3xl">Hasonló témájú írások</h2>
+    <ul class="sorok mt-3.5 grid md:grid-cols-2 gap-x-12">
+      {hasonlo.map((i) => <li><IrasSor iras={i} ajanlo={false} /></li>)}
+    </ul>
   </section>
 )}

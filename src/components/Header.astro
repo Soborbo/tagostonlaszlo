@@ -1,77 +1,60 @@
 ---
-const currentPath = Astro.url.pathname;
-
-const navItems = [
-  { href: '/', label: 'Kezdőlap' },
-  { href: '/eletrajz', label: 'Életrajz' },
-  { href: '/irasok', label: 'Írások' },
-  { href: '/konyvek', label: 'Könyvek' },
-  { href: '/#dijak', label: 'Díjak' },
-  { href: '/kapcsolat', label: 'Kapcsolat' },
-];
+import { kotetek } from '../data/kotetek';
+// Az önálló könyvként megjelent mű a Könyvek alá tartozik, bár a címe /irasok/ alatti.
+const konyvUt = (u: string) => kotetek.some((k) => k.mu && u.startsWith(`/irasok/${k.mu}`));
+const ut = konyvUt(Astro.url.pathname) ? '/konyvek' : Astro.url.pathname;
+const menu = [
+  { href: '/irasok', nev: 'Írások' },
+  { href: '/konyvek', nev: 'Könyvek' },
+  { href: '/eletrajz', nev: 'Életrajz' },
+  { href: '/#dijak', nev: 'Díjak' },
+  { href: '/kapcsolat', nev: 'Kapcsolat' },
+].map((m) => ({ ...m, aktiv: ut === m.href || ut.startsWith(`${m.href}/`) }));
 ---
 
-<header class="bg-white border-b border-border sticky top-0 z-50">
-  <nav class="max-w-[1240px] mx-auto px-5 flex items-center justify-between h-[70px]">
-    <a href="/">
-      <img src="/images/logo.png" alt="T. Ágoston László" class="h-[40px]" />
+<header class="fejlec">
+  <div class="fejlec-sor">
+    <a href="/" class="nevjegy">
+      <span>T. Ágoston László</span>
+      <span>író, újságíró, 1942–2017</span>
     </a>
-
-    <button
-      id="menu-toggle"
-      class="md:hidden p-2 text-text hover:text-primary transition-colors"
-      aria-label="Menü"
-      aria-expanded="false"
-    >
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
+    <button type="button" id="menu-gomb" aria-expanded="false" aria-controls="fomenu">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      Menü
     </button>
-
-    <ul id="nav-menu" class="hidden md:flex gap-1 items-center text-[15px]">
-      {navItems.map(({ href, label }) => (
-        <li>
-          <a
-            href={href}
-            class:list={[
-              'px-4 py-2 rounded transition-colors',
-              currentPath === href || (href !== '/' && currentPath.startsWith(href))
-                ? 'text-primary font-semibold'
-                : 'text-text hover:text-primary',
-            ]}
-          >
-            {label}
-          </a>
-        </li>
-      ))}
-    </ul>
-  </nav>
-
-  <ul id="mobile-menu" class="hidden flex-col border-t border-border md:hidden text-[15px]">
-    {navItems.map(({ href, label }) => (
-      <li>
-        <a
-          href={href}
-          class:list={[
-            'block px-5 py-3 border-b border-border/50 transition-colors',
-            currentPath === href || (href !== '/' && currentPath.startsWith(href))
-              ? 'text-primary font-semibold bg-bg-alt'
-              : 'text-text hover:text-primary hover:bg-bg-alt',
-          ]}
-        >
-          {label}
-        </a>
-      </li>
-    ))}
-  </ul>
+    <nav id="fomenu" aria-label="Főmenü">
+      {menu.map((m) => <a href={m.href} aria-current={m.aktiv ? 'page' : undefined}>{m.nev}</a>)}
+    </nav>
+  </div>
 </header>
 
+<style>
+  .fejlec { background: #fff; border-bottom: 1px solid var(--color-vonal); }
+  .fejlec-sor { max-width: 1240px; margin-inline: auto; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; }
+  .nevjegy { display: flex; flex-direction: column; line-height: 1.25; color: var(--color-tinta); text-decoration: none; }
+  .nevjegy span:first-child { font-size: 1.3125rem; font-weight: 600; }
+  .nevjegy span:last-child { font-size: 0.9375rem; color: var(--color-halvany); }
+  button { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 14px; font-size: 1.0625rem; font-weight: 600; color: var(--color-tinta); background: var(--color-kod); border-radius: 3px; cursor: pointer; }
+  nav { display: none; flex-basis: 100%; padding-top: 12px; }
+  nav.nyitva { display: block; }
+  nav a { display: block; padding: 12px 0; color: var(--color-tinta); border-top: 1px solid var(--color-vonal); text-decoration: none; }
+  nav a[aria-current] { color: var(--color-kek); font-weight: 600; }
+  @media (width >= 768px) {
+    .fejlec-sor { min-height: 88px; padding: 0 40px; gap: 8px 32px; }
+    .nevjegy span:first-child { font-size: 1.625rem; }
+    button { display: none; }
+    nav, nav.nyitva { display: flex; flex-wrap: wrap; flex-basis: auto; gap: 4px 34px; padding: 0; }
+    nav a { padding: 8px 0; border: 0; font-size: 1.1875rem; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px; transition: text-decoration-color 0.25s, color 0.2s; }
+    nav a:hover, nav a[aria-current] { text-decoration-color: currentColor; }
+  }
+  @media (768px <= width < 960px) {
+    nav, nav.nyitva { gap: 4px 20px; }
+    .fejlec-sor { padding-block: 12px; }
+  }
+</style>
+
 <script>
-  const toggle = document.getElementById('menu-toggle');
-  const menu = document.getElementById('mobile-menu');
-  toggle?.addEventListener('click', () => {
-    const isOpen = menu?.classList.toggle('flex');
-    menu?.classList.toggle('hidden', !isOpen);
-    toggle.setAttribute('aria-expanded', String(!!isOpen));
-  });
+  const gomb = document.getElementById('menu-gomb')!;
+  const menu = document.getElementById('fomenu')!;
+  gomb.addEventListener('click', () => gomb.setAttribute('aria-expanded', String(menu.classList.toggle('nyitva'))));
 </script>

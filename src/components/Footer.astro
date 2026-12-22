@@ -1,11 +1,36 @@
 ---
-const year = new Date().getFullYear();
+import { mindenIras } from '../data/irasok';
+const db = (await mindenIras()).length;
+const oszlopok = [
+  { cim: 'Olvasnivaló', linkek: [['Írások', '/irasok'], ['Könyvek', '/konyvek'], ['A két Lenkey', '/irasok/a-ket-lenkey']] },
+  { cim: 'A szerzőről', linkek: [['Életrajz', '/eletrajz'], ['Díjak', '/#dijak'], ['Kapcsolat', '/kapcsolat']] },
+];
 ---
 
-<footer class="border-t border-text-muted text-text-muted text-sm">
-  <div class="max-w-[1240px] mx-auto px-5 py-6">
-    <div class="flex flex-col md:flex-row justify-between items-center gap-3">
-      <p>&copy; {year} T. Ágoston László. Minden jog fenntartva.</p>
+<footer>
+  <div class="keret">
+    <div class="flex flex-wrap justify-between gap-x-[72px] gap-y-9">
+      <div class="max-w-[420px]">
+        <p class="text-2xl font-semibold text-white">T. Ágoston László</p>
+        <p class="mt-2">író, újságíró (1942–2017). A honlapon {db} írása olvasható.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-[72px] gap-y-8">
+        {oszlopok.map((o) => (
+          <div class="flex flex-col gap-2.5 min-w-[150px]">
+            <p class="font-semibold text-white">{o.cim}</p>
+            {o.linkek.map(([nev, href]) => <a href={href}>{nev}</a>)}
+          </div>
+        ))}
+      </div>
     </div>
+    <p class="mt-10 pt-[22px] border-t border-[#3a4b58] text-base">&copy; {new Date().getFullYear()} T. Ágoston László. Minden jog fenntartva.</p>
   </div>
 </footer>
+
+<style>
+  footer { padding: 48px 0 32px; color: var(--color-mely-szoveg); background: var(--color-mely); }
+  a { color: inherit; text-decoration: none; transition: color 0.2s; }
+  a:hover { color: #fff; }
+  a:focus-visible { outline-color: #fff; }
+  @media (width >= 768px) { footer { padding-top: 64px; } }
+</style>

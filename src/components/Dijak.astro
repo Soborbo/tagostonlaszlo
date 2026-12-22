@@ -1,0 +1,39 @@
+---
+const dijak = [
+  ['1989', 'Krúdy Emlékérem'],
+  ['1999', 'a Szabad Magyar Újságírók Szövetsége /Washington/ dicsérő oklevele'],
+  ['2000', 'Országos Milleniumi Pályázat – különdíj'],
+  ['2002', 'Díj a Magyar Rádió irodalmi pályázatán'],
+  ['2005', 'Fehér Mária alkotói díj'],
+  ['2013', 'Lenkey – plakett'],
+  ['2015', 'Bólya Péter alkotói díj'],
+  ['2017', 'Litera-Túra életműdíj (posztumusz)'],
+];
+const kepek = [
+  ['/images/dij1.jpg', 'Litera-Túra életműdíj'],
+  ['/images/posts/dij3.jpg', 'Lenkey-plakett'],
+  ['/images/posts/dij2.jpg', 'Bólya Péter alkotói díj oklevele'],
+];
+---
+
+<h2>T. Ágoston László díjai</h2>
+<div class="mt-7 flex flex-wrap items-start gap-x-[72px] gap-y-9">
+  <ul>
+    {dijak.map(([ev, nev]) => <li><span>{ev}</span><span>{nev}</span></li>)}
+  </ul>
+  <div class="kepek">
+    {kepek.map(([src, alt]) => <img src={src} alt={alt} loading="lazy" decoding="async" />)}
+  </div>
+</div>
+
+<style>
+  ul { flex: 1 1 300px; border-top: 1px solid var(--dij-vonal, var(--color-vonal)); }
+  li { display: flex; gap: 20px; padding-block: 13px; border-bottom: 1px solid var(--dij-vonal, var(--color-vonal)); }
+  li span:first-child { flex: none; width: 56px; font-weight: 600; color: var(--color-kek); font-variant-numeric: tabular-nums; }
+  .kepek { flex: 1 1 300px; max-width: 560px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
+  @media (width >= 768px) {
+    ul { flex-basis: 420px; font-size: 1.25rem; }
+    .kepek { flex-basis: 480px; gap: 16px; }
+  }
+</style>

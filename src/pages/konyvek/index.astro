@@ -5,24 +5,34 @@ import { mindenIras, kotetIrasai } from '../../data/irasok';
 import { kotetek } from '../../data/kotetek';
 const irasok = await mindenIras();
 const lista = kotetek.map((k) => ({ ...k, db: k.mu ? 0 : kotetIrasai(irasok, k.id).length })).filter((k) => k.mu || k.db > 1);
+const kotetlen = irasok.filter((i) => !i.data.kotetek.length).length;
 ---
 
 <Layout title="Könyvek" description="T. Ágoston László kötetei, az írásokkal az eredeti sorrendben.">
-  <section class="max-w-[1240px] mx-auto px-5 py-10 md:py-14">
-    <h1 class="text-3xl md:text-4xl font-bold mb-3">Könyvek</h1>
-    <p class="text-text-light text-lg max-w-[62ch] mb-10">
+  <section class="oldal keret">
+    <h1>Könyvek</h1>
+    <p class="bevezeto">
       A kötetekben az írások abban a sorrendben olvashatók, ahogyan a szerző összeállította őket. A rendelhető könyvekről a
-      <a href="/kapcsolat" class="hivatkozas">Kapcsolat</a> oldalon érdeklődhet.
+      <a href="/kapcsolat">Kapcsolat</a> oldalon érdeklődhet.
     </p>
-    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
+    <div class="mt-8 md:mt-11 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-5 md:gap-x-8 gap-y-9 md:gap-y-11">
       {lista.map((k) => (
-        <a href={k.mu ? `/irasok/${k.mu}` : `/konyvek/${k.id}`} class="group block">
+        <a href={k.mu ? `/irasok/${k.mu}` : `/konyvek/${k.id}`} class="csempe">
           <Borito kotet={k} />
-          <h2 class="mt-4"><span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors">{k.cim}</span></h2>
-          <p class="text-text-muted text-sm">{k.tipus}, {k.ev}{k.db ? `, ${k.db} írás` : ''}</p>
-          {k.rendelheto && <p class="text-sm font-semibold">Rendelhető</p>}
+          <h2 class="sor-cim mt-4 text-[1.1875rem]! md:text-[1.3125rem]!">{k.cim}</h2>
+          <p class="adat">{k.tipus}, {k.ev}</p>
+          {k.db > 0 && <p class="adat">{k.db} írás</p>}
+          {k.rendelheto && <p class="mt-0.5 text-base font-semibold text-kek">Nyomtatva is kapható</p>}
         </a>
       ))}
+      {kotetlen > 0 && (
+        <a href="/irasok?kotet=nincs" class="csempe self-start">
+          <span class="flex flex-col justify-center aspect-[3/4] p-4 md:p-6 border border-vonal rounded-[3px]">
+            <h2 class="sor-cim text-[1.1875rem]! md:text-[1.3125rem]!">Kötetben nem szerepelt írások</h2>
+            <span class="mt-2 max-md:text-base">{kotetlen} írás, amely egyik kötetbe sem került be.</span>
+          </span>
+        </a>
+      )}
     </div>
   </section>
 </Layout>
