@@ -1,15 +1,19 @@
 ---
-title: "T. Ágoston László: Homo Politicus"
-date: "2017-06-14"
-category: "Írások"
-excerpt: "A *Homo Politicus* a *Homo Sapiens* (ember) fajához tartozó, annak *Minimus Deus* (kisisten) alfajába sorolható élőlény. Az alfajba sorolásról évezred"
-heroImage: "/images/posts/homopoliticus.jpg"
+title: "Homo Politicus"
+ajanlo: "Természetrajzi leírás egy különös fajról: a Homo Politicusról. Testfelépítése, viselkedése és élőhelye kísértetiesen ismerős."
+mufaj: "szatíra"
+temak: ["Politika és közélet"]
+kulcsszavak: ["politikus", "áltudomány", "plebs", "pártok", "gerinctelenség"]
+ev: 2006
+kor: "időtlen"
+korosztaly: "felnőtt"
+kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 28}]
+szavak: 582
 ---
 
 A *Homo Politicus* a *Homo Sapiens* (ember) fajához tartozó, annak *Minimus Deus* (kisisten) alfajába sorolható élőlény. Az alfajba sorolásról évezredek óta folyik a vita a tudósok körében. Egyes, magukat függetlennek valló természettudósok szerint a Homo Politicus bizonyos mutációi kétséget kizáróan a *puhatestűek* rendjébe sorolhatók, mivel semmiféle jel nem mutatható ki náluk a csontozat azon elemének kifejlődésére, amit a köznyelv gerincnek nevez. A vita végleges és megnyugtató lezárására mindeddig nem kerülhetett sor, mert e nézet vallói rövid életűnek bizonyultak fenti tételük bizonyításához. A Homo Politicus ugyanis soha nem független, s ha érdekeit bárki által sértve érzi, hajlamos arra, hogy függővé tegye ellenfelét akár egy kenderkötél által is.
 
 A Minimus Deus alfajt, mint természettudományi kategóriát a Homo Politicusok találták ki, hogy ezzel is megkülönböztessék magukat a halandó és alantas fajtól, a *plebs*től. A plebsnek – mint tudjuk – két alfaja ismeretes:
-
 – amely a Homo Politicust istenként tiszteli, az a *Nép*
 – amelyik megkérdőjelezi isteni eredetét, az a C*sőcselék. *
 
@@ -18,8 +22,6 @@ Ezáltal válik lehetségessé, hogy a Nép egyik percről a másikra csőcselé
 A Homo Politicus attól válik Minimus Deusszá, hogy képes fölismerni a plebs érdekeit, amire az tudatlanságánál és alantas érzelmeinél fogva alkalmatlan. Sőt arra is képes, hogy ezeket az érzelmeket különböző pártszínekbe öltöztetve képviselje és úgy harcoljon értük a különböző lovagi tornákon, mintha a sajátjai lennének. De mivel nem a sajátjai, csak zsoldosként lép az arénába, s megfelelő tiszteletdíjat kér a szereplésérét. Ha a kialkudott zsoldot kevésnek találja, *kicseréli sisakforgóját*, és annak a pártnak a színeiben harcol tovább, amelyik többet kínál a szolgálataiért. Így a Homo Politicus nemcsak érzelmi és szellemi magasabbrendűségével különböztethető meg a plebs egyedeitől, hanem *bőrének vastagságával* is. A hámrétegben kialakult, olykor több centiméter vastagságú szarupáncél képződés elsősorban az arcon figyelhető meg.
 
 A Homo Politicus társas lény, csoportokban, hordákban érzi jól magát. Minden alkalmat megragad arra, hogy langyos szócsatákban dagonyázva bizonyítsa rátermettségét, hangjának bársonyos voltát vagy éppen érces csengését, műveltségének határtalanságát. A lehetetlent is megkísérli, hogy bekerülhessen az *Istenek Tanácsába* s bebizonyíthassa, hogy minden kisisten között ő a legnagyobb, s csupán a jó édesanyja egykori félrelépése miatt nem ülhet most Zeus jobbján, holott őt illetné a trónus.
-
-[![](/images/posts/homopoliticus2.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/06/homopoliticus2.jpg)
 
 A Homo Politicusnak *identitása van, gátlásai nincsenek*. Nem kötik holmi ígéretek, kényszerhelyzetben elejtett szavak. A Homo Politicus bölcs. S mivel a bölcsesség általában élemedett korhoz kötődik a köztudatban, megengedheti magának, hogy ifjan is szenilis legyen. E szenilitás egyik jele az *infantilis játék*. Nagy előszeretettel aggatnak egymás mellére csilingelő érdemrendeket, amelyekkel  gyermeki örömtől sugárzó arccal játszadoznak.
 

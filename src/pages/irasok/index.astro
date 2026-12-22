@@ -1,176 +1,225 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { getCollection } from 'astro:content';
+import { mindenIras, evSzoveg, olvasasiIdo, kisKep } from '../../data/irasok';
+import { kotetek, kotetNev } from '../../data/kotetek';
 
-const allPosts = await getCollection('irasok');
-const posts = allPosts.sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
+const irasok = await mindenIras();
+const abc = new Intl.Collator('hu');
 
-const categories = [...new Set(posts.map((p) => p.data.category).filter(Boolean))] as string[];
+const hossz = (szavak: number) => (szavak < 1000 ? 'rovid' : szavak < 2500 ? 'kozepes' : szavak < 12000 ? 'hosszu' : 'regeny');
+const hosszNev: Record<string, string> = {
+  rovid: '5 percnél rövidebb',
+  kozepes: '5–12 perc',
+  hosszu: '12 percnél hosszabb',
+  regeny: 'Regény, kisregény',
+};
+const evtized = (ev?: number) => (!ev ? '' : ev < 2001 ? '-2000' : ev < 2006 ? '2001-2005' : ev < 2011 ? '2006-2010' : ev < 2015 ? '2011-2014' : '2015-2017');
+const evNev: Record<string, string> = {
+  '2015-2017': '2015–2017',
+  '2011-2014': '2011–2014',
+  '2006-2010': '2006–2010',
+  '2001-2005': '2001–2005',
+  '-2000': '2000 és korábban',
+};
+const egyedi = (l: (string | undefined)[]) => ([...new Set(l.filter(Boolean))] as string[]).sort(abc.compare);
+const korSorrend = ['ókor / Biblia', '19. század', '1900–1945', '1945–1956', '1957–1989', '1990–2004', '2005–2017', 'időtlen'];
 
-function getFirst3Sentences(body: string): string {
-  const plain = body
-    .replace(/^---[\s\S]*?---/, '')
-    .replace(/[#*_\[\]()>`~|]/g, '')
-    .replace(/!\[.*?\]\(.*?\)/g, '')
-    .replace(/\{.*?\}/g, '')
-    .replace(/\n+/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  const sentences = plain.match(/[^.!?…]+[.!?…]+/g);
-  if (!sentences) return plain.slice(0, 200) + '…';
-  return sentences.slice(0, 3).join('').trim();
-}
-
-const postsWithPreview = posts.map((post) => ({
-  ...post,
-  preview: getFirst3Sentences(post.body || ''),
-}));
-
-const featured = postsWithPreview[0];
-const rest = postsWithPreview.slice(1);
+const szurok = [
+  { id: 'tema', nev: 'Téma', ertekek: egyedi(irasok.flatMap((i) => i.data.temak)).map((v) => [v, v]) },
+  {
+    id: 'kotet',
+    nev: 'Kötet',
+    ertekek: [
+      ...kotetek.filter((k) => irasok.some((i) => i.data.kotetek.some((x) => x.id === k.id))).map((k) => [k.id, `${k.cim} (${k.ev})`]),
+      ['nincs', 'Kötetben nem szerepelt'],
+    ],
+  },
+  { id: 'mufaj', nev: 'Műfaj', ertekek: egyedi(irasok.map((i) => i.data.mufaj)).map((v) => [v, v]) },
+  { id: 'ev', nev: 'Mikor írta', ertekek: Object.entries(evNev).filter(([k]) => irasok.some((i) => evtized(i.data.ev) === k)) },
+  { id: 'kor', nev: 'Mikor játszódik', ertekek: korSorrend.filter((k) => irasok.some((i) => i.data.kor === k)).map((v) => [v, v]) },
+  { id: 'kinek', nev: 'Kinek ajánljuk', ertekek: egyedi(irasok.map((i) => i.data.korosztaly)).map((v) => [v, v]) },
+  { id: 'hossz', nev: 'Olvasási idő', ertekek: Object.entries(hosszNev) },
+];
+const LAP = 30;
 ---
 
-<Layout title="Írások" description="T. Ágoston László versei, novellái és egyéb írásai.">
-  <section class="max-w-[1240px] mx-auto px-5 py-12">
-    <div class="mb-10">
-      <h1 class="text-3xl md:text-4xl font-bold mb-3">Írások</h1>
-      <p class="text-text-muted">Versek, novellák, esszék és egyéb írások</p>
-    </div>
+<Layout title="Írások" description={`T. Ágoston László életműve: ${irasok.length} novella, elbeszélés, mese, dráma és regény, téma, kötet és évjárat szerint szűrhetően.`}>
+  <section class="max-w-[1240px] mx-auto px-5 py-10 md:py-14">
+    <h1 class="text-3xl md:text-4xl font-bold mb-3">Írások</h1>
+    <p class="text-text-light text-lg max-w-[62ch] mb-8">
+      T. Ágoston László művei egy helyen. Válogathat téma, kötet vagy évjárat szerint, vagy kezdheti a legjobbnak tartott írásokkal.
+    </p>
 
-    {categories.length > 0 && (
-      <nav class="flex flex-wrap gap-2 mb-10 text-sm" id="category-filter">
-        <button
-          data-category="all"
-          class="filter-btn active bg-primary text-white px-4 py-1.5 rounded-full font-medium transition-colors"
-        >
-          Összes
-        </button>
-        {categories.map((cat) => (
-          <button
-            data-category={cat}
-            class="filter-btn bg-bg-alt border border-border px-4 py-1.5 rounded-full text-text-muted hover:border-primary hover:text-primary transition-colors"
-          >
-            {cat}
-          </button>
-        ))}
-      </nav>
-    )}
-
-    <!-- Featured post -->
-    {featured && (
-      <a
-        href={`/irasok/${featured.id}`}
-        data-category={featured.data.category || ''}
-        class="post-card group block mb-12 rounded-xl overflow-hidden border border-border hover:shadow-xl transition-all"
-      >
-        <div class="grid md:grid-cols-2">
-          {featured.data.heroImage ? (
-            <div class="aspect-[16/10] md:aspect-auto overflow-hidden bg-bg-alt">
-              <img
-                src={featured.data.heroImage}
-                alt={featured.data.title}
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-            </div>
-          ) : (
-            <div class="aspect-[16/10] md:aspect-auto bg-bg-alt flex items-center justify-center min-h-[250px]">
-              <svg class="w-16 h-16 text-text-muted/20" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M6 4h15a1 1 0 011 1v14a1 1 0 01-1 1H6a1 1 0 01-1-1V5a1 1 0 011-1zm0 2v12h13V6H6zm-3 1H2V5a1 1 0 011-1h1v2zm0 2H2v2h1V9zm0 4H2v2h1v-2zm0 4H2v2h1a1 1 0 01-1-1v-1z"/>
-              </svg>
-            </div>
-          )}
-          <div class="p-8 md:p-10 flex flex-col justify-center">
-            {featured.data.category && (
-              <span class="text-primary text-sm font-medium mb-3">{featured.data.category}</span>
-            )}
-            <h2 class="text-2xl md:text-3xl font-bold group-hover:text-primary transition-colors mb-4 leading-tight">
-              {featured.data.title}
-            </h2>
-            {featured.preview && (
-              <p class="text-text-muted leading-relaxed line-clamp-3 mb-4">{featured.preview}</p>
-            )}
-            <span class="text-primary font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
-              Olvasás
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </span>
-          </div>
+    <div class="lg:grid lg:grid-cols-[270px_1fr] lg:gap-12 items-start">
+      <form id="szuro" class="mb-8 lg:mb-0 lg:sticky lg:top-[90px] lg:max-h-[calc(100vh-110px)] lg:overflow-y-auto lg:pr-2" role="search">
+        <label class="block mb-4">
+          <span class="block font-semibold mb-1">Keresés</span>
+          <input type="search" name="q" autocomplete="off" placeholder="cím vagy szó" class="mezo" />
+        </label>
+        <button type="button" id="szuro-nyit" class="gomb lg:hidden w-full" aria-expanded="false" aria-controls="szuro-mezok">Szűrés</button>
+        <div id="szuro-mezok" class="hidden lg:block mt-4 lg:mt-0">
+          {szurok.map((s) => (
+            <label class="block mb-4">
+              <span class="block font-semibold mb-1">{s.nev}</span>
+              <select name={s.id} class="mezo">
+                <option value="">Mindegyik</option>
+                {s.ertekek.map(([v, n]) => <option value={v} data-nev={n}>{n}</option>)}
+              </select>
+            </label>
+          ))}
+          <button type="button" id="torles" class="text-primary hover:text-primary-dark font-semibold" hidden>Szűrők törlése</button>
         </div>
-      </a>
-    )}
+      </form>
 
-    <!-- Rest of posts -->
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="posts-grid">
-      {rest.map((post) => (
-        <article
-          data-category={post.data.category || ''}
-          class="post-card bg-white border border-border rounded-xl overflow-hidden hover:shadow-lg transition-all flex flex-col"
-        >
-          {post.data.heroImage ? (
-            <div class="aspect-[16/10] overflow-hidden bg-bg-alt">
-              <img
-                src={post.data.heroImage}
-                alt={post.data.title}
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-              />
-            </div>
-          ) : (
-            <div class="aspect-[16/10] bg-bg-alt flex items-center justify-center">
-              <svg class="w-10 h-10 text-text-muted/20" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M6 4h15a1 1 0 011 1v14a1 1 0 01-1 1H6a1 1 0 01-1-1V5a1 1 0 011-1zm0 2v12h13V6H6zm-3 1H2V5a1 1 0 011-1h1v2zm0 2H2v2h1V9zm0 4H2v2h1v-2zm0 4H2v2h1a1 1 0 01-1-1v-1z"/>
-              </svg>
-            </div>
-          )}
-          <div class="p-5 flex flex-col flex-1">
-            {post.data.category && (
-              <span class="text-primary text-xs font-medium">{post.data.category}</span>
-            )}
-            <h2 class="font-bold leading-snug mt-1 mb-2">
-              {post.data.title}
-            </h2>
-            {post.preview && (
-              <p class="text-sm text-text-muted line-clamp-3 leading-relaxed mb-4">{post.preview}</p>
-            )}
-            <a
-              href={`/irasok/${post.id}`}
-              class="mt-auto inline-flex items-center gap-1 text-primary text-sm font-semibold hover:gap-2 transition-all"
-            >
-              Tovább olvasom
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </a>
-          </div>
-        </article>
-      ))}
+      <div>
+        <div class="flex flex-wrap gap-x-6 gap-y-3 items-center justify-between mb-6">
+          <p id="talalat" class="font-semibold" aria-live="polite">{irasok.length} írás</p>
+          <label class="flex items-center gap-3">
+            <span class="whitespace-nowrap">Sorrend</span>
+            <select id="rendezes" class="mezo">
+              <option value="ajanlott">Ajánlott elöl</option>
+              <option value="kotet" hidden disabled>A kötet sorrendje</option>
+              <option value="cim">Cím szerint</option>
+              <option value="uj">Legújabb elöl</option>
+              <option value="regi">Legrégebbi elöl</option>
+              <option value="rovid">Legrövidebb elöl</option>
+              <option value="hosszu">Leghosszabb elöl</option>
+            </select>
+          </label>
+        </div>
+
+        <ul id="lista" class="grid gap-x-8 gap-y-8 xl:grid-cols-2">
+          {irasok.map((i, n) => {
+            const d = i.data;
+            return (
+              <li
+                data-n={n}
+                data-cim={d.title}
+                data-tema={d.temak.join('|')}
+                data-kotet={d.kotetek.length ? d.kotetek.map((k) => k.id).join('|') : 'nincs'}
+                data-hely={d.kotetek.map((k) => `${k.id}:${k.sorrend}`).join('|')}
+                data-mufaj={d.mufaj}
+                data-ev={evtized(d.ev)}
+                data-evszam={d.ev ?? 0}
+                data-kor={d.kor ?? ''}
+                data-kinek={d.korosztaly ?? ''}
+                data-hossz={hossz(d.szavak)}
+                data-szavak={d.szavak}
+                data-szo={[d.kulcsszavak.join(' '), d.helyszin].filter(Boolean).join(' ')}
+              >
+                <a href={`/irasok/${i.id}`} class="iras-sor group">
+                  <span class="iras-kep">
+                    {d.kepek[0] && <img src={kisKep(d.kepek[0].fajl)} alt="" width="480" height="320" loading={n < 6 ? 'eager' : 'lazy'} decoding="async" />}
+                  </span>
+                  <span class="block min-w-0">
+                    <span class="block text-xl font-bold leading-snug group-hover:text-primary transition-colors" role="heading" aria-level="2">{d.title}</span>
+                    <span class="block text-text-muted text-sm mt-1">{[d.mufaj, d.ev && evSzoveg(d), olvasasiIdo(d.szavak)].filter(Boolean).join(', ')}</span>
+                    {d.ajanlo && <span class="block mt-2 leading-relaxed text-text-light iras-ajanlo">{d.ajanlo}</span>}
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+        <p id="ures" class="py-10 text-lg" hidden>Ezekkel a szűrőkkel nincs találat. Vegyen vissza egyet, vagy törölje a szűrőket.</p>
+        <button type="button" id="tovabb" class="gomb mt-10 mx-auto block" data-lap={LAP} hidden>További írások</button>
+      </div>
     </div>
   </section>
 </Layout>
 
 <script>
-  const buttons = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
-  const featured = document.querySelector<HTMLElement>('a.post-card.group.block.mb-12');
-  const cards = document.querySelectorAll<HTMLElement>('#posts-grid .post-card');
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const urlap = $<HTMLFormElement>('szuro');
+  const lista = $('lista');
+  const rendezes = $<HTMLSelectElement>('rendezes');
+  const tovabb = $<HTMLButtonElement>('tovabb');
+  const torles = $<HTMLButtonElement>('torles');
+  const sorok = [...lista.querySelectorAll<HTMLLIElement>('li')];
+  const valasztok = [...urlap.querySelectorAll<HTMLSelectElement>('select')];
+  const kereso = urlap.elements.namedItem('q') as HTMLInputElement;
+  const LAP = Number(tovabb.dataset.lap);
+  const abc = new Intl.Collator('hu');
+  const sima = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const szoveg = new Map(sorok.map((s) => [s, sima(`${s.dataset.cim} ${s.dataset.szo} ${s.dataset.tema} ${s.querySelector('.iras-ajanlo')?.textContent ?? ''}`)]));
+  const kotetOpcio = rendezes.querySelector<HTMLOptionElement>('option[value=kotet]')!;
+  let lathato = LAP;
 
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const cat = btn.dataset.category;
+  const illik = (s: HTMLLIElement, kiveve = '') =>
+    valasztok.every((v) => !v.value || v.name === kiveve || (s.dataset[v.name] ?? '').split('|').includes(v.value));
+  const helye = (s: HTMLLIElement, kotet: string) =>
+    Number((s.dataset.hely ?? '').split('|').find((h) => h.startsWith(`${kotet}:`))?.split(':')[1] ?? 0);
 
-      buttons.forEach((b) => {
-        b.classList.remove('active', 'bg-primary', 'text-white');
-        b.classList.add('bg-bg-alt', 'border', 'border-border', 'text-text-muted');
-      });
-      btn.classList.add('active', 'bg-primary', 'text-white');
-      btn.classList.remove('bg-bg-alt', 'border-border', 'text-text-muted');
+  function frissit(ujSzures = true) {
+    if (ujSzures) lathato = LAP;
+    const szavak = sima(kereso.value).split(/\s+/).filter(Boolean);
+    const keresve = sorok.filter((s) => szavak.every((w) => szoveg.get(s)!.includes(w)));
+    const talalat = keresve.filter((s) => illik(s));
 
-      if (featured) {
-        featured.style.display = cat === 'all' || featured.dataset.category === cat ? '' : 'none';
+    // Minden választónál az látszik, hány írás maradna a többi szűrő mellett.
+    for (const v of valasztok) {
+      const alap = keresve.filter((s) => illik(s, v.name));
+      for (const o of v.options) {
+        if (!o.value) continue;
+        const db = alap.filter((s) => (s.dataset[v.name] ?? '').split('|').includes(o.value)).length;
+        o.textContent = `${o.dataset.nev} – ${db}`;
+        o.disabled = db === 0 && !o.selected;
       }
+    }
 
-      cards.forEach((card) => {
-        card.style.display = cat === 'all' || card.dataset.category === cat ? '' : 'none';
-      });
-    });
+    const kotet = valasztok.find((v) => v.name === 'kotet')!.value;
+    const vanKotet = !!kotet && kotet !== 'nincs';
+    kotetOpcio.hidden = kotetOpcio.disabled = !vanKotet;
+    if (!vanKotet && rendezes.value === 'kotet') rendezes.value = 'ajanlott';
+    const n = (s: HTMLLIElement, k: string) => Number(s.dataset[k]);
+    const sorrend: Record<string, (a: HTMLLIElement, b: HTMLLIElement) => number> = {
+      ajanlott: (a, b) => n(a, 'n') - n(b, 'n'),
+      kotet: (a, b) => helye(a, kotet) - helye(b, kotet),
+      cim: (a, b) => abc.compare(a.dataset.cim!, b.dataset.cim!),
+      uj: (a, b) => n(b, 'evszam') - n(a, 'evszam') || n(a, 'n') - n(b, 'n'),
+      regi: (a, b) => (n(a, 'evszam') || 9999) - (n(b, 'evszam') || 9999) || n(a, 'n') - n(b, 'n'),
+      rovid: (a, b) => n(a, 'szavak') - n(b, 'szavak'),
+      hosszu: (a, b) => n(b, 'szavak') - n(a, 'szavak'),
+    };
+    talalat.sort(sorrend[rendezes.value] ?? sorrend.ajanlott);
+    const benne = new Set(talalat.slice(0, lathato));
+    sorok.forEach((s) => (s.hidden = !benne.has(s)));
+    lista.append(...talalat);
+
+    $('talalat').textContent = `${talalat.length} írás`;
+    $('ures').hidden = talalat.length > 0;
+    tovabb.hidden = talalat.length <= lathato;
+    torles.hidden = !kereso.value && valasztok.every((v) => !v.value);
+
+    const p = new URLSearchParams();
+    if (kereso.value) p.set('q', kereso.value);
+    valasztok.forEach((v) => v.value && p.set(v.name, v.value));
+    if (rendezes.value !== 'ajanlott') p.set('sorrend', rendezes.value);
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+  }
+
+  const p = new URLSearchParams(location.search);
+  kereso.value = p.get('q') ?? '';
+  valasztok.forEach((v) => (v.value = p.get(v.name) ?? ''));
+  valasztok.forEach((v) => v.selectedIndex < 0 && (v.value = ''));
+  if (p.get('kotet') && p.get('kotet') !== 'nincs') kotetOpcio.disabled = false;
+  rendezes.value = p.get('sorrend') ?? (p.get('kotet') ? 'kotet' : 'ajanlott');
+  if (rendezes.selectedIndex < 0) rendezes.value = 'ajanlott';
+
+  urlap.addEventListener('submit', (e) => e.preventDefault());
+  kereso.addEventListener('input', () => frissit());
+  valasztok.forEach((v) =>
+    v.addEventListener('change', () => {
+      if (v.name === 'kotet' && v.value && v.value !== 'nincs') { kotetOpcio.disabled = false; rendezes.value = 'kotet'; }
+      frissit();
+    }),
+  );
+  rendezes.addEventListener('change', () => frissit());
+  tovabb.addEventListener('click', () => { lathato += LAP; frissit(false); });
+  torles.addEventListener('click', () => { kereso.value = ''; valasztok.forEach((v) => (v.value = '')); frissit(); });
+  $('szuro-nyit').addEventListener('click', (e) => {
+    const nyitva = $('szuro-mezok').classList.toggle('hidden') === false;
+    (e.currentTarget as HTMLElement).setAttribute('aria-expanded', String(nyitva));
   });
+  frissit();
 </script>

@@ -1,9 +1,14 @@
 ---
-title: "T. Ágoston László: A zseni"
-date: "2017-06-14"
-category: "Írások"
-excerpt: "Azt mondják a rossz nyelvek, hogy korunkban már nincsenek polihisztorok. Sokan vissza is sírják a sötét középkort, amikor még Michelangelók, meg Danté"
-heroImage: "/images/posts/zseni.jpg"
+title: "A zseni"
+ajanlo: "Ki mondta, hogy korunkban nincsenek polihisztorok? Ismerje meg Lakatost, aki a pólyából hárfázott, betűk nélkül írt nagyregényt, és még a hivatali ranglétrát is meghódította."
+mufaj: "humoreszk"
+temak: ["Munka és hivatal", "Politika és közélet"]
+kulcsszavak: ["polihisztor", "csodagyerek", "paródia", "főnök", "hivatal", "karrier"]
+ev: 2007
+kor: "időtlen"
+korosztaly: "felnőtt"
+kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 1}]
+szavak: 942
 ---
 
 Azt mondják a rossz nyelvek, hogy korunkban már nincsenek polihisztorok. Sokan vissza is sírják a sötét középkort, amikor még Michelangelók, meg Danték születtek. Bezzeg ma... Ma legföljebb egy-egy szakbarbár látja meg a környezetszennyezett napvilágot. És a nevek, a nevek! Ha még lenne is benne valamiféle szikrája a zseninek, hát lehet valaki ilyen névvel polihisztor, mint mondjuk Kovács, vagy Lakatos? Igenis, lehet. A polihisztória legújabb kutatásai szerint lehet.
@@ -25,4 +30,3 @@ Mondják, hogy egy nap megjelent nála egy Kovács nevű fiatalember, s újfajta
 Tegnap temették. Nem a Kovácsot, hanem a Lakatost, az utolsó polihisztort, a nagy zsenit. Élete utolsó heteiben egy életelixíren dolgozott lakatra zárt, lefüggönyözött ablakú hivatali szobájában. Azt mondta, addig nem halhat meg, amíg meg nem találja az örök élet titkát. Hát most aztán vitatkozhatnak a kutatók, hogy azért halt- e meg, mert megtalálta, vagy azért, mert nem.
 
 Úgy temették el, mint a régi barbár királyokat. Igaz, nem lóháton, hanem a hozzánőtt székével és íróasztalával. Akik látták, azt állítják, keményfából volt az egész. Lehet, hogy mégis félresikerült volna az elixír? Nem a szék vált élővé, hanem belőle lett fapofa? A fene se érti ezeket a zseniket...
-

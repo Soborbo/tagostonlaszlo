@@ -1,8 +1,9 @@
 ---
 title: "T. Ágoston László rövid életrajza"
-date: "2016-11-09"
-category: "Az íróról"
-excerpt: "T. Ágoston László író, újságíró *(1942. október 14. – 2017. július 13.)* Tasson született, apja, nagyapja asztalosműhelyében nevelkedve nemcsak a szak"
+ajanlo: "Az író élete, kötetei és díjai röviden."
+mufaj: "életrajz"
+temak: ["Írói lét"]
+szavak: 554
 ---
 
 T. Ágoston László író, újságíró *(1942. október 14. – 2017. július 13.)* Tasson született, apja, nagyapja asztalosműhelyében nevelkedve nemcsak a szakma fortélyait próbálta ellesni, hanem a műhelyben megforduló kuncsaftok az egyszerű falusi emberek adomáit is. Asztalos ugyan soha sem lett belőle, de a műhelyben hallott történetek évtizedek múltán is visszaköszönnek novelláiban, elbeszéléseiben. Ezek, s a későbbi fizikai munkával töltött évek alapozták meg humanista életszemléletét. A kunszentmiklósi Damjanich János Gimnáziumban érettségizett 1960-ban, majd tíz éven át volt segéd – majd betanított munkás Szigethalmon és Budapesten. 1970-től újságíró. 1971-73-as évfolyamban végezte el az újságíró iskolát, majd 36 évesen főiskolai diplomát szerzett. Üzemi, intézményi lapok munkatársaként, szerkesztőjeként dolgozott. 

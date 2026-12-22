@@ -1,31 +1,41 @@
 ---
 title: "Külvárosi járat"
-date: "2018-10-21"
-category: "Írások"
-excerpt: "Az utas leszállt a hátsó ajtón. A sofőr hosszan csengetett, megvárta, míg az elsőn felszáll a botj&aa"
+ajanlo: "Egy asszony a hátsó ajtón furakodik fel a buszra, és percek alatt mindenki mindenkivel vitatkozik. Aztán felszáll valaki, akivel szemben hirtelen egység támad."
+mufaj: "novella"
+temak: ["Budapest és a lakótelep", "Szegénység és kiszolgáltatottság", "Bűn és erkölcs", "Ünnepek"]
+kulcsszavak: ["autóbusz", "hajléktalan", "indulat", "advent", "utasok"]
+ev: 2014
+evPontos: true
+kor: "2005–2017"
+helyszin: "Budapest, külvárosi buszjárat"
+korosztaly: "felnőtt"
+kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 9}]
+szavak: 1559
+valogatas: 58
+jelzes: ["erős szavak"]
 ---
 
 Az utas leszállt a hátsó ajtón. A sofőr hosszan csengetett, megvárta, míg az elsőn felszáll a botját szorongató, idős férfi. Azt is megvárta, míg kezeli a jegyét, csak aztán pörgette föl menetkészen a motort. Már csukódott befelé a hátsó ajtó két szárnya, amikor egy csizmás női láb jelent meg a szűkülő résben. Azután egy táskát tartó kéz ragadta meg a kapaszkodót és a sofőr rokonságát pocskondiázó női fej tolakodott elő a lépcsőn. A kocsi fékje jól vizsgázott. Az utasok mind rábólintottak.
- 
+
 ─ A jó édes anyádat csukd oda legközelebb, te szarházi bunkó! ─ tolta föl magát az újra kinyílt ajtón át egy szemmel láthatóan az ötvenes éveit taposó asszony. ─ Látták mit csinált velem? Látták? ─ huppant le a legközelebbi ülésre. ─ No, majd én megmutatom neki, kivel csinálhatja ezt! Felírom a rendszámát, és följelentem, csak szálljunk le! Látták? ─ nézett szét az utasokon a helyeslést várva. ─ Büntessék meg az ilyet, hogy belefeketedjen!
- 
+
 
 Közben a busz elindult, és lassan távolodott a megállótól. A sofőr félkézzel mutogatott valamit, de nem szólt bele a mikrofonba.
- 
+
 
 ─ Láttuk ─ mondta egy, két székkel arrébb ülő, testes férfi. ─ Nagy szerencséje volt, hogy nem esett a kerekek alá. Ha a sofőr nem figyel, már akár a mentőket is várhatná. Mi ennyire sürgős magának asszonyom?
 ─ Hogy hogy mi ennyire sürgős? Az, hogy… ─ vett mély lélegzetet a nő, de aztán meggondolta magát. ─ Különben tudja mit? Semmi köze hozzá! Trottyos vén hájpacni! Azért van a busz, hogy utazzunk rajta, nem? Nem elég, hogy az áruházban fölhúzza az ember agyát az a hülye pénztáros csaj, még ez is. Utálom az ilyen minden szarban kanál hapsikat!
- 
+
 
 A férfi szeme szikrákat hányt mérgében, s biztosan válaszolt volna valami hasonlót, de a mellette ülő nő a combjára tette a kezét, és higgadt, csendes szóval mondta:
- 
+
 
 ─ Az a helyzet, hölgyem, hogy ezekre a külvárosi buszokra az első ajtón kell fölszállni. A hátsón csak leszállni lehet. Ki is van írva a busz elején. El kell olvasni! Adjon hálát a Jóistennek, hogy nem történt baja! A jegyet is ott kell kezelni az első ajtó mellett.
- 
- 
- 
 
-   
+
+
+
+
 
 ─ Hagyjon engem békén azzal a rohadt jeggyel! Nehogy már a végén én legyek a hibás, mert ez a hülye paraszt rám csukja az ajtót! Kije ez magának, rokona?
 ─ Már megbocsásson ─ szólt közbe egy kerekes bevásárlószatyrot szorongató nő a középső ajtó mellől ─, de mintha már láttam volna magát ezen a járaton utazni. Tudhatná, hogy mi a szabály. Különben teljesen mindegy, hogy ki kinek a rokona. A szabály az szabály. Illik betartani.
@@ -38,11 +48,11 @@ Hát ennyit érnek maguk, fiatalok a nagy tüntetéseikkel… Tudja, mire jó ez
 ─ Akinek van pénze ilyen terepjáróra, az a rendőröket is meg tudja venni élő súlyban ─ ingatta a fejét egy ősz hajú férfi. ─ Látták hétfőn a Kékfényt a tévében? Na kérem, hát ezek után csak üres szócséplés becsületről, meg erkölcsről beszélni.
 ─ Mókás dolog ezeket a több tízmilliós értékű terepjárókat rokkant parkolóban látni ─ fűzte tovább a szót a testes útitárs. ─ Érdekes, hogy van hozzá rokkant igazolványuk is az ablak mögött. Bezzeg az én sógorom, aki két mankóval jár, még a tavasszal beadta a kérelmét a parkoló igazolványra, és még a Mikulás se hozta meg neki. Nem vezetni akar, nem rokkant ellátást kér, csak azt, hogy a felesége mellé beülhessen az anyósülésre, és ne kelljen száz métereket mankóznia az áruházig. Külön felülvizsgálatra is behívták, de azóta is csak tologatják az aktát.
 ─ Hát persze, mert várják a csodát ─ nevetett föl egy fruska. ─ Tudják, hátha kinő!
- 
- 
- 
-![](http://www.soborbo.com/tagoston2/wp-content/uploads/2016/12/d_mtz20130114000-1024x576.jpg)
- 
+
+
+
+
+
 
 ─ Látják? ─ fordult el a hátsó ajtón felszállt nő ─ Ilyenek ezek mind! Ez a mai fiatalság.
 ─ Amelyet önök neveltek ilyenné, asszonyom! ─ hajolt meg felé szertartásosan a tüntetésekkel vádolt fiatalember. ─ Ezzel már Kádár Jánost se kárhoztathatják, mert immár huszonöt éve halott. A maguk nemzedéke csinálta a rendszerváltást!
@@ -74,12 +84,9 @@ Két magas, vállas, középkorú férfi ugrott, hogy ledobják a buszról a haj
 ─ Nem megyek! Ha megöltök, akkor se megyek! ─ hadarta a hajléktalan. ─ Úgy is van, csak öljetek meg, nektek mindent szabad…
 A két erős férfi nekigyürkőzött, hogy kiszedje az öreget a székek közül. Már a bakancsot is letépték a lábáról, amikor hozzájuk lépett egy harmadik.
 ─ Álljatok meg, fiúk! ─ mondta csendes, nyugodt hangon. ─ Én is polgárőr vagyok. Kifizetem ennek a szerencsétlen embernek a jegye árát. Üljön oda előre, a sofőr mellé. Ott senki se lesz a közelében. Rendben lesz így, sofőr úr? Asszonyom?
- 
+
 
 A sofőr rábólintott, visszaült a vezetőülésre. A busz tovább indult. Csend lett, szinte síri csend, csak a nő morogta halkan a fogai közt: „de hát akkor is büdös!...”
 December volt, advent időszaka. Hamar esteledett. Mire a végállomáshoz értek, felgyulladtak az utcai lámpák fényei. A városközpont irányában ezüstösen csillogtak a karácsonyi vásár reklám lámpafűzérei.
- 
-(Megjelent a [Pacsirta a diófán](http://www.soborbo.com/tagoston2/koetetek/pacsirta-a-diofan/) című kötetben)
- 
 
- 
+(Megjelent a [Pacsirta a diófán](http://www.soborbo.com/tagoston2/koetetek/pacsirta-a-diofan/) című kötetben)

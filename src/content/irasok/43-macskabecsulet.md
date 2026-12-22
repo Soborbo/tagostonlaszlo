@@ -1,9 +1,15 @@
 ---
-title: "T. Ágoston László: Macskabecsület"
-date: "2017-02-16"
-category: "Írások"
-excerpt: "Van az úgy, hogy az ember nem tudja eldönteni, melyik ujját harapja, mert mindegyik neki fáj. Így történt ez Durcival is. Kandúrként kapta a nejem az"
-heroImage: "/images/posts/macskabecsulet.jpg"
+title: "Macskabecsület"
+ajanlo: "Durciról kiderül, hogy nem kandúr, és a családnak döntenie kell. A műtét napján mindenki jobban izgul, mint hinné."
+mufaj: "állattörténet"
+temak: ["Durci, a macska", "Állatok", "Család"]
+kulcsszavak: ["ivartalanítás", "cica", "állatorvos", "szomszédasszony", "aggódás"]
+ev: 2006
+kor: "1990–2004"
+helyszin: "város, lakás"
+korosztaly: "minden korosztály"
+kotetek: [{"id": "csendelet-tigrissel", "sorrend": 9}, {"id": "durci", "sorrend": 10}]
+szavak: 1191
 ---
 
 Van az úgy, hogy az ember nem tudja eldönteni, melyik ujját harapja, mert mindegyik neki fáj. Így történt ez Durcival is. Kandúrként kapta a nejem az egyik kolléganőjétől, és amikor már teljesen belopta magát a szívünkbe ez az okos, játékos, bohém kis szőrgombóc, Maris néni, a szomszédasszonyunk kiderítette róla, hogy nőstény. Gyönyörű szép cicalány, akiért a kandúrok hamarosan szét fogják rágni a küszöbünket. No, de ez a dolognak csak az egyik oldala. Mit kezdjünk a születendő kiscicákkal?
@@ -11,14 +17,12 @@ Van az úgy, hogy az ember nem tudja eldönteni, melyik ujját harapja, mert min
 Maris néni döntött. Elviszi vidékre a rokonaihoz. Azok szívesen befogadnák, mert jó egerésznek látszik. Ott majd csak meglesznek valahogy a kölykei is. Mi is döntöttünk: nem adjuk. Durci a miénk, és az is marad. Legföljebb a nevét nem a kandúrból vezetjük le ezután, hanem a durcásból. No igen, de mi legyen a kölykeivel?
 
 Amikor a feleségem elvitte az állatorvoshoz a szokásos védőoltásra, megkérdezte tőle, mit lehetne tenni kiscica ügyben. Mármint azért, hogy ne szülessenek, mert nem lenne szívünk elpusztítani őket. Etetni meg képtelenség ennyi állatot. Nem is beszélve a ház lakóiról, meg Maris néni kutyájáról, meg...satöbbi... Azt mondta erre az orvos, hogy érti ő, nagyon is érti, miről van szó. Van egy kis műtéti beavatkozás, ami segít a dolgon... ivartalanítás. Az efféle városi szobacicáknál ezt szokták alkalmazni. Nem túl drága, a jószág is hamar fölépül a műtét után, és nincs gond az utódokra. Amint elmúlik a cica hét hónapos, meg lehet csinálni.
-
 – Mi az, hogy *meg lehet*? – zsörtölődött Maris néni. – Ha már nem hagytátok, hogy elvigyem vidékre, ahol nagyon jól érezte volna magát az egerek között, kutya kötelességetek, hogy ivartalaníttassátok. Még csak az kéne, hogy a ti büdös macskáitok fölverjék az én kis Morzsim nyugalmát. Bele is hülyülne szegénykém, nem tudná eldönteni, melyiket kergesse a sok buta macska közül. Ti meg siránkoznátok, hogy már megint megfojtotta valamelyiket. Arról nem is beszélve, mennyire összevesznék veletek, ha összekarmolnák a dögeitek... Hát hiányzik ez nekem?!
 – A jó szomszédságért mindent meg kell tenni – mondtam a nejemnek. – Ivartalanítunk. Nem nagy dolog; beleteszed a kosárba, elviszed az orvoshoz, a többit már ő elintézi.
 – Rendben van, de miért pont én? – kérdezett vissza a feleségem. – Miért nem te teszed bele a kosárba? Az oltás után is rám haragudott a Durci, mert fájdalmat okoztak neki. Napokba telt, mire ki tudtam engesztelni.
 – Jó, ezt belátom – mondtam –, de azt te is beláthatod, hogy nagyon furcsán néznének rám az emberek, ha én mennék végig a városon kosárral a karomon. Majd segítek az engesztelésben. Amíg te elviszed a rendelőbe Durcit, én hozok neki a piacról csirkemájat.
 
 No, ebben megegyeztünk, meg abban is, hogy együtt megyünk el érte a műtét után, mert úgy igazságos, hogy egyszerre lásson mindkettőnket, ha fölébred. Hát ez nem egészen úgy történt, ahogy elképzeltük. Nem látott az szegény semmit. Ott feküdt a műtőasztalon kiterítve. Hasán a szőr leborotválva, a seb valami zöldes színű fonallal összevarrva, kilóg a nyelve, meg a szájából valami cső...
-
 – Te jóságos Isten! – fordultam a zöld műtősköpenyt vető orvoshoz. – Él ez a jószág egyáltalán?
 – Természetesen él, csak el van kábítva – mondta. – Nézze, ha egy kicsit meghúzom a nyelvét, visszahúzza. Most így jó neki. Estére már akár lábra is állhat. Három nap múlva kontroll, egy hét múlva kiszedjük a varratokat. Két héten belül újra a szekrény tetején ugrálhat.
 
@@ -27,8 +31,6 @@ Csak néztem ezt a magatehetetlen, alig pihegő jószágot, amelyik sokkal inká
 Óvatosan belefektettük a kosárba és elindultunk vele hazafelé. A búcsúzásnál még a lelkünkre kötötte az orvos, hogy puha, meleg helyet készítsünk neki, s ne vegyük rossz néven, ha netán bepiszkít, mert ez most az állapotával jár. Az is lehet, hogy egy-két napig az ételt se fogadja el.
 
 A fürdőszobában teljesen kinyitottuk a radiátor csapját, hogy jó meleg legyen. Elé ágyaztunk Durcinak egy nagy párnára, s körberaktuk rongyokkal, hogy le ne essen róla. Simogattuk, becézgettük. A feleségem megnedvesített egy darab vattát, azt tette a cica nyelvére. Láttuk, hogy jólesik neki. Egy idő után már hunyorgott is, meg bólintott egy picit. Mintha azt mondta volna: „Örülök, hogy itt vagytok körülöttem, hogy törődtök velem.” Felváltva ücsörögtünk mellette. Őriztük, mint a nagy beteg embert szokás, és lestük minden kívánságát. Ha megmozdult, máris szóltunk a család többi tagjának: „Nézzétek, már a fülét is megmozdította!” vagy „ Oda nézz! Kunkorítja a farkát!” Én ígéretemhez híven megvettem neki a piacon a legszebb csirkemájat. Oda is vittem, a tenyeremből kínáltam, de csak lehunyta a szemét és elfordította a fejét. Pedig már a műtét előtti napon se kapott enni.
-
-[![](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/02/durci-1024x502.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/02/durci.jpg)
 
 – Ne erőltesd, ha nem kell neki – intett a feleségem –, majd kérni fogja, ha megéhezik. Inkább egy kis vizet csöpögtess a szájába. Azt biztosan elfogadja. – És valóban elfogadta. Kávéskanálból csöpögtettem a nyelvére. Erre akár magam is gondolhattam volna, de végtére is a nejem volt érettségi után vagy három hónapig segédápoló...
 

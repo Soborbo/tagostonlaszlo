@@ -1,8 +1,16 @@
 ---
-title: "Útravaló (Ars poetica helyett)"
-date: "2016-11-09"
-category: "Az íróról"
-excerpt: "Írásaim elbírálói többnyire roppant szűkszavú emberek. Immár három évtizede küldözgetem a novelláimat a szerkesztőségekbe, aztán vagy szó nélkül elfog"
+title: "Útravaló"
+ajanlo: "Az asztalos apa piros ceruzával húzza alá fia novellájában, hogy „EZ PEDIG NEM IGAZ!!” A műhelyben lezajló vitából egy egész életre szóló írói útravaló lesz."
+mufaj: "önéletrajzi írás"
+temak: ["Írói lét", "Család"]
+kulcsszavak: ["apa és fia", "asztalos", "igazmondás", "ars poetica", "novellaírás"]
+ev: 2006
+kor: "1957–1989"
+helyszin: "asztalosműhely, a szülői ház"
+korosztaly: "felnőtt"
+kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 1}, {"id": "hazatert-liliomok", "sorrend": 2}]
+szavak: 498
+valogatas: 20
 ---
 
 Írásaim elbírálói többnyire roppant szűkszavú emberek. Immár három évtizede küldözgetem a novelláimat a szerkesztőségekbe, aztán vagy szó nélkül elfogadják közlésre, vagy szó nélkül a papírkosárba dobják. Nem, ez így túlzottan sarkított és igaztalan. Joggal megsértődhetne miatta az a szerkesztő, aki veszi a fáradtságot, hogy válaszoljon. Valahogy így:
@@ -16,7 +24,6 @@ Sajnos kevés olyan ember akad, aki kertelés nélkül elmondja; mi nem tetszik 
 A következő hétvégén vonatra ültem és leutaztam hozzá.
 
 A szokottnál kissé hűvosebben fogadott. Tisztára sepert gyalupadján ott feküdt a bűnjel: a kihajtott újság az én novellámmal. Piros ceruzával aláhúzva a kifogásolt részek, s mellé írva nagybetűvel: “EZ PEDIG NEM IGAZ!!”
-
 – Ülj csak le – mondta -, majd én elmesélem neked, hogyan is volt az, amikor dédöregapád kitagadta a Terka nénédet! Össze-vissza firkálsz itt mindenfélle badarságot! Tulajdonképpen nem is tagadták ki. – És mondta, mondta, ízekre szedve a novellát, a mondatokat, sőt még a szavakat is. Olykor-olykor megpróbáltam ellentmondani, de hamarosan beláttam, hogy reménytelen vállalkozás. No meg érdekelt is a dolog, hiszen egészen más oldalról világította meg az általam kevésbé ismert részleteket, mint ahogy az én fantáziám kitöltötte az ismeretlen űrt.
 
 -Tudod, én csaak négy polgárit végeztem, meg az ipariskolát- mondta végül kissé megenyhülve.- Egész életemben csak gyalultam, fűrészeltem. Ez volt a dolgom. Szerettem volna én is a könyveket, de mindig csak este jutotttam hozzá az ágyban, lefekvés után az olvasáshoz. Többnyire el is aludtam rajta, anyád vette ki a kezemből. És nem azért, mert nem érdekelt… Hiába, no, a műhelyben nem nyolcórát dolgozott az ember. De azt azért megtanultam, hogy aki azt akarja, hogy higgyenek neki, annak csak az igazat szabad leírnia. Mindig csak az igazat! Ezt az egyet fogadd el apádtól útravalónak, fiam!

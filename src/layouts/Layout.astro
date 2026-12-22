@@ -6,9 +6,10 @@ import Footer from '../components/Footer.astro';
 interface Props {
   title: string;
   description?: string;
+  kep?: string;
 }
 
-const { title, description = 'T. Ágoston László író hivatalos weboldala' } = Astro.props;
+const { title, description = 'T. Ágoston László író hivatalos weboldala', kep } = Astro.props;
 ---
 
 <!doctype html>
@@ -19,6 +20,10 @@ const { title, description = 'T. Ágoston László író hivatalos weboldala' } 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {kep && <meta property="og:image" content={new URL(kep, Astro.site)} />}
     <title>{title} | T. Ágoston László</title>
   </head>
   <body class="bg-bg min-h-screen flex flex-col">

@@ -1,9 +1,15 @@
 ---
-title: "T. Ágoston László: Álmomban nagyhatalom voltam"
-date: "2017-04-13"
-category: "Írások"
-excerpt: "Álmomban nagyhatalom voltam. Pontosabban NAGYHATALOM csupa nagybetűvel. Nem holmi hatalmacska, piaci bábjátékos, hanem maga a MINDEN. Az volt a nevem,"
-heroImage: "/images/posts/diktatorok.jpg"
+title: "Álmomban nagyhatalom voltam"
+ajanlo: "Mit művelne az ember, ha ő lenne maga a Hatalom, aki előtt az istenek is meghajolnak? Gúnyos álombeli monológ a korlátlan önimádatról."
+mufaj: "szatíra"
+temak: ["Politika és közélet", "Bűn és erkölcs"]
+kulcsszavak: ["hatalom", "álom", "megfigyelés", "gőg", "háború"]
+ev: 2015
+kor: "2005–2017"
+helyszin: "álom, majd egy szoba heverője"
+korosztaly: "felnőtt"
+kotetek: [{"id": "menedek", "sorrend": 22}]
+szavak: 772
 ---
 
 Álmomban nagyhatalom voltam. Pontosabban NAGYHATALOM csupa nagybetűvel. Nem holmi hatalmacska, piaci bábjátékos, hanem maga a MINDEN. Az volt a nevem, hogy ÉN. És akkora voltam, hogy magam se láttam a végemet. Lehet, hogy nem is volt olyan, és rólam nevezték el a végtelent… Ezt még tisztázni kell, nehogy a végén még valaki kétségbe vonhassa. Valaki? Micsoda vérlázító szó ez! Hát lehet még VALAKI rajtam kívül is?
@@ -21,6 +27,5 @@ A minap nagyon unatkoztam. Sehol egy apró földrengés, sehol egy árvíz, de m
 No, hát ezt akartam mondani. Van még kérdés, hozzászólás, óhaj, sóhaj? Köszönöm. Így gondoltam én is.
 
 Álmomban NAGYHATALOM voltam. Nagyon nagy, szinte óriás. Nem ért fel hozzám se szó, se indulat. Az istenekkel kugliztam vasárnap délután, és elnyertem minden hatalmukat. Már éppen be akartam váltani a kaszinóban a zsetonokat, amikor felriadtam. A feleségem ült mellettem a heverőn és a lábát áztatta.
-
-‒ Mi történt? ‒ kérdeztem tőle bambán.
-‒ Semmi különös, édes fiam ‒ mondta rezignáltan. ‒ Kicsit többet ittál a kelleténél. Lefektettelek, hogy kialudd magad, közben meg áztatgatom a fájós, bütykös lábamat. Nem tudom, mit álmodhattál, de addig-addig forgolódtál, míg beleért a kezed a bilikomba. Pedig hányszor mondtam már, hogy jobban nézz körül, mielőtt lefekszel…
+– Mi történt? ‒ kérdeztem tőle bambán.
+– Semmi különös, édes fiam ‒ mondta rezignáltan. ‒ Kicsit többet ittál a kelleténél. Lefektettelek, hogy kialudd magad, közben meg áztatgatom a fájós, bütykös lábamat. Nem tudom, mit álmodhattál, de addig-addig forgolódtál, míg beleért a kezed a bilikomba. Pedig hányszor mondtam már, hogy jobban nézz körül, mielőtt lefekszel…

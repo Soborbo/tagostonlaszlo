@@ -1,0 +1,31 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const mind = (await getCollection('fejezetek')).sort((a, b) => a.data.sorrend - b.data.sorrend);
+  return mind.map((f) => {
+    const mu = mind.filter((x) => x.data.mu === f.data.mu);
+    const i = mu.indexOf(f);
+    return {
+      params: { id: f.data.mu, fejezet: f.id.split('/').pop() },
+      props: { f, elozo: mu[i - 1], kovetkezo: mu[i + 1], hanyadik: i + 1, osszes: mu.length },
+    };
+  });
+}
+const { f, elozo, kovetkezo, hanyadik, osszes } = Astro.props;
+const mu = (await getEntry('irasok', f.data.mu))!;
+const { Content } = await render(f);
+---
+
+<Layout title={`${f.data.title} – ${mu.data.title}`} description={`${mu.data.title}, ${hanyadik}. fejezet a ${osszes}-ből.`}>
+  <article class="max-w-[760px] mx-auto px-5 py-10 md:py-14">
+    <p class="mb-2"><a href={`/irasok/${mu.id}`} class="hivatkozas">{mu.data.title}</a> <span class="text-text-muted">{hanyadik}. fejezet, összesen {osszes}</span></p>
+    <h1 class="text-3xl md:text-4xl font-bold mb-8">{f.data.title}</h1>
+    <div class="olvaso"><Content /></div>
+    <nav class="lapozo" aria-label="Lapozás a fejezetek között">
+      {elozo ? <a href={`/irasok/${elozo.id}`}><span>Előző fejezet</span>{elozo.data.title}</a> : <i></i>}
+      {kovetkezo && <a href={`/irasok/${kovetkezo.id}`} class="text-right"><span>Következő fejezet</span>{kovetkezo.data.title}</a>}
+    </nav>
+  </article>
+</Layout>

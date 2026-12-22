@@ -1,9 +1,16 @@
 ---
-title: "T. Ágoston László: Édes Szülém"
-date: "2017-02-12"
-category: "Írások"
-excerpt: "Töpörödött, ráncos arcú öregasszony volt, ott lakott velünk szemben, egy rozzant, nádfedeles viskóban. Amikor apámék elmentek hazulról, mindig ő volt"
-heroImage: "/images/posts/szule.jpg"
+title: "Szüle"
+ajanlo: "Szemben lakott, egy nádfedeles viskóban, és mindenki csak Szülének hívta. Egy kisfiú emlékei az öregasszonyról, akinek nem lehetett saját gyereke, és aki őt a fiának fogadta."
+mufaj: "novella"
+temak: ["Gyerekkor", "Falu", "Öregség", "Betegség és halál"]
+kulcsszavak: ["dada", "özvegy", "gólya", "gyermektelenség", "elbutulás", "emlékezés"]
+ev: 2004
+kor: "1945–1956"
+helyszin: "falu"
+korosztaly: "minden korosztály"
+kotetek: [{"id": "bumerang", "sorrend": 1}, {"id": "nomos-tassi-novellak", "sorrend": 3}, {"id": "hazatert-liliomok", "sorrend": 5}]
+szavak: 953
+valogatas: 15
 ---
 
 Töpörödött, ráncos arcú öregasszony volt, ott lakott velünk szemben, egy rozzant, nádfedeles viskóban. Amikor apámék elmentek hazulról, mindig ő volt a dadánk. Mi, gyerekek sokáig még a nevét se tudtuk, mert mindenki csak Szülének szólította. Még nagyanyánk is, pedig hát ő nem sokkal lehetett fiatalabb nála. A korát csak akkor tudtam meg, amikor ráírták a fejfájára. Hetvenöt éves volt. Lehet, hogy csak nekem tűnt így, de majdnem húsz éven át ugyanazt az arcot láttam magam előtt, amelyet a koporsó eltakart.
@@ -23,22 +30,18 @@ Szüle éppen krumplit pucolt a konyhában, amikor közöltem vele az örömhír
 Az évek gyorsan peregtek, és egy idő után az én cókmókom is gazdátlanul hevert az asztal alatt. Szüle szemei mindig megteltek könnyel, amikor bemutattam neki az új ruhámat, vagy felolvastam egy-egy frissen költött versikémet. Mert nemcsak a dadám, hanem irodalmi zsengéim első bírája is volt. Meg kell hagyni, hogy jóval megértőbb, mint a későbbiek.
 
 Az én útjaim egyre hosszabbak lettek, kitágult körülöttem a világ. Az övé lassan zsugorodott. Már a temetőbe is csak a nagy ünnepek alkalmával ballagott ki. Sokszor még a déli harangszó is ágyban találta, s este a tyúkokkal feküdt.
-
 – Érzem, hogy indul már értem a papa – mondogatta. – Készülök én is... De ki fogja majd le a szememet, és egyáltalán, ki nyitja majd rám az ajtót, ha egyszer már nem tudok fölkelni? Jaj Istenem, mi lesz velem?!
 
 És sírt, zokogott, ráncos arcán patakokban folyt a könny.
 Egyik reggel nagyanyám szokatlanul korán fölébresztett.
-
 – Ugorj ki gyorsan az ágyból, kisfiam – mondta izgatottan -, nézd, mit csinál a Szüle!
 
 Álmosan, szinte tántorogva mentem az ablakhoz, és többször is meg kellett dörzsölnöm a szememet, hogy elhiggyem, nem álmodom. Szüle felborzolt hajjal, mezítláb taposta az artézi árok poshadt vizét, és hadonászva hívogatta már rég nem létező tyúkjait.
-
 – Pirikéim, piri-piri – piri... Gyertek haza, pirikéim, este van már!
 – Te jóságos Isten! Mi történhetett vele? – kérdeztem nagyanyámtól.
 – Én nem tudom. Tegnap még semmi baja nem volt, most meg már vagy fél órája ezt csinálja. Szóltam neki, de úgy tesz, mintha nem is hallaná.
 
 Gyorsan magamra kapkodtam a ruhámat és odamentem hozzá.
-
 – Mit csinál, Szülém? Csurom víz a ruhája. Megfázik, jöjjön be szépen!
 Rám bámult zavaros, tompa fényű szemével, és tovább ballagott az árokban.
 – Jöjjön, Ispán úr, keressük meg a tyúkokat! Elbitangoltak a mihasznák. Azt a lyukat meg be kell foltozni a kerítésen, mert mindig kiszöknek rajta!

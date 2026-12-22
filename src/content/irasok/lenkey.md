@@ -1,20 +1,22 @@
 ---
-title: "T. Ágoston László: Te segíts, aranyhajú!"
-date: "2018-11-01"
-category: "Írások"
-excerpt: "Az aradi vár börtöncellává alakított földszinti szobájában ült egy koszos priccsen. Tábornoki atillája gyűrött, pecsétes, a rangjelzés helyén felfesle"
-heroImage: "/images/posts/aradi-vertanuk.jpg"
+title: "Te segíts, aranyhajú!"
+ajanlo: "1849 szeptemberében Lenkey tábornok az aradi vár cellájában várja sorsát. Egyedül aranyhajú kedvesének emléke tartja benne a lelket."
+mufaj: "novella"
+temak: ["1848 és a Lenkeyek", "Szerelem és házasság", "Háború"]
+kulcsszavak: ["lenkey tábornok", "arad", "börtön", "szerafina", "hadbíróság"]
+ev: 2006
+kor: "19. század"
+helyszin: "Arad, várbörtön"
+korosztaly: "felnőtt"
+szavak: 686
 ---
 
 Az aradi vár börtöncellává alakított földszinti szobájában ült egy koszos priccsen. Tábornoki atillája gyűrött, pecsétes, a rangjelzés helyén felfeslett a varrás. Szeme alatt az átvirrasztott éjszakák szarkalábai, hosszú, hajdan nyalkán pödört bajsza belelóg ápolatlan szakállába. Révedező tekintettel mered maga elé, mint aki minden erejével el akarja feledni a jelent, hogy a múltból merítsen erőt az eljövendő borzalmak elviseléséhez.
-
 – Szerafina, te aranyhajú, most segíts! Ezt még túl kell élnem... – motyogta maga elé. – Szerafinám, egyetlen szőke angyalom...
 – Már megint az angyalkáját szólongatja – nevetgélt a szuronyos puskával sétálgató őr, s intett a társának, hogy figyeljen. Hosszúra nőtt szász legény volt az őr. Odaállt az ablakhoz, s kiöltötte a nyelvét a fogolyra. Ő meg felhördült, mint a láncra vert vad, felragadta a keze ügyébe eső tányért, és az ablakhoz vágta. Amikor kissé lecsillapodott a dühe, újra visszatért az ábrándjaihoz.
 – Látod, aranyhajú, mindig dühítenek. Az őrületbe akarnak kergetni. Jó néhány csatában megvertem őket, most ezzel törlesztenek. Ernst hadbíró azért faggat, hogy áruljam el a társaimat, és az én cellám elé küldi a legkomiszabb bakáit. Már minden ablakom kitört, nem tudom elviselni a kárörvendő vigyorukat. Egyedül te tartod még bennem a lelket, aranyhajú. Segíts nekem, hogy bátran állhassak hóhéraim elé!
 
 Fölállt, megtapogatta elézsibbadt tagjait, s az udvarra néző ablakhoz lépett.
-
-[![](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/03/aranyhaju-1024x576.jpg)](https://tagostonlaszlo.hu/https://tagostonlaszlo.hu/wp-content/uploads/2017/03/aranyhaju.jpg)
 
 – Két éve még milyen boldog voltam veled... Ugye te is, aranyhajú? Emlékszem, nyárutón, amikor együtt lovagoltunk atyád, Potocky gróf birtokán.... Arany hajad lobogott a szélben, a szemed kék, akár a felhőtlen ég... Tudom, soha se látlak többé, és az eget is legföljebb egyszer nézhetem meg, amikor a kivégzésre visznek. Aztán a kerületi bálon, Sztaniszlauban... hogy táncoltál, hogy nevettél... Arany hajad most is itt lóg a nyakamban medalionba zárva ereklyeként. De hol van már az a régi, büszke kapitány, és hol van Szerafina kontesz, a gondtalan, csacsogó kis angyal?
 
@@ -25,7 +27,6 @@ Tegnap levelet csempésztek át hozzám Töröktől. Azt írja, Görgeyt pénzen
 Két hónapja még ünnepelt tábornok voltam, *a hős Lenkey*. Négylovas hintóval készültem hozzád, hogy boldoggá tegyelek. És ki tudja, két hónap múlva nem fekszem -e temetetlen hullaként a várárokban?... Tudom, te most is aggódsz értem, hisz’ őszintén szeretsz, akár csak én téged, de lásd be, egyetlenem, számomra nem létezett más út. Te se becsülnél, ha megalkudtam volna. Elmenekülni, elfutni a hóhér elől? Hová? Kihez? Minek? Férfinak születtem, s ha Isten engedi, akként is halok meg.
 
 A folyosón kemény, csizmás léptek kopogtak végig, aztán rövid, katonás vezényszavak. Végül a főfoglár borízű hangja a nevét szólította:
-
 – Herr Lenkey, kommen Sie sofort!
 
 Kezére bilincset raktak, s két fegyveres őr kísérte a reggel óta ülésező hadbíróság elé. Aradon tizenhárom katonatársával várták az ítéletet, azon a napon ő volt a negyedik, összesen a tizennegyedik vádlott. Karl Ernst őrnagy, törzshadbíró feje fölött 1849. szeptember 14-ét mutatott a naptár...

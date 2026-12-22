@@ -1,0 +1,64 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Kep from '../../../components/Kep.astro';
+import KotetLapozo from '../../../components/KotetLapozo.astro';
+import TovabiIrasok from '../../../components/TovabiIrasok.astro';
+import { mindenIras, evSzoveg, olvasasiIdo, nagyKep } from '../../../data/irasok';
+import { kotetNev } from '../../../data/kotetek';
+
+export async function getStaticPaths() {
+  return (await mindenIras()).map((iras) => ({ params: { id: iras.id }, props: { iras } }));
+}
+
+const { iras } = Astro.props;
+const d = iras.data;
+const { Content } = await render(iras);
+const fejezetek = d.fejezetes
+  ? (await getCollection('fejezetek', (f) => f.data.mu === iras.id)).sort((a, b) => a.data.sorrend - b.data.sorrend)
+  : [];
+---
+
+<Layout title={d.title} description={d.ajanlo} kep={d.kepek[0] && nagyKep(d.kepek[0].fajl)}>
+  <article class="max-w-[760px] mx-auto px-5 py-10 md:py-14">
+    <header class="mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold mb-3">{d.title}</h1>
+      {d.alcim && <p class="text-lg text-text-light mb-2">{d.alcim}</p>}
+      <p class="text-text-muted">{[d.mufaj, evSzoveg(d), `${olvasasiIdo(d.szavak)} olvasás`].filter(Boolean).join(', ')}</p>
+      {d.jelzes.length > 0 && <p class="text-text-muted">Felnőtteknek ajánljuk ({d.jelzes.join(', ')})</p>}
+      {d.kotetek.length > 0 && (
+        <p class="text-text-muted">
+          Kötetben: {d.kotetek.map((k, i) => <>{i > 0 && ', '}<a href={`/konyvek/${k.id}`} class="hivatkozas">{kotetNev[k.id]}</a></>)}
+        </p>
+      )}
+    </header>
+
+    {d.kepek[0] && <Kep kep={d.kepek[0]} elso />}
+
+    <div class="olvaso">
+      <Content />
+    </div>
+
+    {fejezetek.length > 0 && (
+      <nav aria-label="Fejezetek" class="mt-8">
+        <h2 class="text-2xl font-bold mb-4">Fejezetek</h2>
+        <ol class="sm:columns-2 gap-10">
+          {fejezetek.map((f) => (
+            <li class="py-1.5 break-inside-avoid"><a href={`/irasok/${f.id}`} class="hivatkozas">{f.data.title}</a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
+
+    {d.kepek[1] && <div class="mt-10"><Kep kep={d.kepek[1]} /></div>}
+
+    {d.temak.length > 0 && (
+      <p class="mt-10">
+        <span class="font-semibold">Témák:</span>{' '}
+        {d.temak.map((t, i) => <>{i > 0 && ', '}<a href={`/irasok?tema=${encodeURIComponent(t)}`} class="hivatkozas">{t}</a></>)}
+      </p>
+    )}
+    <KotetLapozo iras={iras} />
+    <TovabiIrasok iras={iras} />
+  </article>
+</Layout>
