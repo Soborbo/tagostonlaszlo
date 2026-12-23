@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 18}]
 szavak: 1871
 jelzes: ["erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "a-masik-asszony-1.webp", "alt": "Lágy gomolyfelhők halvány égen", "szerzo": "Hatibacsi", "szerzoUrl": "https://pixabay.com/users/Hatibacsi-2248798/", "oldal": "https://pixabay.com/photos/squid-lajos-moss-clouds-light-2681996/", "forras": "Pixabay"}]
 ---
 
 Tóni, az életművész egyik éjjel azt álmodta, hogy meghalt. Sok hülyeséget összeálmodott már életében, de ekkorát még soha. Még hogy ő meghaljon… Ilyen még nem fordult elő vele e sártekén töltött hetvenöt esztendő alatt, és meg volt győződve róla, hogy nem is fog. No, de ha már megtörtént a dolog, nincs mit tenni, kíváncsian várta a folytatást. Annál is inkább, mert arra számított, hogy ha netán rosszra fordul a helyzet, legföljebb fölébreszti magát. Így tette ezt egész életében álmában és ébrenléti állapotában egyaránt. Ha valahol valami nem az ő kifinomult ízlésének megfelelően alakult, és ráadásul semmit nem tehetett ellene, csendben odébbállt, és úgymond’ hagyta a fenébe az egészet.

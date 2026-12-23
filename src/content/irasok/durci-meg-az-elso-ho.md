@@ -10,6 +10,7 @@ helyszin: "családi ház kerttel"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 8}, {"id": "durci", "sorrend": 8}]
 szavak: 1095
+kepek: [{"fajl": "durci-meg-az-elso-ho-1.webp", "alt": "Cirmos kismacska az ablakból nézi a hóesést", "szerzo": "guvo59", "szerzoUrl": "https://pixabay.com/users/guvo59-9285194/", "oldal": "https://pixabay.com/photos/cat-small-mackerel-watch-curious-4998257/", "forras": "Pixabay"}]
 ---
 
 Ez a december eleji nap se kezdődött másképp, mint a többi, a mi hét és fél – sőt, már majdnem nyolc – hónapos macskalányunk, Durci, mégis olyan furcsán viselkedett, mint egy igazi tinédzser. Föl – alá futkosott a szobában, akár a kerge birka. Elbújt az ágy alá, aztán hirtelen előugrott, fölrugaszkodott a székre, az asztalra, elkapta a fürdőköpenyem övét, annál fogva húzott volna valahová.

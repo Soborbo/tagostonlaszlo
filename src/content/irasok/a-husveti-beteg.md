@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 22}, {"id": "tapicskolo", "sorrend": 4}]
 szavak: 2117
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "a-husveti-beteg-1.webp", "alt": "Üres kórházi ágy a függönyös ablak mellett", "szerzo": "corgaasbeek", "szerzoUrl": "https://pixabay.com/users/corgaasbeek-905824/", "oldal": "https://pixabay.com/photos/concern-hopital-room-bed-new-928653/", "forras": "Pixabay"}]
 ---
 
 ─ Nagypénteken dolgozni… ─ dohogott a borostás képű, kialvatlan szemű műtőslegény, miközben a párnába egyre inkább eltűnni látszó beteget vizslatta. ─ Nagy ünnepre súlyos beteget… Ilyet is csak a Bata főorvos tud kitalálni. Mert ha ő van ügyeletben, végigpörögni kell a műtőnek. Melóbuzi. Én betolom, meg kitolom, ha csak az kell…

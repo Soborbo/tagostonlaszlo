@@ -11,6 +11,7 @@ helyszin: "Tass"
 korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 5}]
 szavak: 887
+kepek: [{"fajl": "37-uzenet-szuletendo-gyermekemnek-1.webp", "alt": "Nyitott Biblia egy régi fapadon", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/book-read-bible-knowledge-1870000/", "forras": "Pixabay"}]
 ---
 
 A múlt héten temettük el nagyapádat. Esős, szomorú márciusvégi nap volt. Mintha csak az életét példázta volna. Egész nap csöpörgött az eső, egymást kergették a felhők. Olykor már kitisztulni látszott az ég, aztán újra csak eleredt. A temető is olyan volt, mintha tűzvész pusztította volna. Kidobált régi sírkövek, a felperzselt gaz pernyéje beborította a mélyben korhadó csontokat; eleink csontját. Kell a hely az újaknak, a jövő halottainak...

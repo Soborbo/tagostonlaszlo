@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 4}]
 szavak: 1704
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "a-harani-lakodalom-1.webp", "alt": "Juhnyáj hűsöl egy nagy fa árnyékában a száraz domboldalon", "szerzo": "khfalk", "szerzoUrl": "https://pixabay.com/users/khfalk-36012/", "oldal": "https://pixabay.com/photos/tuscany-oak-forest-flock-of-sheep-2019330/", "forras": "Pixabay"}]
 ---
 
 Hét évig szolgált Jákób Háránban Lábánnál, a nagybátyjánál, hogy feleségül vehesse a gazda kisebbik lányát, Ráhelt. Furcsa egyesség volt ez, hiszen befogadta őt, mint jó rokon, de tudta, hogy bármilyen szigorú feltételt szabhat a maradás áraként, mert a fiú olyan nagy hibát vétett, amit soha sem bocsáthatnak meg neki az övéi. Nem elég, hogy egy tál lencséért megvette bátyjától az elsőszülöttségi jogot, még az atyai áldást is elorozta tőle. Lábán nem nagyon szerette a sógorát, Izsákot, így aztán inkább csak kuncogott a történteken, mintsem velük bosszankodott volna. Az meg, hogy a két fiatal – mármint Jákób és Ráhel, a gazda kisebbik lánya – első látásra egymásba szerettek, csupán arra emlékeztette, hogy a fiú szüleivel is valami hasonló történt egy emberöltővel előbb. Apja fia – gondolta, és ezen is csak mosolygott. A szolgálatként kiszabott hét esztendő meg olyan hosszú időnek tűnt, ami alatt bármi megtörténhet.
