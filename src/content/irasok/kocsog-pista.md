@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 10}]
 szavak: 615
+kepek: [{"fajl": "kocsog-pista-1.webp", "alt": "Cserépköcsög, tálak és bögrék egy fehér abrosszal terített asztalon", "szerzo": "VIVIANE6276", "szerzoUrl": "https://pixabay.com/users/VIVIANE6276-8115285/", "oldal": "https://pixabay.com/photos/medieval-times-table-pottery-pot-3772370/", "forras": "Pixabay"}]
 ---
 
 Maguk szeretik a szeszt? Én utálom, mint ördög a tömjénfüstöt. Csakhogy az ördög gyáva, én meg bátor vagyok. Nem futok el előle, nap mint nap megbirkózom vele. Egyelőre döntetlenre állunk. Én ledöntöm a torkomon, nehogy másban kárt tegyen. Olykor-olykor ő is ledönt engem a lábamról, de az első pont mindig az enyém.

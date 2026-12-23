@@ -9,6 +9,7 @@ kor: "időtlen"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 23}, {"id": "tapicskolo", "sorrend": 16}, {"id": "hazatert-liliomok", "sorrend": 28}]
 szavak: 523
+kepek: [{"fajl": "t-agoston-laszlo-profan-ima-1.webp", "alt": "Égő vékony gyertyák egy sötét templombelsőben, mögöttük világos ablak", "szerzo": "victoraf", "szerzoUrl": "https://pixabay.com/users/victoraf-8834956/", "oldal": "https://pixabay.com/photos/inside-candlelight-religion-3369157/", "forras": "Pixabay"}]
 ---
 
 Uram! Én nem csak teli tüdőből, de teljes szívből énekeltem a templomodban, hogy „Tebenned bíztunk eleitől fogva…” Mert gazdagnak teremtettél, Uram. A sok mezítlábas hadiárva közt nekem volt apám, aki az asztalra tegye a kenyeret, és volt Atyám, aki naponta megáldotta azt. Én azt is tudtam, hogy Te vagy, aki napközben vigyázod óvatlan lépteimet, s ha leszáll a Nap, megóvod álmomat. Soha nem robbant elhagyott akna a lábam alatt, és a szememet is megóvtad a színes robbanóceruzáktól, melyeket gonosz kezek szórtak a kíváncsi gyermekek közé.

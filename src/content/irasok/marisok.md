@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 15}, {"id": "hazatert-liliomok", "sorrend": 12}]
 szavak: 1299
 jelzes: ["szexuális utalások", "erős szavak", "erőszak"]
+kepek: [{"fajl": "marisok-1.webp", "alt": "Égő fali utcai lámpa alkonyatban, házsor fölött", "szerzo": "deceptionpics", "szerzoUrl": "https://pixabay.com/users/deceptionpics-13374701/", "oldal": "https://pixabay.com/photos/lamp-post-night-street-evening-4420668/", "forras": "Pixabay"}]
 ---
 
 A kertváros kihalt utcáin vihar utáni csend ült. Hazafelé ballagva ügyetlenül kerülgette az utcai lámpák sápatag, sárgás fényét fürdető tócsákat. Még a fülében csengett az átmulatott éjszaka harsány zsivaja, a régi cimborák, a húsz év előtti osztálytársak egymásra találó jókedve. Sokukat most látta először az érettségi bankett óta.

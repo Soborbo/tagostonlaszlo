@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 7}]
 szavak: 2465
 valogatas: 21
+kepek: [{"fajl": "garda-1.webp", "alt": "Fastég nyúlik a csendes tóba alkonyatkor", "szerzo": "kerttu", "szerzoUrl": "https://pixabay.com/users/kerttu-569708/", "oldal": "https://pixabay.com/photos/dock-lake-sunset-dusk-reflection-1365387/", "forras": "Pixabay"}]
 ---
 
 A garda ott feküdt a kerítés mellett, egy orgonabokor tövében. Üveges szemmel meredt a világba. Ívelt, karcsú teste mozdulatlanságba dermedt, csak a farka görbült föl kissé, mintha eliramodni készülne. Fölötte hatalmas kéklegyek cikáztak; fölrebbentek a közeledő léptek zajára.

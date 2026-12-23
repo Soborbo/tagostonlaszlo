@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 6}]
 szavak: 1578
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "mig-a-vonat-megerkezik-1.webp", "alt": "Üres vidéki vasúti peron a sínek mellett, nyári zöld fák és felhős ég alatt", "szerzo": "12019", "szerzoUrl": "https://pixabay.com/users/12019-12019/", "oldal": "https://pixabay.com/photos/hungary-railroad-railway-scenic-176588/", "forras": "Pixabay"}]
 ---
 
 A kisvárosi pályaudvar falai szinte ontották magukból a meleget az augusztusi napsütésben. A szemafor piros fénye is beleveszni látszott az ablaktáblák és félig felszáradt pocsolyák fényjátékába. Az éjszakai vihar emlékei. Csönd, unalom, bágyadt arcú utasok várták az immár fél órája késő vonatot. Bemondták. A sínekre dőlt fák miatt késik. Majd jön. Ezt mondta a forgalmista is, aki időnként kisétált a tárcsájával a sínek közé. Szétnézett jobbra, meg balra, bólintott aztán visszaült az irodájába a telefon mellé és várt tovább. Az idő neki dolgozik. Huszonnégy óra szolgálat, negyvennyolc szabad. Neki mindegy mikor jön, mennyit késik a vonat, csak baleset ne történjen. Beírja a naplóba, átadja a szolgálatot, és megy haza aludni. Ennyi. Csak balhé ne legyen…

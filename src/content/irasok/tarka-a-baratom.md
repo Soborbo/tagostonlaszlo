@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "falu, Balinka"
 korosztaly: "gyerek (6–12)"
 szavak: 934
+kepek: [{"fajl": "tarka-a-baratom-1.webp", "alt": "Fehér-barna foltos borjú a réten, víz közelében", "szerzo": "Elsemargriet", "szerzoUrl": "https://pixabay.com/users/Elsemargriet-1614842/", "oldal": "https://pixabay.com/photos/calf-graze-farm-meadow-spotted-5047987/", "forras": "Pixabay"}]
 ---
 
 Borcsa, nagyapám tehene megellett. Levélben kaptuk a hírt a tavasz végén, néhány héttel az iskola befejezése előtt. Nagy esemény volt ez a számomra, hiszen Borcsával nagyon jó barátságban voltam. Amikor náluk nyaraltam, én gondoztam; etettem, itattam. Nem egyszer előfordult, hogy még az éjszakát is vele töltöttem. Pontosabban az istálló fölött lévő szénapadláson, ahol bevackoltam magam az illatos szénába, és mindössze egy öreg pokrócot vittem magammal takarónak. No meg a vasvillát, hogy ha a jászolban elfogy a széna, rögtön dobhassak le neki.

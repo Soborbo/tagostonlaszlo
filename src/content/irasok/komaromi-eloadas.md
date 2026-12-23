@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Arad, Komárom"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 1618
+kepek: [{"fajl": "komaromi-eloadas-1.webp", "alt": "Régi, tintával írt kézírásos levél közelről", "szerzo": "Andrys", "szerzoUrl": "https://pixabay.com/users/Andrys-439428/", "oldal": "https://pixabay.com/photos/letter-calligraphy-ink-written-447577/", "forras": "Pixabay"}]
 ---
 
 Hölgyeim és Uraim!

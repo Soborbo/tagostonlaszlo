@@ -10,6 +10,7 @@ helyszin: "mesebeli falu"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 17}]
 szavak: 836
+kepek: [{"fajl": "mese-a-harom-szegenylegenyrol-1.webp", "alt": "Földút kanyarog a mezők közt színes hajnali ég alatt", "szerzo": "jplenio", "szerzoUrl": "https://pixabay.com/users/jplenio-7645255/", "oldal": "https://pixabay.com/photos/nature-landscape-heaven-panorama-3112448/", "forras": "Pixabay"}]
 ---
 
 Hol volt, hol nem volt – sajnos az Óperenciás tengeren is innen –, volt három ágrólszakadt szegény legény. Egyesek szerint nem is hárman voltak, hanem legalább hatan, de addig-addig toldozgatták – foltozgatták a kis koalíciócskájukat, hogy a végén már a jó édesanyjuk se tudta számon tartani őket. No, de a mesében mindig hárman vannak a szegény legények, így aztán a mama se számolgatott tovább.

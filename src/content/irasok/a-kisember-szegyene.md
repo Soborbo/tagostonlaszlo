@@ -10,6 +10,7 @@ helyszin: "Budapest, munkahely és lakás"
 korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 5}]
 szavak: 1318
+kepek: [{"fajl": "a-kisember-szegyene-1.webp", "alt": "Körző és töltőceruza egy rajzlapon, közelről.", "szerzo": "julianestanczyk", "szerzoUrl": "https://pixabay.com/users/julianestanczyk-16531407/", "oldal": "https://pixabay.com/photos/geometry-math-mathematics-science-5167943/", "forras": "Pixabay"}]
 ---
 
 Az utóbbi hónapokban egyre inkább elbizonytalanodott. Úgy érezte magát, mint aki egyik pillanatról a másikra egy teljesen új világba csöppent. Minden megváltozott körülötte. A nemrég még oly vidáman csipkelődő kollégák elkomorultak, árgus szemekkel figyelték egymást; ki kivel beszél, mit mond neki, s ha nem, hát miért nem mondja, hiszen neki tudnia kell!?

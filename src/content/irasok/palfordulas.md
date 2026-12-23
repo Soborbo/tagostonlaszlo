@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 18}]
 szavak: 4713
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "palfordulas-1.webp", "alt": "Régi macskakövek közelről, lapos fényben", "szerzo": "Kranich17", "szerzoUrl": "https://pixabay.com/users/Kranich17-11197573/", "oldal": "https://pixabay.com/photos/paving-stones-stones-road-7655820/", "forras": "Pixabay"}, {"fajl": "palfordulas-2.webp", "alt": "Háborgó víz, hullámok csapnak át egy facölöpsoron", "szerzo": "currens", "szerzoUrl": "https://pixabay.com/users/currens-302891/", "oldal": "https://pixabay.com/photos/sea-waves-groynes-ocean-waves-379252/", "forras": "Pixabay"}]
 ---
 
 A ciliciai Tarsusból való farizeus Saul, aki korábban sátorkészítéssel kereste a kenyerét szentül megfogadta, hogy akár a saját kezével öl meg minden olyan férfit, vagy nőt, aki a Krisztus követőjének vallja magát. Krisztusénak, aki az Isten országát hirdette, és azt beszélték róla, hogy halottakat támasztott fel, betegeket gyógyított, sőt maga is feltámadott a halottak közül, holott meg van írva, hogy a feltámadás csak az idők végén lehetséges. Aki pedig ellentmond ennek, az rászolgált a halálbüntetésre, de legalább arra, hogy bilincsbe verve hurcolják Jeruzsálembe bírái elé a törvényszolgák. Elment hát a főpaphoz, hogy a damaszkuszi zsidó felekezet vezetőihez címzett ajánló levelekkel lássa el őt. Miután megkapta a kért ajánlóleveleket, maga mellé vette a szolgáit és elindult Damaszkuszba.

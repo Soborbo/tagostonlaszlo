@@ -9,6 +9,7 @@ kor: "időtlen"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 1}]
 szavak: 942
+kepek: [{"fajl": "zseni-1.webp", "alt": "Két régi, kopott bőrkötéses könyv egymáson", "szerzo": "phydc", "szerzoUrl": "https://pixabay.com/users/phydc-2218105/", "oldal": "https://pixabay.com/photos/books-vintage-ancient-read-culture-4965334/", "forras": "Pixabay"}]
 ---
 
 Azt mondják a rossz nyelvek, hogy korunkban már nincsenek polihisztorok. Sokan vissza is sírják a sötét középkort, amikor még Michelangelók, meg Danték születtek. Bezzeg ma... Ma legföljebb egy-egy szakbarbár látja meg a környezetszennyezett napvilágot. És a nevek, a nevek! Ha még lenne is benne valamiféle szikrája a zseninek, hát lehet valaki ilyen névvel polihisztor, mint mondjuk Kovács, vagy Lakatos? Igenis, lehet. A polihisztória legújabb kutatásai szerint lehet.

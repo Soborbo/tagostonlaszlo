@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 5}]
 szavak: 1979
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "balvanyimadok-1.webp", "alt": "Régi, magas lábú televízió kopott fal előtt", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/tv-television-retro-classic-old-1844964/", "forras": "Pixabay"}]
 ---
 
 Miután Mózes kihirdette a nép közt Isten törvényét, újra fölment a Sínai-hegyre. Ott megállt, és várt. Isten szavára várt, hogy közelebb léphessen hozzá. Már hatodik napja felhő borította a hegy csúcsát, és úgy látták a lent állók, hogy nem történik semmi. A nép, az Egyiptomból kiszabadított, az évszázados rabság után fellélegzett Izrael népe csak állt a hegy lábánál, és nem értette, mi történik körülötte, mi történik vele. Isten, aki oly sok jelét adta a szeretetének, aki a népe megmentéséért elveszejtette az egész egyiptomi sereget, aki éjjel tűz-, nappal füstoszlop formájában előttük járt, vezette őket a pusztán át, most felhőbe burkolózott, és nem volt hajlandó megmutatni magát. Aztán a hetedik napon szólította Mózest a felhő közepéről, hogy magához engedje. Az emberek látták, hogy az Úr dicsősége tűzcsóvaként csapott fel a hegy csúcsán. Azt is látták, hogy Mózes bement a felhő, meg a tűzcsóva közepébe, és ott is maradt.

@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "falu, Balinka"
 korosztaly: "minden korosztály"
 szavak: 570
+kepek: [{"fajl": "a-mehkiralyno-bizalmasa-1.webp", "alt": "Méhek repülnek egy fa kaptár röpnyílása körül", "szerzo": "DominikRh", "szerzoUrl": "https://pixabay.com/users/DominikRh-12119308/", "oldal": "https://pixabay.com/photos/bees-beehive-flight-insects-7967049/", "forras": "Pixabay"}]
 ---
 
 Anyai nagyapámat, aki Balinkán volt kovácsmester, gyermekkoromban két dologért csodáltam. Azért, mert amikor a vörösen izzó lópatkókat elkezdte kalapálni a hegyes végű üllőn, úgy zengett a műhely, mintha nagymisére harangoztak volna. Amikor meg a nagybátyámmal, Bélával ketten verték a vasat, még cifrázták is az ütemet. Akár egy szép dalt is lehetett volna komponálni a kalapácsütések ritmusára. Úgy pattogott a szikra, mintha egy csillagszórót gyújtottak volna meg a műhelyben.

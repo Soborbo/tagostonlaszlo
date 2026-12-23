@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 21}]
 szavak: 1049
 valogatas: 43
+kepek: [{"fajl": "buksi-1.webp", "alt": "Nagy, bozontos fekete kutya lépked a füvön", "szerzo": "CarlosAndresCruz", "szerzoUrl": "https://pixabay.com/users/CarlosAndresCruz-12982333/", "oldal": "https://pixabay.com/photos/newfoundland-dog-dog-pet-terranova-6809305/", "forras": "Pixabay"}]
 ---
 
 Amennyire csak vissza tudok emlékezni, minden kutyánkat Buksinak hívták. Egyszerűen csak buksinak. Nem volt pedigréjük, előnevük, családfájuk. Korcs volt valamennyi. Szürke, barna, fekete korcsok, amelyeket valamelyik szomszédtól kaptunk ajándékba. Mindössze két erényük volt. A gazdikért dobogó, hatalmas szívük, és az, hogy egyik se volt harapós. Joggal kérdezhetik; miért erény az, ha egy házőrző kutya nem harap? Azért, mert az udvaron állt az asztalosműhely, ahol nagyon sokan megfordultak naponta. A Buksik egész nap ott heverésztek a gyalupad alatt a friss, gyantaszagú forgácsban, s még a fejüket se emelték föl, ha idegen lépett a műhelybe. Sokszor még a macska, nagyanyám mindenkori Bibikája is ott nyújtózkodott a hátukon. Hanem este, ha apám bezárta a vaskaput, rögtön megelevenedtek. Még egy denevér se szállhatott úgy el az udvar fölött, hogy meg ne ugatták volna. Ha meg netán valaki idegen ólálkodott az utcán, a házunk közelében, addig csaholtak az ablak alatt, míg ki nem ment valaki megnézni, mi történt. Így voltak nevelve.

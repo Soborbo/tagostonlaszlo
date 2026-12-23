@@ -10,6 +10,7 @@ helyszin: "kórház"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "menedek", "sorrend": 12}, {"id": "hazatert-liliomok", "sorrend": 27}]
 szavak: 1406
+kepek: [{"fajl": "korhazban-1.webp", "alt": "Üres kórházi ágy kapaszkodóval, éjjeliszekrényen sárga virág, mögötte ablak és kék paraván", "szerzo": "AndrzejRembowski", "szerzoUrl": "https://pixabay.com/users/AndrzejRembowski-2775184/", "oldal": "https://pixabay.com/photos/hospice-care-elderly-patient-4135835/", "forras": "Pixabay"}]
 ---
 
 Hárman feküdtek a négyágyas kórteremben, amikor a főnővér bekísérte Gyomait, és rámutatott az ablak mellett álló ágyra, hogy az lesz az övé. Egy fiatal nővér éppen az ágyneműt cserélte ki rajta. Aztán a többiek felé fordult:

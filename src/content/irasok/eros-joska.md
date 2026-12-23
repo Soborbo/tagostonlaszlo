@@ -10,6 +10,7 @@ helyszin: "falu, temető, tévéstúdió"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 46}]
 szavak: 1686
+kepek: [{"fajl": "eros-joska-1.webp", "alt": "Rozsdás vasvilla egy viharvert deszkafal előtt", "szerzo": "MabelAmber", "szerzoUrl": "https://pixabay.com/users/MabelAmber-1377835/", "oldal": "https://pixabay.com/photos/pitch-fork-prongs-tool-farming-tool-3068529/", "forras": "Pixabay"}]
 ---
 
 Öregapám mesélte, amikor még suttyó legényke voltam, tanúságtévőként az alábbi kis történetet. Ő is az öregapjától hallotta süvölvény korában, hogy okulhasson a régiek hibáiból. Egy szóval régen történt a dolog. Olyan régen, amikor még hatszeles gatyában jártak udvarolni a legények, és a bálban rézfokost forgattak a fejük fölött.

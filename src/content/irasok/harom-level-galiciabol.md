@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Galícia, Eger"
 korosztaly: "felnőtt"
 szavak: 1944
+kepek: [{"fajl": "harom-level-galiciabol-1.webp", "alt": "Régies boríték piros viaszpecséttel, mellette pecsétnyomó és viaszrúd", "szerzo": "sik-life", "szerzoUrl": "https://pixabay.com/users/sik-life-2171488/", "oldal": "https://pixabay.com/photos/letter-envelope-wax-seal-2742643/", "forras": "Pixabay"}]
 ---
 
 Egy ember jellemére, lelki gazdagságára sok mindenből lehet következtetni. A legjellemzőbbek azonban a magánlevelek, amelyekben csak a címzettel akarunk közölni valamit magunkról, örömeinkről, bánatunkról, a világhoz való viszonyunkról. Természetesen abban a tudatban írjuk le legbelsőbb titkainkat, hogy csak neki és senki másnak nem kerül a kezébe a levél. Lenkey János is ezzel a szándékkal írta meg a leveleit bátyjának, Károlynak, aki megőrizte őket, s leszármazottai is mintegy ereklyeként őrizték tovább. A dédunokának, Czagányi Lászlóné, szül. Lenkey Ágnesnek köszönhetjük, hogy közkinccsé válhatnak ezek a Galíciából érkezett levelek.

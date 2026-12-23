@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Arad, Eger"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 1247
+kepek: [{"fajl": "lenkey-tabornok-utja-1.webp", "alt": "Régi kőkereszt őszi temetőben, lehullott sárga levelek között", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/autumn-cemetery-cross-fall-2182010/", "forras": "Pixabay"}]
 ---
 
 Aradtól Egerig

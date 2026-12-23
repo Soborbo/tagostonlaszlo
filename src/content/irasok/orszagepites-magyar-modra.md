@@ -10,6 +10,7 @@ helyszin: "Magyarország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 34}]
 szavak: 579
+kepek: [{"fajl": "orszagepites-magyar-modra-1.webp", "alt": "Fanyelű kőműveskanál a járólapon, mögötte zöld bokrok", "szerzo": "klimkin", "szerzoUrl": "https://pixabay.com/users/klimkin-1298145/", "oldal": "https://pixabay.com/photos/master-ok-putty-knife-construction-1501487/", "forras": "Pixabay"}]
 ---
 
 Az ember egy szentimentális, örökké elégedetlen, nagyravágyó, elfuserált teremtmény. Ne tiltakozzanak, ne fujjoljanak, ne vitatkozzanak! Gondolják végig higgadtan, tudományos alapossággal, és be fogják látni, hogy igazam van. Ez természetes is, hiszen én mondom. Különben is tiltakozni a Parlamentben kell, aztán majd kétharmados többséggel megszavazzák, hogy jogos volt-e a tiltakozás. Aki fujjolni akar, menjen focimeccsre, ott még a bíró mamáját is szidhatja. Ha mindez megvolt, a vitának igazán semmi helye. Végtére is demokráciában élünk, s ha örökké vitatkoznánk, nem lenne időnk az országépítésre.

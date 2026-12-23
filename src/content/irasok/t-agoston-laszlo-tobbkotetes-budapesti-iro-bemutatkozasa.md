@@ -10,6 +10,7 @@ kor: "2005–2017"
 helyszin: "Tass, Szeged, Budapest"
 korosztaly: "felnőtt"
 szavak: 1577
+kepek: [{"fajl": "t-agoston-laszlo-tobbkotetes-budapesti-iro-bemutatkozasa-1.webp", "alt": "Töltőtoll kézzel teleírt, nyitott füzeten, faasztalon", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/notebook-notes-pen-writing-diary-1840276/", "forras": "Pixabay"}]
 ---
 
 *,,Minden bölcs, kinek gondolatait megismernem sikerült, arra tanított, hogy élni és írni úgy kell, mintha minden cselekedetünk utolsó lenne az életben, mintha minden leírt mondatunk után a halál tenne pontot.” (Márai Sándor)*

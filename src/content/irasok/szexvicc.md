@@ -9,6 +9,7 @@ kor: "2005–2017"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 20}]
 szavak: 169
+kepek: [{"fajl": "szexvicc-1.webp", "alt": "Lyukacsos sajtszeletek közelről", "szerzo": "lipefontes0", "szerzoUrl": "https://pixabay.com/users/lipefontes0-3076470/", "oldal": "https://pixabay.com/photos/cheese-breakfast-food-1972744/", "forras": "Pixabay"}]
 ---
 
 – Kovács úr! Maga szerint mi volt az év legjobb vicce?

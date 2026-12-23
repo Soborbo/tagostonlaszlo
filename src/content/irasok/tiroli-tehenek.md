@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "magyar otthon, Ausztria, Alpok"
 korosztaly: "felnőtt"
 szavak: 2406
+kepek: [{"fajl": "tiroli-tehenek-1.webp", "alt": "Kolompos tehén alpesi legelőn, mögötte fenyők és sziklás hegyoldal", "szerzo": "janfried", "szerzoUrl": "https://pixabay.com/users/janfried-35867165/", "oldal": "https://pixabay.com/photos/cow-mountains-pasture-tree-nature-10424528/", "forras": "Pixabay"}]
 ---
 
 – Hát, én rögtön eldobom az agyamat! – tette le az újságot Lőrinci. – Figyuzz, Bogi! Azt írják ezek az észlények, hogy Tirolban egy alpesi legelőn megtámadtak a tehenek egy turista-csoportot, és három embert halálra gázoltak. Nem a bikák, hanem a tehenek. Még ekkora baromságot! A tehén köztudottan az egyik legszelídebb háziállat. Mondhatni, hogy a szelídség szimbóluma. Úgy emlegetik őket, hogy a szelíd tehén, meg a jámbor ökör. A bika, az igen. Azzal én se szívesen találkoznék sík terepen. Emlékszel, amikor Erdélyben jártunk, ott masíroztak az utcán a tehenek? Reggel kihajtotta őket a legelőre a gulyás, este meg tele hassal hazaballagtak. Torockón még itatóvályúk is voltak az út mellett.

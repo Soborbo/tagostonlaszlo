@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 15}, {"id": "napijegy-a-holtagra", "sorrend": 11}]
 szavak: 1916
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "potnaszut-1.webp", "alt": "Üres pad hegyi tó partján, fák és sziklás hegyek között", "szerzo": "Franz26", "szerzoUrl": "https://pixabay.com/users/Franz26-1553839/", "oldal": "https://pixabay.com/photos/mountains-lake-bench-trees-alps-6304080/", "forras": "Pixabay"}]
 ---
 
 Hárman álltak a megállóban autóbuszra várva. Pista, a kefefrizurás, kigyúrt izmú, jóképű, harmincas fiatalember, Feri, a dérütötte ötvenes, meg Zsiga, az ülepig érő homlokú, nyugdíjba készülő veterán.

@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 8}, {"id": "nomos-tassi-novellak", "sorrend": 8}, {"id": "hazatert-liliomok", "sorrend": 10}]
 szavak: 1126
+kepek: [{"fajl": "bela-cigany-bucsuja-1.webp", "alt": "Hegedű és vonó sötét háttér előtt", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/bowed-instrument-violin-1853324/", "forras": "Pixabay"}]
 ---
 
 " Minden emberi lény szabadon születik

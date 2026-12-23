@@ -10,6 +10,7 @@ helyszin: "Balaton-part, móló"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 13}, {"id": "hazatert-liliomok", "sorrend": 11}]
 szavak: 1647
+kepek: [{"fajl": "balin-ecetben-1.webp", "alt": "Balatoni part és móló, a távolban egy horgász alakja", "szerzo": "ivabalk", "szerzoUrl": "https://pixabay.com/users/ivabalk-782511/", "oldal": "https://pixabay.com/photos/lake-balaton-pier-bridge-fisherman-968734/", "forras": "Pixabay"}]
 ---
 
 A víz áttetszően tiszta volt, és vakítóan verte a mólón gubbasztó pecsenye barnára sült horgászok képébe az augusztusi napsugarakat. Nem voltak sokan, inkább csak az a néhány messziről jött üdülővendég, akik hazatérve szerették volna elkápráztatni a barátaikat széttárt karokkal mutatva, mekkora halat fogtak a Balatonon. Nem a faluvégi, vagy városszéli bányatavon, ahova mindig csak a felét telepítik annak, amit a faliújságra kiír a horgászegyesület elnöke, hanem azon az igazi, nagy vízen, Közép – Európa legnagyobb állóvizén, a Ba – la – to – non. Igen, ott, ahol az a híres – nevezetes balatoni fogas lakik. Mert az aztán az igazi hal, minden süllők királya, minden horgász legmerészebb álma, a fogas.

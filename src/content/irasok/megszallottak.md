@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 15}]
 szavak: 1874
 jelzes: ["erőszak"]
+kepek: [{"fajl": "megszallottak-1.webp", "alt": "Sötét viharfelhők tükröződnek egy csendes vízen, a távolban hegy", "szerzo": "jplenio", "szerzoUrl": "https://pixabay.com/users/jplenio-7645255/", "oldal": "https://pixabay.com/photos/ocean-mountain-sunset-island-3740996/", "forras": "Pixabay"}]
 ---
 
 A Genezáret-tó partjára ment Jézus a tizenkét kiválasztottal, hogy ott folytassa a tanítást. Az emberek köré gyűltek, és egyre nőtt a tömeg, mely hallani akarta a prédikációt. Végül, hogy mindenki láthassa őt, és hallhassa a hangját, egy hajóra szállt, a sokaság pedig a parton állva figyelte. Amikor befejezte a tanítást, és esteledvén elbocsátotta a sokaságot, így szólt a tanítványokhoz:

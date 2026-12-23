@@ -10,6 +10,7 @@ helyszin: "Kánaán, Hárám, Magyarország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 3}]
 szavak: 3988
+kepek: [{"fajl": "ikerszulottek-1.webp", "alt": "Tál vörös lencse sötét faasztalon, mellette hagyma és piros paprika", "szerzo": "SEMSEMS", "szerzoUrl": "https://pixabay.com/users/SEMSEMS-440870/", "oldal": "https://pixabay.com/photos/background-food-fruit-bowl-4620888/", "forras": "Pixabay"}, {"fajl": "ikerszulottek-2.webp", "alt": "Legelő juh- és kecskenyáj a zöld dombok között, sötét felhők alatt", "szerzo": "Kanenori", "szerzoUrl": "https://pixabay.com/users/Kanenori-4749850/", "oldal": "https://pixabay.com/photos/landscape-hilly-grazing-sheep-goat-4773879/", "forras": "Pixabay"}]
 ---
 
 Az ikrekre szokták mondani, hogy olyan egyformák, mint két tojás. Olykor a szülőanyjuk se tudja megkülönböztetni őket. Általában ez így igaz is, de mint tudjuk, a kivételek erősítik a szabályt. Efféle kivétel volt egykor Ézsau és Jákób, Izsák és Rebeka fiai is.

@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "bumerang", "sorrend": 1}, {"id": "nomos-tassi-novellak", "sorrend": 3}, {"id": "hazatert-liliomok", "sorrend": 5}]
 szavak: 953
 valogatas: 15
+kepek: [{"fajl": "42-t-agoston-laszlo-edes-szulem-1.webp", "alt": "Nádfedeles, fehérre meszelt parasztházak szépiatónusú képen", "szerzo": "Zsolt71", "szerzoUrl": "https://pixabay.com/users/Zsolt71-3428504/", "oldal": "https://pixabay.com/photos/lake-balaton-szigliget-village-2109577/", "forras": "Pixabay"}]
 ---
 
 Töpörödött, ráncos arcú öregasszony volt, ott lakott velünk szemben, egy rozzant, nádfedeles viskóban. Amikor apámék elmentek hazulról, mindig ő volt a dadánk. Mi, gyerekek sokáig még a nevét se tudtuk, mert mindenki csak Szülének szólította. Még nagyanyánk is, pedig hát ő nem sokkal lehetett fiatalabb nála. A korát csak akkor tudtam meg, amikor ráírták a fejfájára. Hetvenöt éves volt. Lehet, hogy csak nekem tűnt így, de majdnem húsz éven át ugyanazt az arcot láttam magam előtt, amelyet a koporsó eltakart.

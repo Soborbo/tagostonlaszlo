@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Mexikó, Puebla"
 korosztaly: "felnőtt"
 szavak: 1711
+kepek: [{"fajl": "lenkey-tizedes-1.webp", "alt": "Agaveültetvény, mögötte mexikói település és dombok felhős ég alatt", "szerzo": "germanlopez", "szerzoUrl": "https://pixabay.com/users/germanlopez-5313506/", "oldal": "https://pixabay.com/photos/mexico-agave-tequila-2297024/", "forras": "Pixabay"}]
 ---
 
 Dióhéjban az előzményekről. Mexikót elsőként a spanyolok hódították meg 1519-21-ben, s megalapították az Új – Spanyol Királyságot, mely 1810-ig, a dél – amerikai függetlenségi háború kitöréséig konzerválta a feudális viszonyokat. Majd új hódítóként jelentkezett az USA, s az 1846 – 48-as háború eredményeként hatalmas területet vett el az országtól. 1861-ben jóvátételi igények ürügyén angol – francia – spanyol intervenció indult Mexikó ellen, s III. Napóleon francia császár alárendelt császárságot akart ott létrehozni. Ehhez nyerte meg eszközül Ferenc Károly osztrák főherceg fiát, Miksát, akit azután trónra is ültetett Mexikóban.

@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tapicskolo", "sorrend": 10}]
 szavak: 1384
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "cserepkalyha-koksszal-1.webp", "alt": "Izzó széndarabok közelről", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/bbq-barbecue-coals-flame-grill-810545/", "forras": "Pixabay"}]
 ---
 
 Nehezen gyógyult a második műtét után Tari Mihály lába. Az orvos azzal nyugtatta, hogy bizony, a szilánkos törés nagyon makacs dolog, nem lehet sürgetni a regenerálódást. Már az is nagy dolog, hogy egyáltalán meg tudták menteni a lábát. De hogy is juthatott eszébe ilyen őrültség, hogy a legelemibb biztosítás nélkül, csak úgy nekitámasztja a hosszú létrát a ház falának, és a tomboló viharban fölmegy a tetőre cserepeket igazgatni?

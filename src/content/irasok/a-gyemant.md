@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 3}, {"id": "nomos-tassi-novellak", "sorrend": 25}]
 szavak: 563
 valogatas: 66
+kepek: [{"fajl": "a-gyemant-1.webp", "alt": "Régi fa asztalosműhely gyalupaddal és szerszámokkal", "szerzo": "Falkenpost", "szerzoUrl": "https://pixabay.com/users/Falkenpost-1987955/", "oldal": "https://pixabay.com/photos/mill-grain-mill-wheat-mill-grain-1654462/", "forras": "Pixabay"}]
 ---
 
 Apám, mint falusi asztalosmester, ablaküvegezéssel is foglalkozott. Ha üveget vágott, először gondosan lesöpörte a gyalupadját, ráterített egy puha pokrócot, s arra tette az üvegtáblát. Aztán gondosan bejelölte a méretet, beállította a nagyvonalzót, és elővette a szemüvegtokból a gyémántot. Igen, gyémántnak nevezték az üvegvágót, mert a végébe egy kis, kemény kő volt forrasztva, amelyik úgy vágta az üveget, mint kés a vajat. Vékonyka, ciripelő hangot hallatott, amint végighúzta az átlátszó táblán. Hasonlót a tücsök zenéjéhez. Egy csík maradt utána az üvegen. Olyasféle, mint amit a korcsolya hagy a jégen, ha jól megélezték. Aztán a két mutató – és hüvelykujja közé vette az üvegtáblát, kissé meghajlította, s úgy végighasadt a karcolás mentén, mintha soha se lett volna egyben.

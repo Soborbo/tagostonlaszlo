@@ -10,6 +10,7 @@ helyszin: "gyári műhely"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 8}]
 szavak: 394
+kepek: [{"fajl": "husvet-keddje-1.webp", "alt": "Fonott demizsonok sora polcon, előttük kosarakban szőlő", "szerzo": "KatarzynaTyl", "szerzoUrl": "https://pixabay.com/users/KatarzynaTyl-2575567/", "oldal": "https://pixabay.com/photos/wine-production-basement-alcohol-1693022/", "forras": "Pixabay"}]
 ---
 
 Húsvét keddjén nagyon akadozva indult a munka a gyárunkban. Micsoda? Hogy csak húsvét vasárnap és hétfő van? Hogy a kedd már nem is tartozik a húsvéthoz? Maguknál lehet, hogy ilyen a naptár, de nem nálunk. Mert ugye vasárnap készülünk a locsolásra. Hétfőn öntözünk és iszunk, kedden meg iszunk, és föllocsolnak bennünket. Ez a menetrend.

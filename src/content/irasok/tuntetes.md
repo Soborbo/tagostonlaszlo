@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 17}]
 szavak: 2126
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "tuntetes-1.webp", "alt": "Két ember háttal ül egy libegőn az erdős völgy fölött", "szerzo": "music4life", "szerzoUrl": "https://pixabay.com/users/music4life-19559/", "oldal": "https://pixabay.com/photos/cable-car-gondola-high-transport-2413098/", "forras": "Pixabay"}]
 ---
 
 Amint ballagott át a zebrán a villamosmegállóhoz, látta, hogy a

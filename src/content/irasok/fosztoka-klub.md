@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 15}]
 szavak: 718
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "fosztoka-klub-1.webp", "alt": "Régi facsipeszek sora a ruhaszárító kötélen", "szerzo": "RyanMcGuire", "szerzoUrl": "https://pixabay.com/users/RyanMcGuire-123690/", "oldal": "https://pixabay.com/photos/peg-clothespin-clothes-peg-wooden-238525/", "forras": "Pixabay"}]
 ---
 
 A minap találkoztam a szomszédommal a lépcsőházban. Jól megnéztük egymást, még körbe is szaglásztuk, s már-már mentünk volna tovább a dolgunkra, amikor váratlanul megszólalt.

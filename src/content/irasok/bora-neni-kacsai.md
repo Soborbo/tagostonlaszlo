@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 18}]
 szavak: 631
+kepek: [{"fajl": "bora-neni-kacsai-1.webp", "alt": "Fehér kacsák pihennek egy falusi udvaron", "szerzo": "shurikschukin", "szerzoUrl": "https://pixabay.com/users/shurikschukin-23633539/", "oldal": "https://pixabay.com/photos/ducks-birds-backyard-white-ducks-6678200/", "forras": "Pixabay"}]
 ---
 
 Bora néni, a szomszédasszonyunk, jól megtermett asszonyság volt. Egyszer kihallgattam a felnőttek beszélgetését. Pista bácsi, a fuvaros azt mondta rá; olyan, akár egy muraközi ló. Józsi bácsi, az öccse meg azt felelte erre, hogy egyesben is elhúzná a hármas ekét. Nem értettem egészen, miről is van szó, de azt sejtettem, hogy valami huncutság bújik meg a szavak mögött. Egyszer meg is kérdeztem Bora nénitől, hogy szokott-e szántani, de azt válaszolta, hogy nem. Minek is szántana, hiszen az férfi munka, neki meg szülésznő a tanult mestersége. Ez igaz is, mert nagyanyám mondta, hogy engem is ő segített a világra. Volt ugyan néhány hold földjük, de miután meghalt a férje a háborúban, kiadta valakinek felesbe. Kacsát, libát, tyúkot tartott az udvarban, meg gyöngytyúkokat fenn az eperfa tetején.

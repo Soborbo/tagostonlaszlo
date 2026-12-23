@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 6}]
 szavak: 414
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "nyelvi-dilemma-1.webp", "alt": "Régi, fadobozos televízió egy szobában", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/tv-television-vintage-oldschool-2619649/", "forras": "Pixabay"}]
 ---
 
 Nézem a tévéhíradót. Azt mondja a bemondó; „várjuk telefonjaikat, de küldhetnek e – mailt és SMS – t is.”

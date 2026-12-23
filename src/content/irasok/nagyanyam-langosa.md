@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 5}, {"id": "a-bicskafalo-csuka", "sorrend": 17}]
 szavak: 832
+kepek: [{"fajl": "nagyanyam-langosa-1.webp", "alt": "Frissen sült cipók a lángoló kemence előtt", "szerzo": "jpduretz", "szerzoUrl": "https://pixabay.com/users/jpduretz-3744042/", "oldal": "https://pixabay.com/photos/oven-bread-wood-fire-homemade-2093022/", "forras": "Pixabay"}]
 ---
 
 Nézegetem a sarki lángossütő hatalmas táblára pingált napi ajánlatát. Tulajdonképpen nem is vagyok éhes, csak úgy unaloműzőként böngészgetem az előttem álló étlapot. Kóstolgatom, forgatom a számban az ízeket, hogyha netán mégis egyszer rászánnám magam, melyikbe harapnék legszívesebben. A burgonyás? Nem rossz. Finom, puha a tésztája, itt – ott felfújta az olaj sütés közben. A közepe papírvékonyra sült, szinte csörög az ember foga alatt. A káposztás? Érdekes íze van. Mit érdekes? Finom. Talán még egy csipetnyi sót bele... Borsot? Azt is lehet, de akkor annak már ízes a neve. Így sorjáznak végig; a nevük a táblán, az ízük a nyelvem alatt. Hmm... Már számolni se győzöm, hányan vannak, de akárhányan lennének is, egy mindig hiányozna közülük. A legszebb, a legjobb, a legízesebb; gyermekkorom egyik nagy élménye: nagyanyám tejfölös lángosa.

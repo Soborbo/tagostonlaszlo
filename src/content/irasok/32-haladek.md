@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 1}, {"id": "hazatert-liliomok", "sorrend": 29}]
 szavak: 1960
 valogatas: 13
+kepek: [{"fajl": "32-haladek-1.webp", "alt": "Horgászbotok a nádas tóparton, a víz fölött lemenő nap.", "szerzo": "Pipsimv", "szerzoUrl": "https://pixabay.com/users/Pipsimv-18002/", "oldal": "https://pixabay.com/photos/fishing-eve-sunset-lakeside-334973/", "forras": "Pixabay"}]
 ---
 
 Bizony ez véresnek látszik ‒ nézegetem gondterhelten az alsónadrágomat hajnaltájban a fajanszon üldögélve. ‒ Lehet, hogy felsértettem magam valahol, valamivel? De hol, mikor, hogyan? Semmi nem jut az eszembe. Sehol egy okos, vagy buta gondolat. Az is lehet, hogy a cékla festette meg, amit tegnap ettünk. Igen, ez lehet a megoldás, mert semmi se fáj, semmi se szúr… Legföljebb a gondolat, hogy hetvenen túl már olykor kopogtatás nélkül nyit be az emberhez a kaszás. Ha elmondanám a feleségemnek, biztosan megijedne. Azonnal összecsomagolna, és meg se állna velem az orvosi ügyeletig, vagy a kórház sürgősségi osztályáig. No igen, de ő szerencsére alszik, s nem is sejti min tipródom én itt a mellékesben.

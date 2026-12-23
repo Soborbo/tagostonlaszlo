@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 15}, {"id": "nomos-tassi-novellak", "sorrend": 31}]
 szavak: 1344
+kepek: [{"fajl": "utikos-1.webp", "alt": "Két fiatal bárány egymáshoz bújva a réten", "szerzo": "neelam279", "szerzoUrl": "https://pixabay.com/users/neelam279-9820894/", "oldal": "https://pixabay.com/photos/lambs-animals-young-sheep-mammals-10194539/", "forras": "Pixabay"}]
 ---
 
 Nálunk a szüret elképzelhetetlen volt birkapörkölt nélkül. Szőlő nélkül talán meg lehetett volna tartani ezt a rokonokat, barátokat egybegyűjtő nagy őszi ünnepet, hiszen a férfiak mind a tavalyi borocskát ízlelgették, meg az előszüreti murcit, az asszonyokat meg jobban érdekelték a legújabb falusi pletykák. Nagyanyám birkapörköltjére azonban egyaránt fájt a foga valamennyinek. Szüret előtt nemcsak a hordókat mosták, a pincét takarították ki alaposan, hanem a műhelyt is. Ezen a napon ugyanis megszűnt az a helyiség asztalosműhelynek lenni. Nektártól csöpögő présház lett belőle, míg az utolsó csepp must is le nem csorgott a pincében sorakozó hordókba.

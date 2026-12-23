@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 19}]
 szavak: 686
+kepek: [{"fajl": "a-hatalom-termeszetrajza-1.webp", "alt": "Üres, régi karszék vaskályha és szétszórt könyvek, papírok mellett", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/chair-old-papers-books-mess-2589501/", "forras": "Pixabay"}]
 ---
 
 Hazai, valamint nemzetközi jó hírére és elismertségére való tekintettel kutatóintézetünk nyerte meg azt a pályázatot, melyet a hatalom természetrajzának tudományos kutatására és leírására hirdetett meg a Hat – Alom.

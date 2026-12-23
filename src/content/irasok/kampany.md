@@ -10,6 +10,7 @@ helyszin: "óvoda"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 9}]
 szavak: 638
+kepek: [{"fajl": "kampany-1.webp", "alt": "Színes fa építőkockák és játékvonat egy asztalon", "szerzo": "Carola68", "szerzoUrl": "https://pixabay.com/users/Carola68-15252460/", "oldal": "https://pixabay.com/photos/building-blocks-module-4913375/", "forras": "Pixabay"}]
 ---
 
 A minap hallottam a rádióban, hogy nemdohányzó klubot alakítottak az egyik szakközépiskola első osztályos tanulói. Nagy dolog ám ez, kérem! A nevelés csúcsa. A tizennégy – tizenöt éves gyerekek önként, mondhatni dalolva elhatározták, hogy leszoknak a dohányzásról. Az egyik elmondta, hogy ő már két évvel ezelőtt is megpróbált lemondani róla, de nem volt hozzá elég akaratereje. Most majd a kampány segít...

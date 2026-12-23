@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "az Üveghegyen túli nagyerdő"
 korosztaly: "minden korosztály"
 szavak: 1053
+kepek: [{"fajl": "ki-is-az-a-mikulas-1.webp", "alt": "Rénszarvas az erdőben, fiatal fenyők között", "szerzo": "LTapsaH", "szerzoUrl": "https://pixabay.com/users/LTapsaH-2465371/", "oldal": "https://pixabay.com/photos/deer-antler-animal-reindeer-forest-6781976/", "forras": "Pixabay"}]
 ---
 
 Üzenetet hozott a postagalamb az Üveghegyen túli szél zúgatta nagyerdőbe. A Télapó üzent, hogy az Északi-sarkon megolvadtak a jéghegyek, olvadnak a hóborította bércek, és elöntötték a síkságot a megáradt gleccserfolyók. Ilyen körülmények között nem tud elindulni a rénszarvas húzta szánnal, hogy az egész Földet körüljárva egyetlen éjszakán ajándékozzon meg minden gyereket. Éppen ezért úgy döntött, hogy áthelyezi a székhelyét az Üveghegyen túli szél zúgatta nagyerdőben, az ősvadon háborítatlan ősfái közt virágzó Brillkirályságba. Bízik benne, hogy Leo császár és udvartartása megtiszteltetésnek tekinti és teljes uralkodói súlyával támogatja ezt az elhatározását.

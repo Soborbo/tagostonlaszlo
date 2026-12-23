@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "falu széle, erdő mellett"
 korosztaly: "felnőtt"
 szavak: 376
+kepek: [{"fajl": "a-nyuzott-hintalo-1.webp", "alt": "Kopott festésű, kék talpú fa hintaló a szabadban, fű és homok mellett", "szerzo": "_Alicja_", "szerzoUrl": "https://pixabay.com/users/_Alicja_-5975425/", "oldal": "https://pixabay.com/photos/konik-toy-rocking-horse-wooden-3540393/", "forras": "Pixabay"}]
 ---
 
 Lajcsi szülei a falu végén, közvetlenül az erdő szélén laktak. Amikor az édesanyja befejezte a házi munkát, gyakran kisétált vele a fák közé. Letelepedtek egy tisztásra, és hallgatták a madarak füttyét, a nagyobb vadak neszezését. Mire hároméves lett a hangjáról fölismert szinte minden ott élő állatot.

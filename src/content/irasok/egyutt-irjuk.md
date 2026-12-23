@@ -10,6 +10,7 @@ helyszin: "lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "durci", "sorrend": 23}]
 szavak: 630
+kepek: [{"fajl": "egyutt-irjuk-1.webp", "alt": "Alvó cirmos macska zöld takarón, páfránylevél alatt", "szerzo": "Nennieinszweidrei", "szerzoUrl": "https://pixabay.com/users/Nennieinszweidrei-10084616/", "oldal": "https://pixabay.com/photos/tomcat-cat-domestic-cat-pet-8769861/", "forras": "Pixabay"}]
 ---
 
 Az ilyen fülledt, meleg júliusi éjszakák után, amikor még hajnaltájban is huszonhét fokot mutat a szobában a hőmérő, nem könnyű kitápászkodni az ágyból. Nem, nem a takaró súlya miatt, mert ilyenkor még az az egy szál lepedő is soknak tűnik, hanem az a bágyadt, langyos lustaság, ami meglepi az embert. No, de Durci órája ilyenkor is pontos. Nyolc óra van, kelni kell! Óvatosan fölkapaszkodik az ágyra, leül mellém a párnára, és addig bökdösi az orromat, míg föl nem ébredek.

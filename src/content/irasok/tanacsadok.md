@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "mesebeli nagyerdő"
 korosztaly: "felnőtt"
 szavak: 1072
+kepek: [{"fajl": "tanacsadok-1.webp", "alt": "Varjak csapata egy fa csupasz ágain", "szerzo": "falco", "szerzoUrl": "https://pixabay.com/users/falco-81448/", "oldal": "https://pixabay.com/photos/birds-tree-branch-swarm-705043/", "forras": "Pixabay"}]
 ---
 
 Sötét, gonosz erők támadnak az Üveghegyen, meg a Brilltengeren is túli szél zúgatta nagyerdőre. Már akkor megjósolta ezt a Fehér holló, Leó császár udvari jósnője, mielőtt elkezdtek volna sárgulni a falevelek. Azt is látni vélte, hogy sűrű, sötét felhők gyülekeznek az erdő fölött. Nemcsak gyülekeznek, meg is állnak a pletykafészek fölött, ami pedig nagy veszélyt jelent az egész császári udvarra.

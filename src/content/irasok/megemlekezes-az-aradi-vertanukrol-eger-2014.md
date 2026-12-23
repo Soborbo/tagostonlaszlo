@@ -11,6 +11,7 @@ helyszin: "Arad, Eger"
 korosztaly: "felnőtt"
 szavak: 1377
 jelzes: ["erőszak"]
+kepek: [{"fajl": "megemlekezes-az-aradi-vertanukrol-eger-2014-1.webp", "alt": "Égő üvegmécsesek este, lehullott falevelek és örökzöld ágak között", "szerzo": "goszka", "szerzoUrl": "https://pixabay.com/users/goszka-803900/", "oldal": "https://pixabay.com/photos/a-candle-dead-all-the-saints-grave-1785709/", "forras": "Pixabay"}]
 ---
 
 Hölgyeim és Uraim!

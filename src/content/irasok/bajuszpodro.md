@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "az Üveghegyen túli nagyerdő"
 korosztaly: "felnőtt"
 szavak: 844
+kepek: [{"fajl": "bajuszpodro-1.webp", "alt": "Fekvő oroszlánkölyök egy faágat tart a mancsai között", "szerzo": "cocoparisienne", "szerzoUrl": "https://pixabay.com/users/cocoparisienne-127419/", "oldal": "https://pixabay.com/photos/lion-africa-safari-wildlife-animal-244676/", "forras": "Pixabay"}]
 ---
 
 Az a kis oktondi tigriskölyök a minap megpödörte Leó herceg bajszát. Nem volt az olyan komoly sértés, hogy azonnal le kellett volna harapni miatta a fejét, de hát azt se lehet hagyni, hogy valaki csak úgy ukmukfuk pödörgesse a leendő császár legékesebb szőrzetét. Még akkor sem, ha szegről-végről rokon az illető. Az se mentség, hogy az óvodában történt a dolog. Mi az, hogy nem nyilvános helyen történt az inzultus? Ki meri azt állítani, hogy az óvoda nem nyilvános ház? Ott voltak körülöttük a kis kecskék, a farkaskölykök, a szarvasborjak, a vízicsibék, a parlagi tyúk, meg a fácánkakas csibéi. No, meg azok az örökké hápogó kacsák. Ott volt az óvónő is, az a pöffeszkedő pulyka, akiből a büdös életben nem lett volna pedagógus, ha az a rövidlátó pávakakas nem téveszti össze a nejével. De hát megtörtént a dolog, és hogy mentsék, ami még menthető, az udvari erénycsőszök javasolták Leó császárnak az udvari óvoda élére.

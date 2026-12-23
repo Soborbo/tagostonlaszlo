@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harom-drama", "sorrend": 1}]
 szavak: 11816
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "a-plussgarnitura-1.webp", "alt": "Birkanyáj a dombos pusztán, alacsonyan járó nap fényében", "szerzo": "yunuscanzeybek", "szerzoUrl": "https://pixabay.com/users/yunuscanzeybek-50737360/", "oldal": "https://pixabay.com/photos/sheep-flock-sunset-field-10549870/", "forras": "Pixabay"}, {"fajl": "a-plussgarnitura-2.webp", "alt": "Virágmintás kárpitozott fotel magas fűben, rajta kalap, kendő és könyv", "szerzo": "JillWellington", "szerzoUrl": "https://pixabay.com/users/JillWellington-334088/", "oldal": "https://pixabay.com/photos/chair-in-field-floral-chair-pink-785232/", "forras": "Pixabay"}]
 ---
 
 */ bohózat két részben /*

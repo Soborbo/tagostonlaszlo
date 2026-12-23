@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 20}]
 szavak: 1811
 valogatas: 42
+kepek: [{"fajl": "62-t-agoston-laszlo-tuzijatek-1.webp", "alt": "Felvágott görögdinnye kopott fapadon", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/watermelon-juicy-fruits-sliced-815072/", "forras": "Pixabay"}]
 ---
 
 Két alig tizenéves kiskamasz ballagott a poros dűlőúton a szőlőhegy felé. Időnként szórakozottan belerúgtak egy-egy fűcsomóba, aztán zavartan fölnevettek. Olyan dologra készültek, amiben egyiküknek se volt még gyakorlata. Dinnyét akartak lopni a határban. Nem azért mintha otthon nem kaphatták volna meg, ha éppen arra fájt a foguk, hanem az izgalom, a kihívás miatt. Milyen érzés lehet elvenni valamit, ami nem a tiéd, aztán futni, bújni, nehogy elkapjanak. Futni a csősz elől, esetleg másnap a rendőr szemébe mondani rezzenéstelen arccal, hogy te még életedben nem is jártál azon a kör-nyéken, ahol ez történt. A falubeli srácok többsége már átesett ezen a tűzkeresztségen, de ők, az iparos gyerekek még nem. Hát akkor legalább egy dinnyét el kell lopni, hogy ne gúnyolhassák őket a többiek.

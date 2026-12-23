@@ -10,6 +10,7 @@ helyszin: "mesebeli kiskirályság"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 3}]
 szavak: 832
+kepek: [{"fajl": "a-kiraly-nem-meztelen-1.webp", "alt": "Régi fa szövőszék egy gerendafalú műhelyben", "szerzo": "VinnyCiro", "szerzoUrl": "https://pixabay.com/users/VinnyCiro-219264/", "oldal": "https://pixabay.com/photos/loom-weave-historic-vintage-581071/", "forras": "Pixabay"}]
 ---
 
 Hol volt, hol nem volt, az Óperenciás tengeren innen, de Inárcs – Kakucson túl, volt egy királyság. No, nem nagy, csak afféle kiskirályság. A király is afféle kiskirály volt, mint amilyenek errefelé teremnek. Történt egyszer, hogy ez a kiskirály megunta a régi selyembugyogóját, meg a bíbor palástját. Országszerte kidoboltatta, hogy busásan megjutalmazza azt a takácsot, aki olyan kelmét sző neki, amilyet még a Lyoni Vásáron se lehet látni.

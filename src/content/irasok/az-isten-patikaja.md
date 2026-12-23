@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 4}]
 szavak: 1166
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "az-isten-patikaja-1.webp", "alt": "Virágzó hársfaág méhecskével, zöld levelek között", "szerzo": "saiflower", "szerzoUrl": "https://pixabay.com/users/saiflower-8879643/", "oldal": "https://pixabay.com/photos/flower-tea-summer-scent-3605825/", "forras": "Pixabay"}]
 ---
 
 Még alig múlt reggel kilenc óra, máris huszonöt fok fölé kúszott a hőmérő piros borszesz mutatója. S mindez pünkösd előtt több mint egy héttel. Teljesen megkergült az időjárás – állapította meg magában Bányai, az író –, úgy viselkedik, mintha legalábbis június vége volna. Ha én ezt most megírom, húsz év múlva azt fogja hinni, aki elolvassa, hogy én buggyantam meg. Igen – mosolyodott el a saját ötletén – XY irodalomtörténész az akadémiai székfoglalójában fogja konstatálni, hogy szegény Bányai, aki úgy egyébként realista írónak indult, ezen a XXI. század eleji napon minden különösebb előzmény nélkül megzakkant, és attól kezdve bődületes marhaságokkal szórakoztatta ártatlan olvasóit. Feltehetően így lenne, ha Bányainak lenne kedve asztalhoz ülni, s megírni azt a bizonyos első baromságot, amelyet számos egyéb követne. De nincs. Nincs kedve se írni, se olvasni, sőt még számolni se. Mert ha lenne, számolna azzal a körülménnyel, hogy másfél óra múlva olyan erős lesz a napsütés, hogy a fenékig érő homlokán akár napszúrást is kaphat. Legalább azt a molyrágta szalmakalapját felbiggyeszthetné a feje búbjára…

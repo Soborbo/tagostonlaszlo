@@ -10,6 +10,7 @@ helyszin: "kisváros"
 korosztaly: "felnőtt"
 szavak: 2267
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "nyulhaz-1.webp", "alt": "Rozsdás drótfonatos kerítés napfényben, elmosódott kert előtt", "szerzo": "Alexei_other", "szerzoUrl": "https://pixabay.com/users/Alexei_other-9114223/", "oldal": "https://pixabay.com/photos/fence-grid-rust-metal-5138229/", "forras": "Pixabay"}]
 ---
 
 A kert végében állt, és a rozsdás kerítésdróton tátongó lyukakat nézegette. Arra gondolt, hogy az is olyan, mint az ő élete. Ki-be járkál rajta mindenféle kóbor kutya, idegen macska, meg így húsvét környékén akár még az eltévedt húsvéti nyuszi is. Nem is rossz ötlet a húsvéti nyuszi, amelyik csokitojást tojik. Kisgyerek korában mindig itt, a kert végében rejtette el a nagyanyja a csokitojásokat, amelyeket neki, az egyetlen Zsigámnak kellett megtalálnia. Direkt úgy taposták ki az utat, hogy bármerről közelít is, el ne tudja kerülni. Jól elszórakoztak a tojáskereséssel. Közben az anyját locsolgatták a környékbeli mik is? Ismerős férfiak, csibészek, trógerok? Lehet válogatni a megnevezések közül. Már akkor is részegek voltak, amikor becsöngettek. Akkor aztán a mama kihozta őt nyuszitojást keresni, ezek meg odabent a franc tudja mit csináltak az anyjával. Minden esetre jól szórakozhattak, mert idáig kihallatszott a viháncolásuk.

@@ -10,6 +10,7 @@ helyszin: "ügyvédi villa, piac"
 korosztaly: "felnőtt"
 szavak: 2542
 jelzes: ["erőszak", "szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "piros-asz-1.webp", "alt": "Egyetlen piros ász kártyalap sötétbarna, szemcsés felületen", "szerzo": "Alexas_Fotos", "szerzoUrl": "https://pixabay.com/users/Alexas_Fotos-686414/", "oldal": "https://pixabay.com/photos/playing-cards-ace-card-game-1776293/", "forras": "Pixabay"}, {"fajl": "piros-asz-2.webp", "alt": "Pohár borostyánszínű ital sötét háttér előtt", "szerzo": "PublicDomainPictures", "szerzoUrl": "https://pixabay.com/users/PublicDomainPictures-14/", "oldal": "https://pixabay.com/photos/whiskey-bar-alcohol-glass-scotch-315178/", "forras": "Pixabay"}]
 ---
 
 – Gyűlölöm ezt a rohadt dögöt – dünnyögte álmában Gálné, a hervadó szépasszony, aki hajdan izgatóbb és irigylésre méltóbb napokat is megélt, hiszen neki még egy államtitkár is megkérte a kezét. Jó, hát akkor még nem volt államtitkár, de mindenki tudta, hogy sokra viszi. Az apja, az a vaskalapos, minden lében kanál apja az oka, hogy végül is a Pótáék nagyseggű, pösze Violkáját vette feleségül. A Violkát, akinek már negyvenévesen szilikonnal kellett kitömni a melltartóját, mert a mellei a térdét verdesték. A Violkát, akinek egy egész festékgyár ül az arcán…

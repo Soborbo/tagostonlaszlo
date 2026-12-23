@@ -10,6 +10,7 @@ helyszin: "munkahely"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 7}]
 szavak: 611
+kepek: [{"fajl": "bezzeg-az-en-fiam-1.webp", "alt": "Apró zöld babacipő egy takarón, mögötte kis ruhadarabok", "szerzo": "sebagee", "szerzoUrl": "https://pixabay.com/users/sebagee-154213/", "oldal": "https://pixabay.com/photos/baby-shoes-shoes-footwear-fashion-505471/", "forras": "Pixabay"}]
 ---
 
 A Sipekinek lánya született. Egy kis vakarcs...Láttam a fényképét. Semmi különös nincs abban a gyerekben. Olyan gyerek, amelyikből tizenkettő egy tucat. Van neki orra, szeme, szája, füle, néhány szőrpehely a feje búbján, ennyi az egész. Hogy miért kell ezért a fél várost telekiabálni?... Úgy mutogatja a fényképét, mintha más még nem is látott volna olyan csodát. Csoda? Csúf kis béka! Pont úgy néz ki, mint az apja. Ha netán valamiért nagyon jó kedvem támad, s már-már azt hiszem, hogy majdnem tökéletes körülöttem a világ, csak rá kell vetnem a szememet Sipekire, és azonnal lehiggadok. Lám, mégse lehet olyan csodálatos minden, hiszen itt van Sipeki kolléga, aki maga a megtestesült tökéletlenség. Különben is utálom.

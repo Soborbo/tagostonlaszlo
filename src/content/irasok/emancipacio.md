@@ -12,6 +12,7 @@ kotetek: [{"id": "bumerang", "sorrend": 14}]
 szavak: 4648
 valogatas: 62
 jelzes: ["szexuális utalások", "erőszak"]
+kepek: [{"fajl": "emancipacio-1.webp", "alt": "Párás tó tavirózsalevelekkel, a parton bokrok és fák", "szerzo": "tekstipuu", "szerzoUrl": "https://pixabay.com/users/tekstipuu-5877324/", "oldal": "https://pixabay.com/photos/sleet-fog-lake-water-landscape-2647316/", "forras": "Pixabay"}, {"fajl": "emancipacio-2.webp", "alt": "Három üres, csíkos nyugágy egy park füvén", "szerzo": "ChristophBirken", "szerzoUrl": "https://pixabay.com/users/ChristophBirken-9772044/", "oldal": "https://pixabay.com/photos/deck-chairs-park-london-7840651/", "forras": "Pixabay"}]
 ---
 
 A vonatról mindenki a buszmegállóba tódult, a hévízi járathoz. Autóbusznak azonban se híre se hamva. Egyre csak nőtt a tömeg. Lökdösődtek, taszigálták egymást. Mindenki oda akart furakodni, ahol várhatóan majd az ajtót nyitják. Ő is ott állt az embergyűrű közepén. Jobb kezében a bőröndje, balban a ballonkabátja. Az egyik lábán valami idegen csomag, a másikon egy testes asszonyság.

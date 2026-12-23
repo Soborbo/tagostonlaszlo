@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 41}]
 szavak: 1409
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "katona-a-katona-1.webp", "alt": "Egy pár viseltes fekete bőrbakancs az aszfalton.", "szerzo": "B_Me", "szerzoUrl": "https://pixabay.com/users/B_Me-342327/", "oldal": "https://pixabay.com/photos/army-boots-worn-leather-black-400903/", "forras": "Pixabay"}]
 ---
 
 Sovány alezredes, az Isten háta mögötti hadkiegészítő parancsnokság tisztességben megőszült parancsnoka fáradtságtól reszkető kézzel simította hátra deresedő haját, felnézett az iroda falán ketyegő órára és felsóhajtott.

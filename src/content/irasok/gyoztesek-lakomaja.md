@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 10}]
 szavak: 1829
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "gyoztesek-lakomaja-1.webp", "alt": "Aranyszínű kehely és tálka félhomályos háttér előtt.", "szerzo": "music4life", "szerzoUrl": "https://pixabay.com/users/music4life-19559/", "oldal": "https://pixabay.com/photos/communion-eucharist-chalice-wine-5448601/", "forras": "Pixabay"}]
 ---
 
 Felfuvalkodott és nagyravágyó uralkodó volt Bélsaccar, a világhódító Nebukadneccar unokája. Természetesnek tartotta, hogy előtte hajlong, a legtitkosabb vágyait lesi a palotában minden szolga, s az ő nagyságát, erényeit dicsérik a bölcsek. Még az istenek is őt szolgálják, hiszen a király neve azt jelentette, hogy „Bél, védd meg a királyt!” (Marduknak, a babiloni főistennek a másik neve volt ez.) Születésekor eleve a főisten oltalmába helyezték a trónörököst, és rábízták a védelmét. Mindezt rendben lévőnek találta, csak... A nagyapja nevét úgy emlegették, hogy a világhódító. Az ő neve mellé is kellene valami jelző, amiből megemlegetik, míg világ a világ. Valami olyat kellene tennie, amit még senki nem tett, s utána se tehet soha senki.

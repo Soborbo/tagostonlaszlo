@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 7}, {"id": "napijegy-a-holtagra", "sorrend": 19}]
 szavak: 1289
 valogatas: 23
+kepek: [{"fajl": "gyoztesek-1.webp", "alt": "Régi telefon, asztali lámpa és üvegcse egy kopott faasztalon", "szerzo": "Mypixhell", "szerzoUrl": "https://pixabay.com/users/Mypixhell-2590548/", "oldal": "https://pixabay.com/photos/document-paper-old-war-forms-1665224/", "forras": "Pixabay"}]
 ---
 
 Bíró tanár urat, a magyar – történelem szakos középiskolai tanárt és Tónit, az építési vállalkozót a pszichiátriai klinikán hozta össze a sors. Két hétig egy kórteremben feküdtek. A tanárt az elbocsátást követő pánik, a vállalkozót a csőd utáni agyvérzés parancsolta a gyógyintézet falai közé. Mindketten szorgalmasan szedték a pirulákat, tűrték a naponta beléjük döfött infúziós tű szúrását, és abban reménykedtek, hogy majd csak történik valami. Valami, ami feloldja ezt a bennük dúló átkozott feszültséget.

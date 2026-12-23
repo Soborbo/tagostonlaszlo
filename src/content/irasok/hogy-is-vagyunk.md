@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 21}]
 szavak: 461
+kepek: [{"fajl": "hogy-is-vagyunk-1.webp", "alt": "Fekete keménykalap, ezüstfejű sétapálca, szemüveg, könyv és sakktábla", "szerzo": "Irenna_____", "szerzoUrl": "https://pixabay.com/users/Irenna_____-233597/", "oldal": "https://pixabay.com/photos/men-accessories-chess-book-5541629/", "forras": "Pixabay"}]
 ---
 
 – Hogy vagy? – kérdezte tőlem a minap Állam Bácsi, amikor nyilvánosan bocsánatot kért, mert a fizetésem felét véletlenül levonta adóelőlegként, a többit meg elvitte társadalombiztosítási járuléknak.

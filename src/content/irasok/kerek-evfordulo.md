@@ -10,6 +10,7 @@ helyszin: "Budapest, lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "durci", "sorrend": 22}]
 szavak: 1114
+kepek: [{"fajl": "kerek-evfordulo-1.webp", "alt": "Cirmos macska összegömbölyödve egy fotelban, pléden", "szerzo": "Studio-Lannach", "szerzoUrl": "https://pixabay.com/users/Studio-Lannach-2169430/", "oldal": "https://pixabay.com/photos/cat-kitten-pet-young-cat-animal-6795691/", "forras": "Pixabay"}]
 ---
 
 Azt mondják a rossz nyelvek, meg a szomszéd Maris néni, hogy a macska korát úgy kell összehasonlítani az emberével, hogy megszorozzuk héttel. Ha ez így igaz, akkor mi nagyjából egyidősek vagyunk Durcival. Ő a tizedik születésnapját ünnepli, én meg túl vagyok a hetvenen. Ünnepli ─ mondom én ─, miközben Durci pajtásom a fülét, farkát eleresztve horkol a kedvenc fotelomban. Állítólag a horkolás is a vénülés jele. A feleségem szerint velem is megesik néha, hogy hangosan alszom, ha nagyon elfáradok. No, de miben tud elfáradni egy ilyen Durci féle lusta szőrszállító nyafogvány, akit hatszor föl kell szólítani, hogy húzódna már arrébb egy kicsit az ágyon, mert én is szeretném megpihentetni elcsigázott tagjaimat? Természetesen meg se hallja, mert ő arra is képes, hogy egyszerre mindkét fülén üljön, vagy feküdjön, ahogy éppen kényelmesebb.

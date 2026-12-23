@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "falu"
 korosztaly: "minden korosztály"
 szavak: 572
+kepek: [{"fajl": "mehkaland-1.webp", "alt": "Méhek repülnek a kaptár bejáratához", "szerzo": "terski", "szerzoUrl": "https://pixabay.com/users/terski-5330276/", "oldal": "https://pixabay.com/photos/bees-honey-bees-flying-bees-8267791/", "forras": "Pixabay"}]
 ---
 
 Lenkey nagyapám nagyon szerette a méheket. A kiskertben, ahol a kaptárai álltak, volt egy kis pad a nagy almafa alatt. Nyaranta ebéd után mindig ott szokott szunyókálni. Addig nézegette a kis állatkák serénykedését, hallgatta a döngicsélésüket, míg el nem bóbiskolt. Tehette, hiszen a gazdák ritkán nyitották rá az ajtót. Hajnaltól késő estig a mezőn dolgoztak, nem értek rá a kovácsműhelyben beszélgetni. Legföljebb útba ejtették jövet, vagy menet, ha valamelyik lovuk lerúgta a patkót.

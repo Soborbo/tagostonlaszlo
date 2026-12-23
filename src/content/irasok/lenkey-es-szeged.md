@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Szeged"
 korosztaly: "felnőtt"
 szavak: 451
+kepek: [{"fajl": "lenkey-es-szeged-1.webp", "alt": "Szemüveg egy nyitott, régi térképkönyvön", "szerzo": "DariuszSankowski", "szerzoUrl": "https://pixabay.com/users/DariuszSankowski-1441456/", "oldal": "https://pixabay.com/photos/knowledge-book-library-glasses-1052013/", "forras": "Pixabay"}]
 ---
 
 Lenkey János /A Petőfi által is megénekelt Lenkey kapitány/ a szabadságharc idején többször is megfordult Szegeden. Először a máramarosszigeti vizsgálat után, amikor gyors menetben Szegedre kellett vonulniuk a szökött Württemberg huszároknak.<sup>1</sup> Lenkey Bechtold altábornagynál, az „alvidéki hadak parancsnokánál” jelentkezett beosztást kérve, aki mint vérbeli osztrák tiszt, leplezetlen ellenszenvvel fogadta az „esküszegő” kapitányt. Augusztus 22-i jelentésében viszont már így írt a szenttamási ütközetben résztvett századról.

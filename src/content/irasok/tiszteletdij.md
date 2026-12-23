@@ -10,6 +10,7 @@ helyszin: "cégirodák és kórház"
 korosztaly: "felnőtt"
 szavak: 1222
 jelzes: ["erőszak"]
+kepek: [{"fajl": "tiszteletdij-1.webp", "alt": "Két pohár whisky jéggel, előttük szivar és szivarvágó sötét faasztalon.", "szerzo": "anncapictures", "szerzoUrl": "https://pixabay.com/users/anncapictures-1564471/", "oldal": "https://pixabay.com/photos/whiskey-drink-glass-alcohol-3313592/", "forras": "Pixabay"}]
 ---
 
 Morcz Tihamér, az Átver-Lek Kft. alapító ügyvezető igazgatója – minden adat jól látható a cégtáblán – nyugodt, de határozott léptekkel vonul át a titkárság feliratú szobán. Méltóságteljesen biccent egyet a kávéfőző fölé görnyedő csinos, fiatal titkárnő felé, s arcizmát se rándítva odamordul:

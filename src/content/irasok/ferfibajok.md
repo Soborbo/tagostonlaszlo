@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tapicskolo", "sorrend": 6}]
 szavak: 2057
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "ferfibajok-1.webp", "alt": "Üvegcsésze teafilterrel, gyógyteával egy sötét faasztalon", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/tee-teacup-tea-bag-cup-drink-1740871/", "forras": "Pixabay"}]
 ---
 
 Zimankós téli nap volt, örült, hogy befejezte a terjedelmes nyomdai korrektúra javítását. Elég nehéz, nagy figyelmet igénylő szöveg volt, alaposan igénybe vette a koncentráló képességét. Felállt az íróasztalától, kinyújtóztatta elzsibbadt tagjait, s jóleső nyugalommal gondolt az előtte álló hétvégére, amikor az égvilágon semmi dolga nem lesz. Heverészhet, tévézhet, olvasgathat, azt tesz, amit csak akar. Sőt, ha úri kedve éppen úgy tartja, semmit sem csinál.

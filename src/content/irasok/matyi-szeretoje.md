@@ -12,6 +12,7 @@ kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 3}]
 szavak: 3778
 valogatas: 1
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "matyi-szeretoje-1.webp", "alt": "Üres fa stég nyúlik be a ködbe vesző, csendes tóba", "szerzo": "SplitShire", "szerzoUrl": "https://pixabay.com/users/SplitShire-364019/", "oldal": "https://pixabay.com/photos/pier-fog-lake-dock-wooden-pier-407252/", "forras": "Pixabay"}, {"fajl": "matyi-szeretoje-2.webp", "alt": "Fém esztergapad szánja és kézikerekei fekete-fehérben", "szerzo": "emkanicepic", "szerzoUrl": "https://pixabay.com/users/emkanicepic-7638451/", "oldal": "https://pixabay.com/photos/industry-lathe-work-table-3366335/", "forras": "Pixabay"}]
 ---
 
 Valószínűleg akkortájt kezdődött a dolog, amikor Matyit kirúgták a gyárból. Igaz, hogy akkor már nem gyárnak hívták, hanem káeftének, és nem igazgatója volt, hanem menedzsere, s a melóst se drehásnak becézték, hanem humán erőforrásnak. Ez azonban történetünk szempontjából teljesen közömbös. Vagy mégsem? Majd kiderül.

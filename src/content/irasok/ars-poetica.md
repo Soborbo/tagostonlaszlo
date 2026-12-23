@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 1}, {"id": "hazatert-liliomok", "sorrend": 2}]
 szavak: 498
 valogatas: 20
+kepek: [{"fajl": "ars-poetica-1.webp", "alt": "Kopott favésők és forgács egy munkapadon", "szerzo": "RUINS", "szerzoUrl": "https://pixabay.com/users/RUINS-1404384/", "oldal": "https://pixabay.com/photos/extension-chisel-equipment-master-996004/", "forras": "Pixabay"}]
 ---
 
 Írásaim elbírálói többnyire roppant szűkszavú emberek. Immár három évtizede küldözgetem a novelláimat a szerkesztőségekbe, aztán vagy szó nélkül elfogadják közlésre, vagy szó nélkül a papírkosárba dobják. Nem, ez így túlzottan sarkított és igaztalan. Joggal megsértődhetne miatta az a szerkesztő, aki veszi a fáradtságot, hogy válaszoljon. Valahogy így:

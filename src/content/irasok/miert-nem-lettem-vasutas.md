@@ -12,6 +12,7 @@ kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 7}]
 szavak: 3131
 valogatas: 12
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "miert-nem-lettem-vasutas-1.webp", "alt": "Üres vasúti sín ködös őszi erdőben", "szerzo": "Vladimir163rus", "szerzoUrl": "https://pixabay.com/users/Vladimir163rus-6570219/", "oldal": "https://pixabay.com/photos/railway-forest-trees-rails-2818748/", "forras": "Pixabay"}, {"fajl": "miert-nem-lettem-vasutas-2.webp", "alt": "Régi utazóláda, bőröndök, molnárkocsi és zsák a fal mellett", "szerzo": "falco", "szerzoUrl": "https://pixabay.com/users/falco-81448/", "oldal": "https://pixabay.com/photos/suitcase-cart-hand-truck-bag-1095854/", "forras": "Pixabay"}]
 ---
 
 Amikor megkaptuk az iskolában a továbbtanuláshoz a jelentkezési lapokat, összeült a család, hogy eldöntse a sorsomat. Tőlem is megkérdezték, mi akarok lenni. Költő – válaszoltam mély meggyőződéssel, mire rögtön ki is nevettek. Pedig akkor már két versemet is kitették az iskolai faliújságra.

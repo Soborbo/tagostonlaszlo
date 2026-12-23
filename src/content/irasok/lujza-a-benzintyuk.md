@@ -10,6 +10,7 @@ helyszin: "lakás, szőlőhegy, Ráróspuszta"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 41}]
 szavak: 1025
+kepek: [{"fajl": "lujza-a-benzintyuk-1.webp", "alt": "Két hullámos papagáj egymáshoz hajol egy ágon", "szerzo": "Didgeman", "szerzoUrl": "https://pixabay.com/users/Didgeman-153208/", "oldal": "https://pixabay.com/photos/budgie-friendship-affection-love-4544624/", "forras": "Pixabay"}]
 ---
 
 Olyan nyolcéves forma lehetett a fiam, Lacika, amikor az ötliteres uborkásüveg – akváriumból kipusztult az utolsó kis guppi. Természetesen megadtuk neki a végtisztességet, és az uborkásüveget visszavittük a padlásra. Majd csak jó lesz még valamire...

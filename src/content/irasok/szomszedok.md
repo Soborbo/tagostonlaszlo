@@ -12,6 +12,7 @@ kotetek: [{"id": "menedek", "sorrend": 9}]
 szavak: 2618
 valogatas: 30
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "szomszedok-1.webp", "alt": "Egy pohár fehér- és egy pohár vörösbor szőlőfürtök és kis hordó mellett, faasztalon.", "szerzo": "AS_Photography", "szerzoUrl": "https://pixabay.com/users/AS_Photography-1546875/", "oldal": "https://pixabay.com/photos/wines-glasses-wine-glasses-stemware-1761613/", "forras": "Pixabay"}]
 ---
 
 Amint a kapu mellett gereblyézte az őszről ott maradt, barnává aszott faleveleket, egyszer csak ráköszönt valaki. Olyan váratlanul érte a dolog, hogy meglepetésében majd’ kiejtette a kezéből a szerszámot.

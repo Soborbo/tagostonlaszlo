@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 32}, {"id": "nomos-tassi-novellak", "sorrend": 26}]
 szavak: 714
+kepek: [{"fajl": "felnottsegem-tortenete-1.webp", "alt": "Régi gyalu és faforgács egy kopott munkapadon", "szerzo": "enokenoc", "szerzoUrl": "https://pixabay.com/users/enokenoc-8480545/", "oldal": "https://pixabay.com/photos/brush-wood-tool-wood-carpentry-4536227/", "forras": "Pixabay"}]
 ---
 
 Felnőttnek, „nagynak” lenni. Lehet-e ennél csábítóbb dolog egy gyerek számára? Hisz’ már az alig gügyögő, hátulgombolós apróságtól is azt kérdezik: „mi leszel, nagy leszel?”

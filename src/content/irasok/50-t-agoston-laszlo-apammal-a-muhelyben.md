@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 30}, {"id": "a-bicskafalo-csuka", "sorrend": 6}, {"id": "hazatert-liliomok", "sorrend": 3}]
 szavak: 657
 valogatas: 46
+kepek: [{"fajl": "50-t-agoston-laszlo-apammal-a-muhelyben-1.webp", "alt": "Kézi gyalu dolgozik egy fadarabon, göndör forgácsokkal a gyalupadon", "szerzo": "Dormeur74", "szerzoUrl": "https://pixabay.com/users/Dormeur74-11136106/", "oldal": "https://pixabay.com/photos/carpenter-plane-shavings-drink-4015109/", "forras": "Pixabay"}]
 ---
 
 Ha valaki az apja, nagyapja foglalkozását folytatja, azt mondják rá, hogy beleszületett a szakmába. Amikor én születtem, a második világháború kellős közepén, rólam is ezt gondolták. Már csak azért is, mert apám, nagyapám asztalosmesterek voltak, ott volt az udvarban a jól felszerelt műhely, a kialakult vevőkör... Bolond ember az, aki mindezt fölrúgva más megélhetést keres. Most mégis a tollam szántja a papírt, s csak álmaimban söpröm le a gyalupadról a vidáman bucskázó forgácsnyelveket.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 11}]
 szavak: 1358
 valogatas: 53
+kepek: [{"fajl": "az-ora-1.webp", "alt": "Kopott öltöző kockás fotellel, fogason lógó kabáttal és öltözőszekrényekkel", "szerzo": "mairinha", "szerzoUrl": "https://pixabay.com/users/mairinha-251705/", "oldal": "https://pixabay.com/photos/sofa-lounge-suite-sitting-lounge-342859/", "forras": "Pixabay"}]
 ---
 
 Lajos öltözőőr volt a szereldében. Sokan azok közé sorolták, akiket egy kerékkel többel „áldott meg a Teremtő”. A munkája ellen nem volt kifogás, lelkiismeretesen őrködött; a világ minden kincséért be nem engedett volna senkit héttől egyig az öltözőbe hivatalos, pecsétes engedély nélkül. Neki ezt így hagyta meg a Szere szaki, és ez így van jól, mert a főnök tudja, mit csinál.

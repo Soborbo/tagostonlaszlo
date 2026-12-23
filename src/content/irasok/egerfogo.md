@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 4}]
 szavak: 2459
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "egerfogo-1.webp", "alt": "Felhúzott egérfogó egy darab sajttal világos deszkán", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/mouse-trap-cheese-device-trap-2846147/", "forras": "Pixabay"}]
 ---
 
 Bartáékhoz beköltöztek az egerek. Honnét, honnét nem, a fene tudja, de tény, hogy április elején megjelentek a házban és mindent megrágtak, ami az útjukba került. Szidta is Bartáné a polgármestert, mint a bokrot, mert ez a Lajos tavaly is kispórolta a költségvetésből a féregirtást, és tessék, itt az eredménye. Tudod, ki fog legközelebb rá szavazni?... No, hát azért… Ez a lusta macska meg még talán életében se látott egeret. Ha a szájába adnák, akkor is legföljebb kiköpné, nemhogy kipusztítsa őket. Miután mindezt végiggondolta, így szólt a férjéhez, Barta Istvánhoz:

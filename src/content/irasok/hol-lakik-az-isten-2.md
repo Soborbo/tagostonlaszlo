@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 2}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 1}]
 szavak: 504
+kepek: [{"fajl": "hol-lakik-az-isten-2-1.webp", "alt": "Hegyes tornyú templom a szőlőhegy alján, mögötte párás tó.", "szerzo": "marcelkessler", "szerzoUrl": "https://pixabay.com/users/marcelkessler-3217273/", "oldal": "https://pixabay.com/photos/church-lake-lake-biel-autumn-fog-4850405/", "forras": "Pixabay"}]
 ---
 
 Amikor én kisiskolás voltam, a hittan épp olyan kötelező tantárgy volt, mint az olvasás, vagy a számtan. Aztán egy nap kitiltották a papokat az iskolából, és bejelentették, hogy nincs is Isten. Annak örültünk, hogy ezután nem kell hittanórára járni, meg hittant tanulni, többet játszhatunk délutánonként, otthon mégis imádkozni kellett elalvás előtt. De ha nincs Isten, kihez, vagy mihez imádkozunk, hogy vigyázzon ránk, amíg alszunk?

@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 35}]
 szavak: 492
+kepek: [{"fajl": "ezek-a-megelhetesiek-1.webp", "alt": "Egyre magasabb érmeoszlopok sorban, világos háttér előtt", "szerzo": "kschneider2991", "szerzoUrl": "https://pixabay.com/users/kschneider2991-4936815/", "oldal": "https://pixabay.com/photos/money-coins-stack-stacked-coins-2180330/", "forras": "Pixabay"}]
 ---
 
 – Ezek a megélhetési politikusok rontják el a világot – magyarázta Józsi barátom nem kis malíciával a hangjában –, mert ezek csak a maniért csinálnak mindent. Nézd meg őket a Parlamentben! Be se tolják a képüket az ülésterembe csak akkor, amikor szavazni kell. Aztán amikor megszólal a csengő, megkérdezik a frakcióvezetőtől, hogy melyik gombot kell megnyomni. Mert mindegy mire, de egységesen kell szavazni. Hadd lássa a pór, mi az a demokrácia. A pártfegyelem mindenek fölött! És hűség a pénztárig.

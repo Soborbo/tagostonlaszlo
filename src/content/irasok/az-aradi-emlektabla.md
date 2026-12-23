@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Arad"
 korosztaly: "felnőtt"
 szavak: 159
+kepek: [{"fajl": "az-aradi-emlektabla-1.webp", "alt": "Égő mécsesek sora piros tartókban, sötét háttér előtt", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/christmas-background-tea-lights-2223898/", "forras": "Pixabay"}]
 ---
 
 Aradon, a Bulevardul Revolutiei 96/A szám alatt található az 1902-1903-ban épült, és 1911-ben Páduai Szent Antal tiszteletére felszentelt Minorita Templom (amelyet magyar templomnak is neveznek a helybéliek). A templom bejáratánál 1903. óta emléktábla örökíti meg az aradi vértanúk emlékét. 2003. augusztus 25-én avatták fel a márványtáblát kiegészítő Dinnyés László szobrászművész által készített domborművet, Ormai Norbert, Lenkey János és Ludwig Hauk tiszteletére.

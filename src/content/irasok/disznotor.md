@@ -10,6 +10,7 @@ helyszin: "falu, parasztudvar"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 24}, {"id": "a-bicskafalo-csuka", "sorrend": 16}]
 szavak: 661
+kepek: [{"fajl": "disznotor-1.webp", "alt": "Lobogó tűz felszálló szikrákkal a sötétben", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/bonfire-burning-campfire-dark-fire-1835829/", "forras": "Pixabay"}]
 ---
 
 Disznóvágás. Ha ezt a szót hallom, emlékeimben feltűnnek a gyermekkori vacogós téli hajnalok, amikor a tűzhelyen fűszeres bort forralva vártuk az ítéletvégrehajtót; a böllért. Különös ünnep volt ez a családban, hiszen a nálunk töltött hónapok alatt szinte családtaggá vált az a malac, amelyet azon a bizonyos reggelen kerekre hízott disznóként föláldoztunk az éléskamra oltárán. Mert bárhogy szerettük is a kunkori farkú, röfögő jószágot, nem kerülhette el a végzetét.

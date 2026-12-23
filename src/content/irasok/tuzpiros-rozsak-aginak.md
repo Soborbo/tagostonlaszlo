@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 4}]
 szavak: 1997
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "tuzpiros-rozsak-aginak-1.webp", "alt": "Vörös rózsák metszett üvegpohárban, körülöttük további szálak egy padon", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/roses-red-roses-vase-flower-vase-821705/", "forras": "Pixabay"}]
 ---
 
 Az ablak előtt ült a lakótelepi beépített konyhaasztalnál, és reggelizett. Vajas kenyér, tea, mint minden reggel. És egyedül, mint minden reggel.

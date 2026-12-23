@@ -10,6 +10,7 @@ helyszin: "falu, szőlő"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 4}]
 szavak: 685
+kepek: [{"fajl": "a-pofon-1.webp", "alt": "Érett fehérszőlőfürt az őszi tőkén", "szerzo": "niki_emmert", "szerzoUrl": "https://pixabay.com/users/niki_emmert-13526667/", "oldal": "https://pixabay.com/photos/fall-agriculture-autumn-background-7666292/", "forras": "Pixabay"}]
 ---
 
 A mi családunkban nem volt szokás a pofozkodás. Se a felnőttek között, se a gyereknevelésben. Apám azt mondta, akit szép szóval nem lehet meggyőzni, arra kár pazarolni az energiát. No meg ha úgy istenigazából odasuhintana valamelyikünknek, bizonyosan orvoshoz kellene vinni. Ezt pedig soha se bocsátaná meg magának.

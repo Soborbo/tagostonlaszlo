@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "képzelt ország, Pathópália"
 korosztaly: "felnőtt"
 szavak: 826
+kepek: [{"fajl": "pathopalia-1.webp", "alt": "Repedezett, kiszáradt föld bokrokkal a lemenő nap fényében", "szerzo": "josealbafotos", "szerzoUrl": "https://pixabay.com/users/josealbafotos-1624766/", "oldal": "https://pixabay.com/photos/drought-dehydrated-clay-floor-earth-1675729/", "forras": "Pixabay"}]
 ---
 
 Hol volt, hol nem volt, az üveghegyen is túl, de a sarkon innen, volt egyszer a világegyetemben egy apró pontocska, amit Pathópáliának hívtak. Nagyon szép, nagyon jó hely volt ez a világban. Volt benne folyó, a földje jó, legelőin a fű kövér, olykor megöntözte a honfivér. Tengereiben a hal fürge és ízletes, erdeiben a vad kifogyhatatlan. Lakói boldogok voltak és elégedettek, hiszen napestig sütött rájuk a Nap, éjjel meg a Hold világította meg a tájat. E sejtelmes holdfényben perdültek táncra a Pálok és a Paulinák, s örömtáncot roptak, míg a hajnal pírja fel nem oldotta az éjszaka sötétjét. Megfontolt cselekvők voltak, soha nem kapkodták el a dolgot. Mihelyt tenni kellett volna valamit, rögtön rávágták: „ej ráérünk arra még!” és táncoltak tovább.

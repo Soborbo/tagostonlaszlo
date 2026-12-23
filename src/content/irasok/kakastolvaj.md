@@ -12,6 +12,7 @@ kotetek: [{"id": "tapicskolo", "sorrend": 14}]
 szavak: 3194
 valogatas: 55
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "kakastolvaj-1.webp", "alt": "Két barna tyúk áll a baromfiudvar földjén, mögöttük kerítés és zöld növények", "szerzo": "NWimagesbySabrinaE", "szerzoUrl": "https://pixabay.com/users/NWimagesbySabrinaE-13202465/", "oldal": "https://pixabay.com/photos/hens-poultry-backyard-chickens-5753731/", "forras": "Pixabay"}, {"fajl": "kakastolvaj-2.webp", "alt": "Égő viharlámpa fadeszka és téglafal előtt", "szerzo": "klimkin", "szerzoUrl": "https://pixabay.com/users/klimkin-1298145/", "oldal": "https://pixabay.com/photos/lamp-kerosene-flashlight-antiques-1565705/", "forras": "Pixabay"}]
 ---
 
 Amint ott álldogáltak a söntéspult előtt a harmadik feles enyhe kábulatában, Kapás Ferkó, akit egyébként Hülyegyereknek becéztek a barátai, könyökével oldalba lökte a postás Bálintot, és egyenesen a szemébe mondta:

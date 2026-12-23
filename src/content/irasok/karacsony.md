@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "bumerang", "sorrend": 3}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 8}]
 szavak: 1713
 valogatas: 59
+kepek: [{"fajl": "karacsony-1.webp", "alt": "Vörös üveg karácsonyfadísz fenyőágon", "szerzo": "manfredrichter", "szerzoUrl": "https://pixabay.com/users/manfredrichter-4055600/", "oldal": "https://pixabay.com/photos/christmas-decorations-7632464/", "forras": "Pixabay"}]
 ---
 
 A bozontos, rakoncátlan kis fenyő sehogy se akart engedelmeskedni bütykös ujjai parancsának. Háromszor is megpróbálta beljebb nyomni a régi, szuhos talpfába, de mindig eldőlt.

@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 30}]
 szavak: 947
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "a-mi-apank-1.webp", "alt": "Régi tárcsás telefon, leemelt kagylóval", "szerzo": "Alexas_Fotos", "szerzoUrl": "https://pixabay.com/users/Alexas_Fotos-686414/", "oldal": "https://pixabay.com/photos/phone-old-year-of-construction-1955-1644317/", "forras": "Pixabay"}]
 ---
 
 A minap nagyon magam alá kerültem. Packázott a hivatal, csekket nyomott a maromba az orvos, kikapcsolták a villanyt, meg a gázt, megszüntették az állásomat... Folytassam? Folytassa a rendőrség, ők porolják az utat a lakásmaffia után! Nekem meg a szememre vetik, hogy miért hagytam zsarolni magam. Ha időben szóltam volna, most a padláson száradna a bőröm, nekik meg jutott volna néhány szent Pisti a suskából. De lehet, hogy a Főhivatal is kiutalt volna néhány kiló Bethlen Gabit...

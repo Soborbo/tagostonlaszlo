@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "galíciai város"
 korosztaly: "felnőtt"
 szavak: 1179
+kepek: [{"fajl": "47-t-agoston-laszlo-fegyverek-gulaban-1.webp", "alt": "Régi fegyverek sorban egy fali állványon", "szerzo": "Paeparadox", "szerzoUrl": "https://pixabay.com/users/Paeparadox-803564/", "oldal": "https://pixabay.com/photos/gun-hunt-shotgun-650161/", "forras": "Pixabay"}]
 ---
 
 *(A két Lenkey című regény részlete)*

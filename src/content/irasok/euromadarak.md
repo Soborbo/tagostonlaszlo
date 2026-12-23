@@ -10,6 +10,7 @@ kor: "1990–2004"
 helyszin: "Budapest, lakótelep és kocsma"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 851
+kepek: [{"fajl": "euromadarak-1.webp", "alt": "Pohár habos sör kopott faasztalon, felülnézetből", "szerzo": "Lernestorod", "szerzoUrl": "https://pixabay.com/users/Lernestorod-5382836/", "oldal": "https://pixabay.com/photos/beer-alcohol-drink-beverage-bar-2536111/", "forras": "Pixabay"}]
 ---
 
 Pali, a kis magyar állampolgár, meg Józsi, a kis magyar vállalkozó hajdan egy utcában laktak. Aztán jött ez a... no, szóval a rendszerváltás, és elváltak az útjaik. Az egyik alól elprivatizálták a gyárat, a másik meg segített privatizálni. Így aztán Józsi, megunva a lakótelepi hagymaszagot fölpakolta a kis családját, és a dombra költözött egy kis biztonsági őröktől védett villácskába, Pali meg másfél szobásra cserélte a bazi nagy, két szoba hallos lakását, mert így még a fűtési számlát is ki tudta fizetni.

@@ -10,6 +10,7 @@ helyszin: "Budapest, kocsma"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 5}]
 szavak: 506
+kepek: [{"fajl": "sorvita-1.webp", "alt": "Egy pohár barna és egy pohár világos sör egymás mellett", "szerzo": "AS_Photography", "szerzoUrl": "https://pixabay.com/users/AS_Photography-1546875/", "oldal": "https://pixabay.com/photos/two-types-of-beer-dark-bright-1978012/", "forras": "Pixabay"}]
 ---
 
 Pali, a kis magyar mezei polgár, meg Józsi, a kis magyar vállalkozó egykoron egy utcában laktak és együtt szidták a szocializmust. Aztán jött ez a ...no..., szóval a rendszerváltás és elváltak az útjaik. Az egyik alól elprivatizálták a gyárat, a másik segített privatizálni. Józsi egy idő után megunva a lakótelepi hagymaszagot fölpakolta a kis családját a négy kerék meghajtású Mercedes terepjárójára és a dombra költözött egy kis biztonsági őröktől védett villácskába. Pali meg másfélszobásra cserélte a bazi nagy, két szoba hallos kéglijét, hogy még a fűtési számlát is ki tudja fizetni.

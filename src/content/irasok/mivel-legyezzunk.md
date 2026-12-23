@@ -10,6 +10,7 @@ helyszin: "falu, vízpart"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 12}]
 szavak: 535
+kepek: [{"fajl": "mivel-legyezzunk-1.webp", "alt": "Műlegyező bot orsóval és műléggyel egy deszkán", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/fly-fishing-angling-fishing-hobby-474090/", "forras": "Pixabay"}]
 ---
 
 Azt mondják, a legyezés a horgászat királynője. Hiába no, mindig is arisztokrata nép voltunk, soha sem tudunk meglenni királyok és királynők nélkül. Még a horgászatban sem.... S ha már van királynőnk, illik kellőképp hódolni neki. A tehetősebbek csillogó – villogó kirakatú horgászboltokban róják le az adót, a szegényebbek otthon kötögetik a műlegyet. Nem is hagyja szó nélkül az asszony. Két kavarintás között imígyen szól a tűzhely mellől.

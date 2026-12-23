@@ -10,6 +10,7 @@ helyszin: "a Balogh-villa nappalija"
 korosztaly: "felnőtt"
 szavak: 1944
 jelzes: ["szexuális utalások", "erőszak", "erős szavak"]
+kepek: [{"fajl": "kodolt-romantika-1.webp", "alt": "Régi páncélszekrény ajtaja réz fogantyúval és számtárcsás zárral", "szerzo": "Life-Of-Pix", "szerzoUrl": "https://pixabay.com/users/Life-Of-Pix-364018/", "oldal": "https://pixabay.com/photos/door-bell-door-knob-bell-ring-498392/", "forras": "Pixabay"}]
 ---
 
 *( bohózat mikrofonra )*

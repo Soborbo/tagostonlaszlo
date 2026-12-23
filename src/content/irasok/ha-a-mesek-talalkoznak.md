@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 23}]
 szavak: 1486
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "ha-a-mesek-talalkoznak-1.webp", "alt": "Gombával teli fonott kosár a fűben", "szerzo": "fjord77", "szerzoUrl": "https://pixabay.com/users/fjord77-8196409/", "oldal": "https://pixabay.com/photos/mushroom-basket-mushrooms-forest-4994622/", "forras": "Pixabay"}]
 ---
 
 Jancsi és Juliska elindultak az erdőbe gombát szedegetni, hogy az édesanyjuknak legyen mit főznie ebédre. Az erdő azonban nagyon sűrű volt és sötét, ezért a gondos anyuka jól megrakta a kosárkájukat kenyérmorzsával, meg mindenféle apró maggal, hogy mentükben hullajtsanak el néhány szemet, hogy jöttükben rátaláljanak a haza vezető helyes útra. Amint mentek, mendegéltek, és szorgalmasan hullajtgattak, lépésről lépésre sűrűbb lett az erdő, és a sötétség is nőttön nőtt. Mondhatni, hogy fától fáig ért.

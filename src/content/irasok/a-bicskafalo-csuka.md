@@ -10,6 +10,7 @@ helyszin: "falu, csatornapart"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 28}]
 szavak: 631
+kepek: [{"fajl": "a-bicskafalo-csuka-1.webp", "alt": "Horgászúszó a csendes vízen", "szerzo": "LUM3N", "szerzoUrl": "https://pixabay.com/users/LUM3N-1066559/", "oldal": "https://pixabay.com/photos/lake-fishing-swimmer-pose-water-905605/", "forras": "Pixabay"}]
 ---
 
 Jancsi és Árpi, a két jó barát alig várták, hogy az öreg pedellus megrázza a tanítás végét jelző csengőt, rohantak ki az iskolából. Otthon gyorsan bekapták az ebédet, s máris a kerékpáron lovagoltak. Meg se álltak a csatorna partig. Csak akkor szusszantak egy nagyot, amikor az úszó már vígan táncolt a hullámok hátán.

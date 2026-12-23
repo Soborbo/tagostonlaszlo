@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "allegorikus ország"
 korosztaly: "felnőtt"
 szavak: 1009
+kepek: [{"fajl": "a-nagy-huszarok-meg-a-zaboslada-1.webp", "alt": "Öreg, elhagyott fa szekér küllős kereke száraz ágak között", "szerzo": "Engin_Akyurt", "szerzoUrl": "https://pixabay.com/users/Engin_Akyurt-3656355/", "oldal": "https://pixabay.com/photos/old-wood-wooden-car-cart-village-2649568/", "forras": "Pixabay"}]
 ---
 
 – Hurrá! Győztünk! Honfoglalás! Éljenek a Nagy Huszárok! Kössétek be a lovakat a karámba, aztán kezdődjön a hálaünnep! Ja, a döglött oroszlánt meg dobjátok a szemétdombra! Ne úgy, te ballábas huszár, mert még képes lesz holtában is szétrúgni azt a szemétdombot! – mondta a dúsüstökű huszárkapitány, és büszkén megpengette ezüst sarkantyúját. Aztán meglengette a feje fölött a csapatzászlót és így kiáltott: – Szabadság, Egyenlőség, Testvériség!

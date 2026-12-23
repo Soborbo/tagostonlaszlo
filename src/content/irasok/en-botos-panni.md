@@ -12,6 +12,7 @@ kotetek: [{"id": "a-negylabu-ember", "sorrend": 21}]
 szavak: 2098
 valogatas: 6
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "en-botos-panni-1.webp", "alt": "Cipó és üveg egy kopott faasztalon, fakeretes ablak és piros fal előtt", "szerzo": "_Alicja_", "szerzoUrl": "https://pixabay.com/users/_Alicja_-5975425/", "oldal": "https://pixabay.com/photos/bread-cottage-house-table-3676604/", "forras": "Pixabay"}]
 ---
 
 Ezzel is csak az én hátamon nő a púp – gondolta az asszony és hátra simította az arcába hullott hajtincset. – Majd ketten mennek háromfelé, a gyerek meg hol itt hányódik, hol ott. Leég a pofámról a bőr. Még hogy az én unokámat állami gondozásba adnák… No persze ezektől… Azt hiszik, elég megcsinálni, aztán majd magától felnő, mint a fű. Vagy a dudva – fordított egyet a gondolatán. – Lesz belőle munkanélküli szülők munkanélküli gyereke. Jó esetben fölfogadják valahová takarítani, mint a nagyanyját, vagy kukás legénynek, mint a nagyapját. Zöld üvegből issza majd a kannás bort és a kirakatban nézi hozzá a sonkát.

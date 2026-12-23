@@ -11,6 +11,7 @@ helyszin: "kisváros, vendéglő"
 korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 22}]
 szavak: 1801
+kepek: [{"fajl": "ebed-utani-szieszta-1.webp", "alt": "Üres függőágyak fák árnyékában, nyári kertben", "szerzo": "Life-Of-Pix", "szerzoUrl": "https://pixabay.com/users/Life-Of-Pix-364018/", "oldal": "https://pixabay.com/photos/tree-hammocks-trees-grass-summer-413714/", "forras": "Pixabay"}]
 ---
 
 Ha én gazdag lennék, egy csapásra megoldanám a világ összes gondját – morfondírozott magában Bódogfalvi Nagy Elek ebéd utáni sziesztára dőlve a heverőn, miközben a rádió halkan duruzsolta a délutáni híreket. Ezen a nyári délutánon éppen nem volt egyéb dolga. Munkahelye éppen nem volt, mert kiderült, hogy az a kft, amelyikben korábban üzletkötő, avagy hivatalos néven értékesítési manager tisztet töltött be, fölkeltette az ügyészség érdeklődését, és az ügyvezető igazgató előzetes letartóztatása mellett vizsgálódott a cégnél. Nagy összegre elkövetett sikkasztás, az ügyfelek megtévesztése, meg ehhez hasonló jogcímeket emlegettek, de hát ez őt semmilyen vonatkozásban nem érintette. Ő egyszerű beosztott munkavállaló volt náluk, aki azonnal meg is szüntette az intézményhez fűződő jogviszonyát, mihelyt megjelent az első nyomozó a telephelyen. Azóta csirkék, kacsák nevelésével foglalkozik a szomszédos településen bérelt tanyáján, és egyéb alkalmi munkákból tartja fönn magát. Különben is, kinek mi köze hozzá?!

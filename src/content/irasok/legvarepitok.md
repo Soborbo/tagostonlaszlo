@@ -10,6 +10,7 @@ helyszin: "város, gyár"
 korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 10}]
 szavak: 1752
+kepek: [{"fajl": "legvarepitok-1.webp", "alt": "Régi rajzgép vonalzói egy megsárgult műszaki rajzon", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/drawing-board-technical-construction-2863664/", "forras": "Pixabay"}]
 ---
 
 Miután a munkaközvetítőben figyelmeztették P.-t, hogy hamarosan lejár a segélyen tölthető ideje, lázas munkahely keresésbe kezdett. Nem mintha korábban nem ezt tette volna, de akkor még válogatott. Elképzelhetetlennek tartotta, hogy egy olyan elismert szakember, mint ő, ne találjon munkát a saját szakmájában. Hiába mondta neki a hölgy, akinél havonta jelentkeznie kellett, hogy ötven év fölött szinte reménytelen az elhelyezkedés, csak a fejét ingatta, és azon töprengett, kit nem keresett még fel a régi ismerősei közül.

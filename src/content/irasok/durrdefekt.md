@@ -12,6 +12,7 @@ kotetek: [{"id": "eltekozolt-evek", "sorrend": 21}]
 szavak: 1755
 valogatas: 49
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "durrdefekt-1.webp", "alt": "Autó kereke alulnézetből az aszfalton, háttérben fák", "szerzo": "tookapic", "szerzoUrl": "https://pixabay.com/users/tookapic-1386459/", "oldal": "https://pixabay.com/photos/car-road-tire-asphalt-vehicle-932455/", "forras": "Pixabay"}]
 ---
 
 Az igazgató elfordította a sötétítő reluxa műanyaglapkáit, hogy kívülről senki se láthasson be az ablakon, de ő észrevétlenül bámulhassa a parkolóban zajló eseményeket. Magas, kopaszodó, kiugró, erős állcsontú ember, az egész lénye magabiztosságot, erőt sugároz. Most mégis, mintha bizonytalanok lennének a mozdulatai. Szinte vibrál körülötte a levegő.

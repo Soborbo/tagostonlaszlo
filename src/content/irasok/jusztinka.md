@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "falu"
 korosztaly: "felnőtt"
 szavak: 1847
+kepek: [{"fajl": "jusztinka-1.webp", "alt": "Öreg réz vízcsap és szappantartó a fal mellett", "szerzo": "suju-foto", "szerzoUrl": "https://pixabay.com/users/suju-foto-165106/", "oldal": "https://pixabay.com/photos/water-tap-soap-hand-washing-hygiene-4459689/", "forras": "Pixabay"}]
 ---
 
 Jusztinka néni, vagy közismert nevén Lakatos Róbertné a Kossuth Lajos utcából, éppen halni készült. Nem volt ez valami rendkívüli dolog, hiszen így november tájékán minden őszön kiment az urához a temetőbe, és elsuttogta a fejfának, hogy „Robikám, jövök utánad, csak légy egy kis türelemmel!” Robi, mármint a néhai férje meg határtalan türelemmel várt rá, immár vagy húsz esztendeje, mióta megszűnt dobogni az ő Jusztinkájáért vágyakozó nagy, meleg szíve. Minden őszön azzal hitegette, hogy most már tényleg hozzá költözik, s itt hagyja ezt a romlott erkölcsű világot. Nem az ő hibája, hogy mindig közbejött valami. Egyik évben a lánya lett beteg. Ápolásra, vigaszra szorult. A másik nyáron meg a fene tudja már hogyan és mi módon összegabalyodott a Petőfi utcabeli özvegyemberrel, a Szerémi Ferivel. A csatornát kellett megjavítani a háztetőn, és őt ajánlotta a túrós kofaasszony. Nincs ugyan iparengedélye, de harminc évig volt karbantartó a buszosoknál. Ért hozzá. Az övét is úgy megcsinálta, hogy tíz év óta nem kellett hozzányúlni.

@@ -10,6 +10,7 @@ helyszin: "kertes ház, Balaton, horvát tengerpart"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 15}, {"id": "durci", "sorrend": 16}]
 szavak: 1440
+kepek: [{"fajl": "a-szabadsag-ize-1.webp", "alt": "Cirmos macska felemelt farokkal lépked a füvön, mögötte farács", "szerzo": "ykaiavu", "szerzoUrl": "https://pixabay.com/users/ykaiavu-7068951/", "oldal": "https://pixabay.com/photos/cat-market-look-cute-hair-feline-9882279/", "forras": "Pixabay"}]
 ---
 
 Úgy alakult ez az év, hogy még nyaralásra is jutott időnk. Méghozzá milyen nyaralásra! Tikkasztó, harmincnégy – harmincöt fokos hőségben áztattuk magunkat a Balaton harminc fokos vízében. Sőt, egy hétig még a horvát tengerparton is napozhattunk. Belekóstolhattunk az Adria tiszta, sós vizébe, megcsodálhattuk a naplementét a Trogir környéki szigeteken és hallgattuk az édes – bús szerelmes dalokat az aprócska kirándulóhajók fedélzetén. És igazi makrélát ettünk papír tálcáról, amit előttünk sütöttek valódi roston. Különleges, helyben készített savanyúságot haraptunk hozzá, és helyben készült vörösbort ittunk rá műanyagpohárból.

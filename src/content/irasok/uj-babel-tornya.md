@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "tárgyalóterem, folyópart"
 korosztaly: "felnőtt"
 szavak: 738
+kepek: [{"fajl": "uj-babel-tornya-1.webp", "alt": "Színes üveggolyók tükröződő sötét felületen", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/marbles-glass-balls-glass-marbles-1821548/", "forras": "Pixabay"}]
 ---
 
 Csak szeretni akartál, s azt, hogy szeressenek. Csak őt akartad, meg azt, hogy ő is csak téged akarjon. Erős akartál lenni, nagyon erős, hogy megvédhesd őt úgy, mint senki más. Szeretted volna megmutatni az egész világnak, s az egész világot megmutatni neki. És EMBER-nek lenni nagybetűvel... Győzni, és megpihenni, két csók közt az ölébe hajtani a fejedet.

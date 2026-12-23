@@ -10,6 +10,7 @@ helyszin: "falu a Kis-Duna partján"
 korosztaly: "kamasz (12–18)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 38}]
 szavak: 992
+kepek: [{"fajl": "pista-es-az-esernyo-1.webp", "alt": "Szomorúfűz ágai lógnak a csendes víz fölé, tükörképükkel", "szerzo": "VeleMarinkovic", "szerzoUrl": "https://pixabay.com/users/VeleMarinkovic-2764049/", "oldal": "https://pixabay.com/photos/river-willow-reflection-landscape-7527311/", "forras": "Pixabay"}]
 ---
 
 A barátság a legszebb dolog a világon – mondta egykor nagyapám. – Az igaz barát akkor sem hagy cserben, ha az életét kell kockáztatnia érted. Hűségesebb a rokonnál, a testvérnél is, mert a családba beleszületik az ember, a barátját azonban maga választja.

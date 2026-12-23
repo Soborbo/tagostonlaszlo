@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 12}, {"id": "pacsirta-a-diofan", "sorrend": 13}]
 szavak: 1528
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "az-arany-fulbevalo-1.webp", "alt": "Régi parasztszoba két vetett ággyal, a falon bekeretezett képekkel", "szerzo": "LoggaWiggler", "szerzoUrl": "https://pixabay.com/users/LoggaWiggler-15/", "oldal": "https://pixabay.com/photos/bed-beds-bedroom-feather-beds-51855/", "forras": "Pixabay"}]
 ---
 
 Meleg este volt. Már a nyolcat is elütötte a nagytemplom toronyórája, de a nap még mindig ott ragyogott a szomszéd ház kéménye mellett. A falak úgy ontották magukból a meleget, mint télen a cserépkályha, ha jól megöntik koksszal. Koksz… Hol van az már? Még a férje is élt, amikor átrakatták a kályhát és beépíttették a gázégőt. Tisztább, kényelmesebb. De azért a koksz melege mégis csak más volt. No, meg egészen más télen az a húsz-huszonegy fok a lakásban, mint nyáron ez a huszonnyolc. Ilyen hőségben nemhogy aludni, de még heverészni se lehet. Hajnalban meg, amikor lehűlik a levegő, megfázik az ember és törölgetheti az orrát. Az a legjobb, ha ilyenkor kinyit minden ajtót, ablakot, jó nagy kereszthuzatot csinál, aztán ha egy kissé lehűlt a levegő, bezárkózik és csak a kert felől hagyja nyitva a felső, bukó ablakot.

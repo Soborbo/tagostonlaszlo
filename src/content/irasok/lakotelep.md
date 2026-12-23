@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 15}, {"id": "eltekozolt-evek", "sorrend": 25}]
 szavak: 1596
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "lakotelep-1.webp", "alt": "Bögre sötét sziluettje párás ablak párkányán", "szerzo": "israelbest", "szerzoUrl": "https://pixabay.com/users/israelbest-3433986/", "oldal": "https://pixabay.com/photos/coffee-cold-weather-mug-morning-1711431/", "forras": "Pixabay"}]
 ---
 
 Miközben a teáját kitöltötte a bögrébe, kinézett az ablakon és meglátta az erkélyen cigarettázó férfit. Szertartásosan, mély főhajtással üdvözölték egymást, sőt még a kezükkel is intettek, hogy egyértelműbb legyen a tiszteletadás. Mióta nyugdíjba került, szinte minden nap megismétlődik ez a jelenet. Ő a reggeli teáját issza a lakótelepi konyhaablak alatti beépített asztalnál, a másik meg a kávéját szürcsölgetve fújja a füstöt az erkélyen. A felesége nem tűri, hogy a lakásban bagózzon. Tűzről pattant menyecske lehet. Véletlenül tanúja volt néhány vitájuknak, ami az erkélyen végződött, s ilyenkor egy cseppet se irigyelte a bagóst. Mert igaz, hogy szemrevaló, csinos asszony a felesége, de ha az egyszer kinyitja azt a csöpp kis száját... Nem is nagyon volt más érve a vitában, mint hogy „igen, anyukám”, „úgy lesz drágaságom”... Biztosan úgy is lett.

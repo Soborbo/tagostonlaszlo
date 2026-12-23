@@ -10,6 +10,7 @@ helyszin: "bakonyi zsákfalu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 12}, {"id": "menedek", "sorrend": 25}]
 szavak: 1034
+kepek: [{"fajl": "a-csunya-cica-1.webp", "alt": "Tarka macska ül a szalma előtt a napsütésben", "szerzo": "rihaij", "szerzoUrl": "https://pixabay.com/users/rihaij-2145/", "oldal": "https://pixabay.com/photos/cat-lucky-cat-domestic-cat-tricolor-2043922/", "forras": "Pixabay"}]
 ---
 
 Úgy hozta a Sors, hogy ezen a nyáron a feleségemmel kettesben elindultunk felfedezni a Dunántúl szépségeit. Nem turistacsoporttal, nem előre váltott üdülőjeggyel, hanem ketten, a mi kis tizenhat éves autócsodánkkal. Ez utóbbit a szerelő mondta rá, mert csoda, hogy még megy.

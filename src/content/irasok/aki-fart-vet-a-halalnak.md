@@ -12,6 +12,7 @@ kotetek: [{"id": "napijegy-a-holtagra", "sorrend": 23}]
 szavak: 3853
 valogatas: 68
 jelzes: ["szexuális utalások", "erőszak", "erős szavak"]
+kepek: [{"fajl": "aki-fart-vet-a-halalnak-1.webp", "alt": "Kanyarodó autópálya fehér és vörös fénycsíkjai a sötét éjszakában", "szerzo": "471743", "szerzoUrl": "https://pixabay.com/users/471743-471743/", "oldal": "https://pixabay.com/photos/light-highway-cars-quickly-speed-1827442/", "forras": "Pixabay"}, {"fajl": "aki-fart-vet-a-halalnak-2.webp", "alt": "Régi kőkereszt sárga avarral borított őszi temetőben, ferde napfényben", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/autumn-autumn-leaves-autumn-light-2182008/", "forras": "Pixabay"}]
 ---
 
 Városszéli kiskocsma a pesti gyár nem rég letelepített gyáregysége szomszédságában. Itt búsulnak a poharukba műszak után azok a parasztgazdából lett segédmunkások, akik nem akartak szövetkezeti gazdává válni a falujukban. Középkorúak, vagy még ennél is fiatalabbak. Bánatos szeműek, kevés szavúak. A kezük még most is inkább az ostor nyelére, meg a gyeplőszárra áll, de a tenyerükön a kérget a spénhordó talicska nyele, meg az öntöttvas alkatrészek éles sorjája vastagítja. Az autóbusz indulásáig még épp marad annyi idő, hogy fölhajtsanak egy-egy kisfröccsöt, vagy egy krigli sört.

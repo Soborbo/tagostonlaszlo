@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 9}]
 szavak: 3165
 jelzes: ["erős szavak", "szexuális utalások", "erőszak"]
+kepek: [{"fajl": "a-mokamester-1.webp", "alt": "Menetes satuorsók és szerszámok sora egy sötét műhelyben", "szerzo": "Dorolein", "szerzoUrl": "https://pixabay.com/users/Dorolein-5828658/", "oldal": "https://pixabay.com/photos/tool-work-craft-metal-workplace-2532086/", "forras": "Pixabay"}, {"fajl": "a-mokamester-2.webp", "alt": "Türkiz masnival átkötött, sötét papírba csomagolt ajándékdoboz faasztalon", "szerzo": "image4you", "szerzoUrl": "https://pixabay.com/users/image4you-2459255/", "oldal": "https://pixabay.com/photos/gift-present-wood-package-gift-box-1420830/", "forras": "Pixabay"}]
 ---
 
 Böröndi tanár úr érezte, hogy valami nincs rendben a nadrágja körül. Mintha lebetonozták volna… Hiába próbálta a széken mozgatni a fenekét, a nadrágja nem mozdult utána. Dühében elfehéredett, majd elvörösödött az arca, de igyekezett megtartani kényszeredett álcamosolyát. Mondom; igyekezett megtartani, de nem sikerült. A nagy igyekezettől olyan torz vigyor ült ki a képére, hogy pillanatok alatt elszabadult a pokol az osztályban.

@@ -10,6 +10,7 @@ helyszin: "mesebeli kisváros"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 43}]
 szavak: 845
+kepek: [{"fajl": "az-okos-es-a-szep-1.webp", "alt": "Macskaköves régi kisvárosi tér sárga falú házzal.", "szerzo": "dendoktoor", "szerzoUrl": "https://pixabay.com/users/dendoktoor-14802912/", "oldal": "https://pixabay.com/photos/houses-old-village-square-7104296/", "forras": "Pixabay"}]
 ---
 
 Történt volt egyszer, hajdanán, hogy élt egy kisvárosban két nagyra becsült férfiú. Az egyiket Okosnak hívták, a másikat Szépnek. Egy ideig jól megfértek egymás mellett. Okos a másik szépségét, daliás termetét dicsérte, ahányszor csak összetalálkoztak az utcán. Még a lova nyakát is megpaskolta mondván, hogy az állat is átveszi gazdája erényeit. Szép társa nagy eszét méltatta, bölcs előrelátását, elemzőkészségét, mellyel felvirágoztatta a várost. Műcsontot ajándékozott a kutyájának, hogy élesedjenek a fogai, és legyen mit visszahoznia, ha a gazdájának művadászatra szottyan kedve.

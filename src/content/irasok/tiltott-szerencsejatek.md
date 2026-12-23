@@ -10,6 +10,7 @@ helyszin: "Budapest, Blaha Lujza téri aluljáró"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 16}]
 szavak: 738
+kepek: [{"fajl": "tiltott-szerencsejatek-1.webp", "alt": "Félig kihúzott, felirat nélküli gyufásdoboz fehér háttér előtt", "szerzo": "ds_30", "szerzoUrl": "https://pixabay.com/users/ds_30-1795490/", "oldal": "https://pixabay.com/photos/open-box-matches-matchboxes-wood-4872636/", "forras": "Pixabay"}]
 ---
 
 *Újsághír: „Özvegy Sáfár Tihamérné hetvenöt éves nyugdíjas a Blaha Lujza téri aluljáróban feltette az itt a piros, hol a piros játékra az előző nap kézbesített nyugdíját. Vesztett. A rendőrség tiltott szerencsejátékban való részvétel vétsége miatt eljárást indított ellene. A piros kézre kerítésére országos körözést adtak ki. Az MTI legutóbbi jelentése szerint ők se találják.”*

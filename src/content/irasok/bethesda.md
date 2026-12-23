@@ -10,6 +10,7 @@ helyszin: "Jeruzsálem, szakorvosi rendelő"
 korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 13}]
 szavak: 1835
+kepek: [{"fajl": "bethesda-1.webp", "alt": "Sétabot fogóján nyugvó idős kezek", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/elderly-hands-ring-walking-stick-981400/", "forras": "Pixabay"}]
 ---
 
 Amikor híre ment, hogy a galileai Kánában azon a bizonyos esküvőn Jézus borrá változtatta a vizet, sokan elgondolkoztak a történteken, és hinni kezdtek benne. Hinni kezdték, hogy akit eddig az ács fiának ismertek, aki totyogós gyermekkora óta köztük élt, jóval több, mint az apja szakmáját folytató ács legény. Próféta ő a legnagyobbak közül, aki csodákra képes, aki által Isten üzen a népnek, aki gyógyít, tanít, hirdeti Isten igazságát, s akár még ítél is, ha kell.

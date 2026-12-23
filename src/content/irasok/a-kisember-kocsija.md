@@ -10,6 +10,7 @@ helyszin: "családi ház"
 korosztaly: "felnőtt"
 szavak: 1901
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-kisember-kocsija-1.webp", "alt": "Havas piros Trabant egy udvaron, kerítés és fenyők előtt", "szerzo": "jdblack", "szerzoUrl": "https://pixabay.com/users/jdblack-7956575/", "oldal": "https://pixabay.com/photos/trabant-east-germany-gdr-classic-4827326/", "forras": "Pixabay"}]
 ---
 
 Karácsonyra se enyhült az idő. Hiába ígérték a meteorológusok a délnyugati széllel érkező enyhébb légtömegeket, a szentestén is metsző északi szél rázta az ablakokat, és jégkristályokat vágott az utcára merészkedők arcába. „Vajon ilyen ítéletidőben útra mernek-e kelni a gyerekek?” – morfondírozott magában az öregasszony. Ő felkészült mindhárom fogadására, ott sorakozik a spájzban a stelázsin a tizenöt adag kocsonya, a nagy lábos tele aranyosan gyöngyöző tyúklevessel, a tálakon szépen fölrakva a bejgli... Mákos, meg diós, ahogy illik, sőt még túrós lepényt is sütött, mert a Feri fia azt szereti a legjobban.

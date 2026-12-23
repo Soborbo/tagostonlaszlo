@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Sarkad, Arad"
 korosztaly: "felnőtt"
 szavak: 1345
+kepek: [{"fajl": "lenkey-tabornok-szerelme-1.webp", "alt": "Régi, medál formájú láncos órák kék szöveten", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/pocket-watch-locket-watch-timepiece-2569573/", "forras": "Pixabay"}]
 ---
 
 A világosi fegyverletételt követően foglyul ejtett, majd 1849. szeptemberében Aradon elítélt honvéd főtisztek közül egyedül Lenkey János tábornok hamvai nyugszanak a trianoni magyar határokon belül; szülővárosában, az egri Kisasszony temetőben. Mondhatnánk úgy is, hogy a tizenhárom aradi vértanú közül a tizennegyediké, hiszen őt csupán a betegsége miatt nem végezhették ki a többiekkel október 6-án. 1850. február 7-én halt meg a börtöncellában – máig is tisztázatlan körülmények között –, s az ugyancsak Aradon raboskodó bátyja, Lenkey Károly honvéd ezredes temettette el a várparancsnok által az akasztófák tövében előre megásatott sír helyett az aradi öreg temetőben.<sup>1</sup> Így az ő nyughelye kezdettől fogva ismert volt, s 1868. szeptember 7-én / a tábornok születésnapján / obeliszket emeltettek a sírja fölé az aradi polgárok. Innét szállították haza a hamvait Egerbe 1936-ban.<sup>2</sup>

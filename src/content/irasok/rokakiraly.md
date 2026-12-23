@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "Békásmegyer, Rókahegy"
 korosztaly: "minden korosztály"
 szavak: 526
+kepek: [{"fajl": "rokakiraly-1.webp", "alt": "Mohos erdei talaj tobozokkal és virágzó csarabbal", "szerzo": "pasja1000", "szerzoUrl": "https://pixabay.com/users/pasja1000-6355831/", "oldal": "https://pixabay.com/photos/moss-plants-forest-pine-cones-5592802/", "forras": "Pixabay"}]
 ---
 
 Krisztina lányommal nagyon szerettünk kirándulni. Még alig volt négyéves, már az erdőket jártuk. Szerencsére nem kellett túlzottan messzire mennünk, mert Békásmegyeren, a lakótelepen laktunk, s a falu fölött ott nyújtózkodott a Rókahegy. Amíg az anyja elkészítette a vasárnapi ebédet, mi összekacsintottunk, és uzsgyi, nekivágtunk a kaptatónak.

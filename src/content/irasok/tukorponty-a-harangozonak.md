@@ -12,6 +12,7 @@ kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 20}, {"id": "napijegy-a
 szavak: 2899
 valogatas: 18
 jelzes: ["erőszak"]
+kepek: [{"fajl": "tukorponty-a-harangozonak-1.webp", "alt": "Horgászbotok állványon egy tó avaros partján este", "szerzo": "zdenet", "szerzoUrl": "https://pixabay.com/users/zdenet-4137/", "oldal": "https://pixabay.com/photos/rods-fishing-utensils-pond-evening-201691/", "forras": "Pixabay"}, {"fajl": "tukorponty-a-harangozonak-2.webp", "alt": "Párás víztükör, előtérben száraz fűszálak", "szerzo": "apesplaygroundmedia", "szerzoUrl": "https://pixabay.com/users/apesplaygroundmedia-13934490/", "oldal": "https://pixabay.com/photos/nature-grass-wilderness-water-lake-4548255/", "forras": "Pixabay"}]
 ---
 
 – Azt mondják, te horgászni is szoktál – állította meg a zebra előtt Monokit a sánta Kovács.

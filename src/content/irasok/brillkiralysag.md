@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "mesebeli őserdő"
 korosztaly: "felnőtt"
 szavak: 1233
+kepek: [{"fajl": "brillkiralysag-1.webp", "alt": "Vastag törzsű öreg tölgy a deres, párás réten", "szerzo": "pavstern", "szerzoUrl": "https://pixabay.com/users/pavstern-59893/", "oldal": "https://pixabay.com/photos/oak-tree-ground-frost-meadow-old-190485/", "forras": "Pixabay"}]
 ---
 
 Hol volt, hol nem volt, az Üveghegyen, meg a Brilltengeren is túl, ott, ahol az ősvadon fái közt kizárólag göndör szőrű mangalicák ropogtatták a makkot, volt egy királyság. No nem nagy, csak akkora, hogy senki se ismerte a határait. Minek is ismerte volna, hiszen minden állat a saját élelmét kereste, és meg is találta a határtalan rengetegben. A disznók a makkot, a gerlék a kendermagot. A harkálynépség meg ingyen gyógyította a fákat a kérgük alá bújó élősdi kukacoktól. Mindenki elégedett volt a saját jussával és boldogan zengett az erdei kórus. A medvék ugyan morgolódtak olykor, amikor néhány fürge szárnyú madár megelőzte őket a málnásban, meg a szederbokornál, de találtak helyette más, ínycsiklandozó csemegét. Különben is rájöttek az erdei népek, hogy nemcsak a kutyaugatás, de a medvebrummogás se hallatszik az égig.

@@ -10,6 +10,7 @@ helyszin: "vidéki horgásztó"
 korosztaly: "minden korosztály"
 szavak: 2613
 valogatas: 32
+kepek: [{"fajl": "38-harmadik-ponty-1.webp", "alt": "Horgászbot orsóval egy csónak peremén, őszi erdős tóparton, alacsony napnál", "szerzo": "K_Malik", "szerzoUrl": "https://pixabay.com/users/K_Malik-11208973/", "oldal": "https://pixabay.com/photos/fishing-boat-fishing-rod-fishing-5541327/", "forras": "Pixabay"}, {"fajl": "38-harmadik-ponty-2.webp", "alt": "Kikötött csónakok a párás, sima vízen, mellettük egy vízimadár", "szerzo": "cafepampas", "szerzoUrl": "https://pixabay.com/users/cafepampas-610842/", "oldal": "https://pixabay.com/photos/boats-lake-haze-water-duckling-564922/", "forras": "Pixabay"}]
 ---
 
 Ketten horgásztak a tó erdő felőli oldalán. Apa és fia. Az apa túl az ötvenen, a fiú alig tizenkét éves. Jól fejlett, értelmes kölyök, akár tizennégy évesnek is nézhetné az ember. A férfi erősen kopaszodó, derékban enyhén ereszkedő, mondhatni pocakosodó, akinek arcredőiből az éles szemű lélekbúvár egyetlen szempillantás alatt leolvashatja fél évszázad történetét. Nem túl vidám történet, de van benne egyfajta következetes naivitás, amit egy elavult, régi magyar szóval úgy jelöltek: becsület.

@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 32}]
 szavak: 369
+kepek: [{"fajl": "sulyado-1.webp", "alt": "Régi öntöttvas kétserpenyős mérleg súlyokkal", "szerzo": "dimitrisvetsikas1969", "szerzoUrl": "https://pixabay.com/users/dimitrisvetsikas1969-1857980/", "oldal": "https://pixabay.com/photos/scale-old-antique-weight-1987770/", "forras": "Pixabay"}]
 ---
 
 Ma éjjel újra eljött hozzám Állam Bácsi. Megszoktam már, hogy mindig fölkeres, ha valami gond gyötri. Ilyenkor általában fölöttébb szórakozott és ingerlékeny. Bekukkant a szekrényembe, kiüríti a frigideremet, gondosan megszámolja a pénzemet, és még gondosabban elteszi a saját tárcájába. No, nem szándékosan, a fenét! Merő szórakozottságból. Csak az bosszant, hogy annyira még soha nem volt szórakozott, hogy az ő pénzét tette volna az enyémbe. Tudom én; az ezeréves rutin... De hogy véletlenül se téveszti el...

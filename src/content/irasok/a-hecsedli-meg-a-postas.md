@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 21}, {"id": "napijegy-a-holtagra", "sorrend": 20}]
 szavak: 1696
 valogatas: 34
+kepek: [{"fajl": "a-hecsedli-meg-a-postas-1.webp", "alt": "Piros bogyókkal teli csipkebokor", "szerzo": "Farningo", "szerzoUrl": "https://pixabay.com/users/Farningo-18833951/", "oldal": "https://pixabay.com/photos/rosehips-rosehip-berries-rose-hips-6989720/", "forras": "Pixabay"}]
 ---
 
 – Hecsedli. Várjuk a postást – mondta Bányai, az író és letette a kagylót. Régi, jól bevált, mondhatni egyezményes szövegük volt ez Zsengellérrel, a költővel arra az esetre, amikor már mindent megbeszéltek, ami eszükbe jutott, s valamelyikük úgy gondolta, ideje lenne befejezni a trécselést, mert az alsóneműjük is rámegy a telefonszámlára. A hecsedli azt jelentette, hogy az író jobb híján – no meg pénz híján is – csipkebogyót gyűjtött őszönként teának, hogy azzal is teljen az idő, amíg eszébe jut valami olyan épkézláb történet, amelyet el lehet adni valamelyik irodalmi folyóiratnak. Tulajdonképpen afféle unaloműző időtöltésnek szánta ezt az elfoglaltságot, amikor nyugdíjba került. Úgy gondolta, hogy a keze és az agya egyszerre dolgozhat, miközben a szekrény tetején a tálcákban szárad a vitaminbomba. Igen, így mondták a rádióban, hogy vitaminbomba, mert állítólag nagyobb a C-vitamin tartalma, mint a citromnak.

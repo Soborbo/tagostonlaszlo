@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 12}]
 szavak: 3745
 jelzes: ["szexuális utalások", "erőszak", "erős szavak"]
+kepek: [{"fajl": "katonadolog-1.webp", "alt": "Kopott, megdőlt fa őrház a sűrű fenyőerdő szélén", "szerzo": "Couleur", "szerzoUrl": "https://pixabay.com/users/Couleur-1195798/", "oldal": "https://pixabay.com/photos/erdsitz-stalking-equipment-3424607/", "forras": "Pixabay"}, {"fajl": "katonadolog-2.webp", "alt": "Szögesdrót közelről, elmosódott zöld háttér előtt", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/barbed-wire-pasture-fence-fence-2797302/", "forras": "Pixabay"}]
 ---
 
 A foglalkozás végén Tóth őrmester magához intette Forrait. Amíg a többiek a céltáblákat odahordták a gépkocsikhoz, félreültek a napos domboldalra. Rágyújtottak, pislogva belehunyorogtak a felhők mögül kikandikáló napba, s Forrai várta a letolást. Minden oka megvolt rá az őrmesternek, hiszen a tavalyi továbbképzésen háromszor is beletrafált a céltábla közepébe, most meg nyolcasokat, kilenceseket lőtt.

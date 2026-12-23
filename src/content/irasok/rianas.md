@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 8}]
 szavak: 685
+kepek: [{"fajl": "rianas-1.webp", "alt": "Befagyott, repedezett jegű tó száraz náddal a ködben", "szerzo": "daledbet", "szerzoUrl": "https://pixabay.com/users/daledbet-14607822/", "oldal": "https://pixabay.com/photos/winter-pond-reeds-nature-ice-snow-8532742/", "forras": "Pixabay"}]
 ---
 
 A minap láttam, hogy az utcánk végében lévő iskolában locsolják az udvart. Először kissé meghökkentett a dolog, hiszen sehol egy virág, fűszál, vagy zöld levél. Jeges januári szél nyargalászott a házak között. De amikor másnap megláttam a friss jégen diszkó zenére korcsolyázó gyerekeket, kissé elszégyelltem magam, hogy pont erre nem gondoltam. Pedig hajdan micsoda örömöt jelentett nekem is a talpam alatt sikló két vékony acélszalag....

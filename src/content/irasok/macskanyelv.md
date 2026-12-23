@@ -10,6 +10,7 @@ helyszin: "társasházi lakás és kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "durci", "sorrend": 20}, {"id": "menedek", "sorrend": 24}]
 szavak: 1290
+kepek: [{"fajl": "macskanyelv-1.webp", "alt": "Vörös cica ül egy zöld ajtó küszöbén", "szerzo": "MolnarSzabolcsErdely", "szerzoUrl": "https://pixabay.com/users/MolnarSzabolcsErdely-2742379/", "oldal": "https://pixabay.com/photos/cat-front-door-pet-feline-animal-6946498/", "forras": "Pixabay"}]
 ---
 
 A nyitott ajtó előtt beszélgetünk Durcival. Mint szinte minden éjszaka, ma is fölébresztett hajnali négy órakor, mondván, hogy neki sürgősen ki kell mennie. Rendben van, jól nevelt cica, én meg jól nevelt gazdi vagyok, teljesítem az óhaját, még ha magamban gondolok is egyet, s mást erről a hajnali kivonulásról. Neki persze nem tetszik az ódzkodásom, hiszen szerinte örülnöm kellene, hogy nem bent akar kimenni, és úgy néz az álmosságtól eltorzult ábrázatomba, mintha legalábbis megszidtam volna.

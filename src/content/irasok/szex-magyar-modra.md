@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "felnőtt"
 szavak: 462
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "szex-magyar-modra-1.webp", "alt": "Egymásra halmozott, összehajtott újságok", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/newspapers-pile-of-newspapers-press-3488861/", "forras": "Pixabay"}]
 ---
 
 Kérem, itt már a szex se a régi. Rendben van; új ország, új kormány, új adósságok, új szexuális szokások, mindenkinek mindenben önmérsékletet kell tanúsítania. Akinek nem, annak mentelmi joga van. A Parlament is törvénybe iktatta, hogy nejlonba kell csomagolni a szexlapokat. Értem én, kérem, ezzel védekezünk az AIDS terjedése ellen. No meg ugye a gyerek se jut hozzá olyan könnyen, hiszen előbb ki kell csomagolnia. Tépik is foggal, körömmel, hacsak az újságosnál nincs egy bicska, hogy segítsen fölvágni. Aztán mi lesz belőle? Tragédia. Mert ugye az alig serdült fiúgyermek addig bámulja a pucéran domborodó női testrészeket, míg elcsordul a nyála, és elhatározza, hogy egy élete, egy halála, ő pedig még ma este kipróbálja. Zsebre vágja az összes maradék zsebpénzét, és megáll egy kirakat előtt. Rögtön meg is szólítja egy úri hölgy, aki éppen a lakáskölcsön visszafizetéséhez gyűjti össze az aprót. Igen ám, de a kamatlábban sehogy sem tudnak megegyezni. Addig-addig egyezkednek, míg jön az adóellenőr, és elkíséri a hölgyet, mert kiderül, hogy nem fizette be a tavalyi telekadót. Az erkölcstelen perszóna...

@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 17}, {"id": "napijegy-a-holtagra", "sorrend": 10}]
 szavak: 1789
+kepek: [{"fajl": "a-hid-meg-a-laba-1.webp", "alt": "Felborult vesszőkosár és barna tojások a szalmán", "szerzo": "larrosa", "szerzoUrl": "https://pixabay.com/users/larrosa-8400043/", "oldal": "https://pixabay.com/photos/food-basket-wood-nature-still-life-3257026/", "forras": "Pixabay"}]
 ---
 
 – Te, Peti – recsegte a telefonba Komáromi. – El se tudod képzelni, milyen nagy megtiszteltetés ért bennünket.

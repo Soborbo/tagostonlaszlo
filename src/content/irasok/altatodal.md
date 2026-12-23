@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 19}, {"id": "nomos-tassi-novellak", "sorrend": 15}, {"id": "hazatert-liliomok", "sorrend": 4}]
 szavak: 419
+kepek: [{"fajl": "altatodal-1.webp", "alt": "Régi parasztszoba vetett ággyal és fa bölcsővel, ablakfényben.", "szerzo": "rottonara", "szerzoUrl": "https://pixabay.com/users/rottonara-596655/", "oldal": "https://pixabay.com/photos/room-ancient-read-cot-old-3725466/", "forras": "Pixabay"}]
 ---
 
 Apró gyermekkoromban nagyanyám midig énekszóval altatott el. Nemcsak este, hanem ebéd után is. Az ölébe vett, lágyan ringatott, és közben halkan énekelgetett hozzá, míg csak el nem andalodtam rajta. Nem tudom, szándékosan tette-e, vagy csak így alakult a dolog de mindig valami vidám ritmusú nótával kezdte, s ahogy álmosodtam, úgy lassult az ütem is. Emlékszem, többnyire a „Sárgarézből van a pipakupakom / sej, azzal hódítom a rózsámat” kezdetű dal volt az első. Aztán azzal folytatta, hogy „Julcsa, ha kimegyen a piacra...” A többire – bárhogy töröm is fejemet – nem tudok visszaemlékezni. A végére valószínűleg elszundítottam.

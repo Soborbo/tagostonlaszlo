@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 17}]
 szavak: 1356
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "vervetel-1.webp", "alt": "Gumikesztyűs kéz két vérmintás csövet tart", "szerzo": "Belova59", "szerzoUrl": "https://pixabay.com/users/Belova59-10750437/", "oldal": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827736/", "forras": "Pixabay"}]
 ---
 
 Patonaiéknál az volt a szokás, hogy esténként a tévé előtt vacsoráztak, miközben buzgón nézték a híradót. Végtére is nem árt az, ha az ember tudja, mi történik a nagyvilágban. Hajdan, amikor még a gyerekek is haza jártak enni, a konyhában terítettek, a nagy asztalnál. Hét órakor illett mindenkinek az asztalnál ülnie és frissen mosott kézzel várni, hogy a mama kimerje a porcióját. Ez volt az igazság órája. Mindenki elmondta, mi történt vele aznap. Ki, kit, miért és hogyan bosszantott föl, s kinek miben lehet segíteni.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 8}]
 szavak: 2242
 jelzes: ["erőszak"]
+kepek: [{"fajl": "felperzselt-templomok-1.webp", "alt": "Romos kőépület falai alkonyi ég alatt, alacsonyan álló nappal", "szerzo": "joolzt2", "szerzoUrl": "https://pixabay.com/users/joolzt2-2009797/", "oldal": "https://pixabay.com/photos/egglestone-abbey-abbey-ruin-durham-1180901/", "forras": "Pixabay"}]
 ---
 
 Az észak felől érkező utasok, meg a nyájukkal vándorló pásztorok egyre fenyegetőbb híreket vittek Júdába és Jeruzsálembe. Arról beszéltek, hogy egy gyors lovakon járó, az íjat és nyilat mesterien kezelő, de kegyetlen és roppant erőszakos sereg támadta meg az Asszír Birodalmat, mely egyre inkább megroppanni látszik. Északról jönnek ezek is, mint egykor az asszírok és tengernyi vér és könny jelzi az útjukat. Kegyetlenek és könyörtelenek. Megölnek, vagy rabláncra fűznek minden népet, mely ellenállni próbál nekik.

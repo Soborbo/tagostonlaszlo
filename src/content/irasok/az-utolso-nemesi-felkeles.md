@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Győr környéke"
 korosztaly: "felnőtt"
 szavak: 183
+kepek: [{"fajl": "az-utolso-nemesi-felkeles-1.webp", "alt": "Régi kovás pisztoly és sarkantyú szalmán", "szerzo": "anncapictures", "szerzoUrl": "https://pixabay.com/users/anncapictures-1564471/", "oldal": "https://pixabay.com/photos/pistol-spores-hay-wild-west-2053093/", "forras": "Pixabay"}]
 ---
 
 Magyarország nádora, József főherceg az 1809. május 9-én kelt felhívásában Győrbe rendelte a Napóleon seregei ellen felkelt nemesi csapatokat. Az 55 ezer fős francia sereg több, mint kétszeres túlerőben volt a június 14-i Győr melletti ütközetben a magyar banderiális erőkkel és János főherceg regionális seregével szemben. A csanaki domboknál megvívott alig egy órás ütközetben alul maradt osztrák-magyar erők vesztesége a sebesültekkel és eltűntekkel együtt 6 ezer fő volt. Ebből 791 magyar.

@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Arad, Rimaszombat"
 korosztaly: "felnőtt"
 szavak: 1153
+kepek: [{"fajl": "a-nemeslevel-1.webp", "alt": "Régi, megsárgult papírívek és egy fém koppantó faasztalon", "szerzo": "Black_Sea", "szerzoUrl": "https://pixabay.com/users/Black_Sea-11794104/", "oldal": "https://pixabay.com/photos/antic-paper-vintage-alt-stahl-8430398/", "forras": "Pixabay"}]
 ---
 
 A Lenkey testvérek részint hívatásuknál fogva, másrészt nyugtalan természetüktől vezérelve nem maradtak meg Borsod vármegye határain belül. 1822-ben Károly, József /Ákos/ és Lajos Arad vármegyében hirdették ki nemességüket.<sup>1</sup> 1839-ben pedig Pest – Pilis – Solt vármegye vette föl Lenkey Károlyt és fiait, valamint Antalt és fiát, illetve Ákost és fiát a nemesei sorába.<sup>2</sup> A nemeslevél, melyet Lenkey Károly ükunokája, Czagányi Lászlóné / Lenkey Ágnes / őrzött meg az utókor számára, így hangzik.

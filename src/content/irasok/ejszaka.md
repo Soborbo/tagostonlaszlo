@@ -12,6 +12,7 @@ kotetek: [{"id": "bumerang", "sorrend": 10}]
 szavak: 1935
 valogatas: 19
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "ejszaka-1.webp", "alt": "Esztergagép tokmánya munkadarabbal és forgácsoló késsel, közelről.", "szerzo": "Ralphs_Fotos", "szerzoUrl": "https://pixabay.com/users/Ralphs_Fotos-1767157/", "oldal": "https://pixabay.com/photos/lathe-metal-processing-machine-4021097/", "forras": "Pixabay"}]
 ---
 
 Az éjszakások már gyülekeztek az öltözőben, amikor belépett. Kabátjáról gondosan leverte a havat, kissé összekoccantotta a bakancsait, hogy a rátapadt hó leperegjen róluk, csak aztán köszönt.

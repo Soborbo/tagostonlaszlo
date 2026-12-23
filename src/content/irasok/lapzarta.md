@@ -10,6 +10,7 @@ helyszin: "város, hétvégi telek"
 korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 9}]
 szavak: 1280
+kepek: [{"fajl": "lapzarta-1.webp", "alt": "Metszőolló egy tuskón, mellette levágott vesszők", "szerzo": "perianjs", "szerzoUrl": "https://pixabay.com/users/perianjs-2866210/", "oldal": "https://pixabay.com/photos/pruning-shearing-scissors-gardening-2285113/", "forras": "Pixabay"}]
 ---
 
 Az utolsó kéziratlapra is ráírta a nyomdai utasításokat, aztán egy dossziéba tette a papírköteget. Letette a tollát, beletúrt a hajába és felsóhajtott: „kész!”

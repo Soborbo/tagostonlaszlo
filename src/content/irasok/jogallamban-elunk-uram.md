@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 3}, {"id": "napijegy-a-holtagra", "sorrend": 5}]
 szavak: 1964
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "jogallamban-elunk-uram-1.webp", "alt": "Fehér ház meredek cseréptetővel és kéménnyel, szürke ég alatt", "szerzo": "pasja1000", "szerzoUrl": "https://pixabay.com/users/pasja1000-6355831/", "oldal": "https://pixabay.com/photos/the-roof-of-the-steep-cottage-house-3150598/", "forras": "Pixabay"}]
 ---
 
 Hajnali hat órakor arra ébredt, hogy reng a feje fölött a mennyezet, hintázik a csillár, és a bárszekrényben örömtáncot járnak a poharak.

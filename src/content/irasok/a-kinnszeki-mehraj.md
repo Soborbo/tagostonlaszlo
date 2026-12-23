@@ -10,6 +10,7 @@ helyszin: "falu, tanyavilág"
 korosztaly: "kamasz (12–18)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 14}]
 szavak: 791
+kepek: [{"fajl": "a-kinnszeki-mehraj-1.webp", "alt": "Méhraj fürtje egy fenyőágon", "szerzo": "xiSerge", "szerzoUrl": "https://pixabay.com/users/xiSerge-15871962/", "oldal": "https://pixabay.com/photos/swarm-of-bees-bees-insects-7996582/", "forras": "Pixabay"}]
 ---
 
 – Darazsak! Darazsak! – futott be lélekszakadva nagyanyámhoz a kinnszéki tanyai tejes asszony duplájára dagadt kézfejét mutogatva. – Azonnal küldje a Lacit a kassal! Mindenkit megtámadnak, aki arra jár. Oda a tejfölöm, a túróm, a kosaram, minden.

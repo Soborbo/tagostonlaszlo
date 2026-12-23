@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "vidéki város: busz, piac, áruház"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 1242
+kepek: [{"fajl": "valtozo-vilag-1.webp", "alt": "Almahalom egy piaci standon, a háttérben elmosódott autók és alakok", "szerzo": "Vladvictoria", "szerzoUrl": "https://pixabay.com/users/Vladvictoria-9785604/", "oldal": "https://pixabay.com/photos/apples-farmers-market-sell-6813084/", "forras": "Pixabay"}]
 ---
 
 – Az a helyzet, Borikám – mondta elgondolkozva Túriné ‒, hogy az utóbbi harminc évben többet változott a világ, mint előtte akár háromszáz év alatt. Ha csupán arra gondolok, hogy amikor én hatvan évvel ezelőtt elkezdtem bálba járni, az öregapám még eljött megnézni, sőt föl is kért egy keringőre. Meg kell hagyni, nagyon jó táncos volt az öreg.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 14}]
 szavak: 520
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "szennyviztukor-1.webp", "alt": "Műkacsa lebeg a szemetes tóparton, műanyag fólia és levelek között", "szerzo": "olkbp", "szerzoUrl": "https://pixabay.com/users/olkbp-1013994/", "oldal": "https://pixabay.com/photos/duck-pond-plastic-water-leaves-791254/", "forras": "Pixabay"}]
 ---
 
 Interjú a pocsolyai Hamis Gyöngyszem Horgász egyesület elnökével

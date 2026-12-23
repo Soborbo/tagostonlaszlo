@@ -10,6 +10,7 @@ helyszin: "falu, Bakér-part"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 12}]
 szavak: 621
+kepek: [{"fajl": "a-husveti-barany-1.webp", "alt": "Fehér bárány barnás fülekkel a füvön fekszik", "szerzo": "cathy0952", "szerzoUrl": "https://pixabay.com/users/cathy0952-954038/", "oldal": "https://pixabay.com/photos/lamb-farm-sheep-livestock-2216160/", "forras": "Pixabay"}]
 ---
 
 Miska, a barnafoltos bundájú bárány még egészen kicsi volt, amikor hozzánk került. Nagyapám vette a falszéli juhásztól. De mondhatnám úgy is, hogy addig rimánkodtam neki, míg meg nem vette.

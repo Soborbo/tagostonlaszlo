@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tapicskolo", "sorrend": 11}]
 szavak: 2298
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "lany-az-ut-szelerol-1.webp", "alt": "Keréknyomos földút kukoricás és fák között, nyári felhős ég alatt", "szerzo": "6151189", "szerzoUrl": "https://pixabay.com/users/6151189-6151189/", "oldal": "https://pixabay.com/photos/two-track-lane-scenery-trees-2681856/", "forras": "Pixabay"}]
 ---
 
 A lány ott állt az út szélén és a táskáját lóbálta, mintha csak úgy ráérősen várna valakire, vagy valamire. Biztosan nem buszra várt, mert a két falu között nem volt megállóhely, csak bent a községháza előtt. Az autós úgy gondolta, hogy legalább két kilométernyire volt az utolsó ház mindkét irányból. Az elhanyagolt, kátyúkkal teli út egyik oldalán hatalmas kukoricás, a másikon meg az erdő. Keskeny dűlőút kígyózott a fák, meg a sűrű bozót között. Látszott rajta, hogy ritkán tapossa emberi láb a csenevész füvét.

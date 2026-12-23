@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 7}]
 szavak: 2854
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "a-miniszter-soforje-1.webp", "alt": "Régi autó fényszórója és hűtőrácsa közelről, fekete-fehérben", "szerzo": "blickpixel", "szerzoUrl": "https://pixabay.com/users/blickpixel-52945/", "oldal": "https://pixabay.com/photos/headlamp-car-monochrome-headlight-471952/", "forras": "Pixabay"}, {"fajl": "a-miniszter-soforje-2.webp", "alt": "Szántóföldek között kanyarodó út egy fapajtánál, őszi erdő előtt", "szerzo": "Ted_Browning", "szerzoUrl": "https://pixabay.com/users/Ted_Browning-14264820/", "oldal": "https://pixabay.com/photos/path-trees-hut-lane-trail-5680854/", "forras": "Pixabay"}]
 ---
 
 Kovács és Balogh barátsága még a középiskolában kezdődött. Egy osztályba kerültek a kisvárosi gimnáziumban. Mindketten kollégiumban laktak, mert egy- egy olyan kisfaluból érkeztek, ahonnét nem volt autóbuszjárat a városba, amelyik reggel elhozta, este pedig hazavitte volna őket. A vonatok messze elkerülték mindkét települést.

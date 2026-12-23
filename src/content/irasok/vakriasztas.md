@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 10}]
 szavak: 2284
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "vakriasztas-1.webp", "alt": "Üres fém ülőpad egy állomás peronján, mögötte elmosódva suhanó szerelvény", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/sit-architecture-inner-space-4300448/", "forras": "Pixabay"}]
 ---
 
 – Mondja, Varga, miért csicskáztatja azt a szerencsétlen Vízvárit? – kérdezte a vacsoraosztásnál Keleméri Szilárd, az önkéntes szociális munkás. – Épp olyan szerencsétlen hajléktalan, mint maga. Épp úgy rászorul a gondoskodásra, mint maga. És épp annyi joga is van hozzá, mint magának.

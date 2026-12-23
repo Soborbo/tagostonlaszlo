@@ -10,6 +10,7 @@ helyszin: "kisváros"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 47}]
 szavak: 792
+kepek: [{"fajl": "lovasut-1.webp", "alt": "Villamossínek régi macskaköves úton", "szerzo": "9928598", "szerzoUrl": "https://pixabay.com/users/9928598-9928598/", "oldal": "https://pixabay.com/photos/rails-pavement-tram-street-metal-4174612/", "forras": "Pixabay"}]
 ---
 
 E hét szerdai ülésén a Város önkormányzata úgy döntött, hogy a magasra nőtt, már-már finanszírozhatatlan költségek visszaszorítása érdekében csökkenti a közösségi energia felhasználását többek között azzal, hogy a jövő hónap elsejétől megszünteti a magas jegyárak miatt amúgy is kihasználatlan városi villamos közlekedést. Helyette visszatér a jóval olcsóbb és kisebb baleseti kockázattal járó lóvasútra. A határozati javaslatot előterjesztő Városunk Pártja kidolgozta a közlekedési rend részletes szabályzatát, és megjelölte a projektben résztvevő lótenyésztő szakember és a kocsigyártó cég nevét is. A határozati javaslatot hosszú vita után huszonegy igen, és tizenkilenc ellenszavazattal fogadta el a közgyűlés. A zárt ülésen nem vehetett ugyan részt a Városunk Rádiója, de a teremből kilépő képviselőket az ajtóban várta riporterünk, Hírharang Tivadar. Ő kérdezte az új projektről a két frakció vezetőjét, K. Józsefet és B. Ferencet.

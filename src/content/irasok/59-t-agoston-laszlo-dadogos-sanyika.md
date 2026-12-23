@@ -12,6 +12,7 @@ kotetek: [{"id": "tapicskolo", "sorrend": 9}, {"id": "hazatert-liliomok", "sorre
 szavak: 2328
 valogatas: 64
 jelzes: ["szexuális utalások", "erőszak", "erős szavak"]
+kepek: [{"fajl": "59-t-agoston-laszlo-dadogos-sanyika-1.webp", "alt": "Legelő birkanyáj és egy sötét szőrű kutya a párás mezőn, alacsonyan járó napnál", "szerzo": "GuentherDillingen", "szerzoUrl": "https://pixabay.com/users/GuentherDillingen-4926783/", "oldal": "https://pixabay.com/photos/flock-of-sheep-shepherd-romance-2252296/", "forras": "Pixabay"}]
 ---
 
 Sanyikáról már az óvodában kiderült, hogy különös érdeklődéssel bír a szebbik nem iránt, azaz szexuálisan túlfűtött. Ezt olyan szépen mondtam, hogy szinte magam is meghatódtam tőle. Valójában nem is én fogalmaztam így, hanem Marika néni, a kertvárosi egyes számú óvoda vezető pedagógusa, aki eltanácsolta Sanyikát a jóhírű intézményből. Igen, kénytelen volt eltanácsolni (hogy azt ne mondjam, kicsapni), hogy megvédhesse az óvoda jó hírét, az óvónők és a dajkák szakmai felkészültségének a minőségbiztosítás jegyében történő folyamatos fejlesztése és a legmodernebb pedagógiai elvek és eredmények alkalmazása érdekében. Ezt az okfejtést elfogadta, és aláírásával támogatta az önkormányzat oktatási és nevelési osztályának hivatalosan kinevezett vezetője, Tátrai Miklósné. Már hogyne támogatta volna, amikor oda jár az ő kis szemefénye, Magdikája, no meg az alpolgármester Marianna Zsanettje is.

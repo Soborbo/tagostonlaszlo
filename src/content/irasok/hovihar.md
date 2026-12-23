@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 17}, {"id": "tuzpiros-rozsak-aginak", "sorrend": 11}]
 szavak: 4259
 jelzes: ["szexuális utalások", "erős szavak", "erőszak"]
+kepek: [{"fajl": "hovihar-1.webp", "alt": "Hófúvásos, üres országút a ködbe vesző téli tájban", "szerzo": "Hans", "szerzoUrl": "https://pixabay.com/users/Hans-2/", "oldal": "https://pixabay.com/photos/blizzard-road-snow-winter-frost-4444977/", "forras": "Pixabay"}, {"fajl": "hovihar-2.webp", "alt": "Behavazott út havazásban, két oldalán hólepte fák és villanyoszlopok", "szerzo": "uknowgayle", "szerzoUrl": "https://pixabay.com/users/uknowgayle-130631/", "oldal": "https://pixabay.com/photos/snow-road-winter-cold-travel-ice-245285/", "forras": "Pixabay"}]
 ---
 
 A gépkocsivezető csendre intette a társait, és a rádió felé fordult. Éppen az időjárás-jelentést olvasták föl. Reggel, amikor elindultak Pestről, sűrű pelyhekben hullott a hó, de amint kelet felé haladtak, egyre lanyhult a havazás. Az Alföldre érve matt feketén kígyózott az út. Kecskemét után még a nap is kisütött néhány percre.

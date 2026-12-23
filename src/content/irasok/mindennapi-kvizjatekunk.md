@@ -10,6 +10,7 @@ helyszin: "lépcsőház"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 2}]
 szavak: 628
+kepek: [{"fajl": "mindennapi-kvizjatekunk-1.webp", "alt": "Kopott lépcsőház korláttal, az ablakon beeső fénysugarakkal", "szerzo": "ArminEP", "szerzoUrl": "https://pixabay.com/users/ArminEP-8300920/", "oldal": "https://pixabay.com/photos/lost-places-left-place-pforphoto-4655621/", "forras": "Pixabay"}]
 ---
 
 – Legyen ön is milliomos! – köszönt rám egyik reggel a szomszédom.

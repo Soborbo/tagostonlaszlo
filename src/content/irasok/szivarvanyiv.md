@@ -10,6 +10,7 @@ helyszin: "bibliai táj és egy mesebeli ország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 2}]
 szavak: 2326
+kepek: [{"fajl": "szivarvanyiv-1.webp", "alt": "Szivárvány borús ég alatt, erdős vidék fölött", "szerzo": "brigachtal", "szerzoUrl": "https://pixabay.com/users/brigachtal-17257/", "oldal": "https://pixabay.com/photos/rainbow-bow-rainbow-colors-436183/", "forras": "Pixabay"}]
 ---
 
 A negyvenedik napon elállt az eső és megszűnt a vizek áramlása is. Szél kerekedett, és úgy tűnt, mintha csökkenne a víz mélysége.

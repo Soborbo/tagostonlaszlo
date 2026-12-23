@@ -10,6 +10,7 @@ helyszin: "lakás és kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 13}, {"id": "durci", "sorrend": 14}]
 szavak: 1086
+kepek: [{"fajl": "macskaszerelem-1.webp", "alt": "Virágzó lila orgonabokor kék ég előtt", "szerzo": "webentwicklerin", "szerzoUrl": "https://pixabay.com/users/webentwicklerin-5523/", "oldal": "https://pixabay.com/photos/lilac-olive-tree-purple-bloom-tree-5061139/", "forras": "Pixabay"}]
 ---
 
 Tavaszodván, amikor elkezdték ringatni színpompás virágaikat a tulipánok, s fehér szirmaikkal integettek vissza a jácintok, Durci, az első születésnapját ünneplő cicalányunk is egyre kevesebbet heverészett az ágytakarón. Valami furcsa izgalom lett úrrá rajta. Talán maga se tudta miért, de egyre gyakrabban ugrott föl az ablakpárkányra, s csak úgy nézett kifelé. Mintha várt volna valamit, vagy valakit. Olykor még a karmait is megcsikorgatta az ablaküvegen, ami egyfajta különleges nyikorgó – nyafogó hangot hallatott.

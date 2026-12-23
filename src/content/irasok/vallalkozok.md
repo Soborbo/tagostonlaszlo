@@ -10,6 +10,7 @@ helyszin: "Magyarország, város"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 26}]
 szavak: 642
+kepek: [{"fajl": "vallalkozok-1.webp", "alt": "Tölcséres gramofon és kárpitozott székek egy ócskás portékái között", "szerzo": "bogitw", "szerzoUrl": "https://pixabay.com/users/bogitw-851103/", "oldal": "https://pixabay.com/photos/flea-market-gramophone-music-1262036/", "forras": "Pixabay"}]
 ---
 
 Kicsiny, ámde nagyreményű honunkban háromféle polgár ismeretes. Aki volt vállalkozó, aki most vállalkozik, és aki vállalkozni fog. E szabály alól nincs kivétel, ugyanis nálunk már az is vállalkozásnak számít, ha valaki veszi magának a bátorságot ahhoz, hogy megszülessen. Debrecen környékéről elszármazott tudós, megrögzött agglegény barátom kutatásai szerint kevés olyan ember akad, aki előbb-utóbb bele ne halt volna ebbe. Azt viszont még a New Yorkban közzétett Nemzetközi Élethossz Kutató Intézet múlt havi jelentése is alátámasztja, hogy egyetlen nő sincs köztük. Lehet, hogy e tényt a Nemzetközi Feminista Alapítvány megpróbálja cáfolni, de ez a kísérlet eleve halálra ítélt vállalkozás.

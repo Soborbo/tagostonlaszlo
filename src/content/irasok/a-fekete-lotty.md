@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 12}]
 szavak: 4016
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "a-fekete-lotty-1.webp", "alt": "Csésze feketekávé kanállal egy repedezett fatuskón, felülnézetből", "szerzo": "cocoparisienne", "szerzoUrl": "https://pixabay.com/users/cocoparisienne-127419/", "oldal": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/", "forras": "Pixabay"}, {"fajl": "a-fekete-lotty-2.webp", "alt": "Kopott, régi bérházi lépcsőház kovácsoltvas korláttal", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/lost-places-stairs-pforphoto-4861678/", "forras": "Pixabay"}]
 ---
 
 Éppen ebédeltek, amikor a csengőszó belehasított a levegőbe. A férfi letette a kanalat, és kérdőn bámult az asszonyra.

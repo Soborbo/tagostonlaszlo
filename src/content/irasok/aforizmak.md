@@ -10,6 +10,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 19}, {"id": "tapicskolo", "sorrend": 17}]
 szavak: 2377
 jelzes: ["erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "aforizmak-1.webp", "alt": "Vonalas jegyzetfüzet töltőtollal és egy csésze kávé a faasztalon", "szerzo": "freephotocc", "szerzoUrl": "https://pixabay.com/users/freephotocc-2275370/", "oldal": "https://pixabay.com/photos/notepad-coffee-pen-fountain-pen-1276779/", "forras": "Pixabay"}]
 ---
 
 A legnagyobb áldozattal járó társadalmi átalakulási forma a vértelen forradalom. Ebben ugyanis nem az előző hatalom vámszedői véreznek el, hanem a társadalom erkölcse.

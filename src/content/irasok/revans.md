@@ -12,6 +12,7 @@ kotetek: [{"id": "bumerang", "sorrend": 6}]
 szavak: 1300
 valogatas: 36
 jelzes: ["erőszak"]
+kepek: [{"fajl": "revans-1.webp", "alt": "Felakasztott bokszkesztyűk szürke fal előtt", "szerzo": "andreas160578", "szerzoUrl": "https://pixabay.com/users/andreas160578-2383079/", "oldal": "https://pixabay.com/photos/boxing-boxing-gloves-sports-1331470/", "forras": "Pixabay"}]
 ---
 
 A talponállóban egymást taposva tülekedtek az emberek. Minden kéz a fehérhabos söröskorsók után kapkodott. Ketten serénykedtek a pult mögött; egy erősen kopaszodó, magas férfi, aki hordónyi pocakjától alig fért el a poharak és röviditalos polc között, meg a felesége, akit Keszeg Julisnak csúfoltak a környékbeliek. Illett is rá a név, mert alacsony, beesett arcú asszony volt, mint mondani szokták: vaságyastól huszonöt kiló. A hajában naponta tolakodtak elő az újabb ősz szálak, s a keze aszottá ázott a sok pohármosástól.

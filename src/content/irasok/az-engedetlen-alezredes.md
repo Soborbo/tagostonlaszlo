@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Eger, Miskolc, Tiszafüred"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 1439
+kepek: [{"fajl": "az-engedetlen-alezredes-1.webp", "alt": "Megsárgult, kézzel írt lapok és tollak egy asztalon", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/old-letters-letters-handwritten-436501/", "forras": "Pixabay"}]
 ---
 
 Nem mindennapos dolog még az 1848 – 49-es szabadságharc történetében sem, hogy egy alezredes megtagadja a hadügyminisztertől kapott parancs végrehajtását. Márpedig Lenkey Károllyal ez történt 1848. decemberének utolsó, s 1849 első napjaiban. Amint a memoárjaiban is írja, 1848. december 27-én rendeletet kapott Mészáros Lázár hadügyminisztertől, hogy jelenjen meg nála a miskolci táborban, ahol a Felvidékre betört Schlik osztrák tábornok csapatai ellen készülő magyar seregnél kapott volna új beosztást. Kettőjük találkozására végül is Szikszón került sor 1849 első napjaiban, s nem a legszerencsésebb módon. Olyannyira nem, hogy végül a hadügyminiszter dühbe gurult, s Lenkeyt elküldte a táborból. Kossuth azonban nem nyugodott bele egy ilyen hazafi elvesztésébe, s szerette volna megtudni, mi is történt köztük valójában. Az alábbiakban megismerhetjük Lenkey Károly véleményét a Kossuthhoz írott igazoló leveléből. De ne vágjunk az események elé!

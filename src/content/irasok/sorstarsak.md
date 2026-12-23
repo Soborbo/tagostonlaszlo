@@ -10,6 +10,7 @@ helyszin: "lakótelep széle, autószerviz"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 27}]
 szavak: 681
+kepek: [{"fajl": "sorstarsak-1.webp", "alt": "Két nagy szürke kutya és egy kis tacskó az őszi avarban", "szerzo": "Silvo", "szerzoUrl": "https://pixabay.com/users/Silvo-3002192/", "oldal": "https://pixabay.com/photos/dogs-canines-weimaraners-dachshund-9172481/", "forras": "Pixabay"}]
 ---
 
 A lakótelep végén, ahol a kertes házak sora kezdődik, volt egy kis autószerviz. Mindössze néhány kehes, öreg autó állt az udvarán, melyeket két olajos kezű szerelő próbált életre kelteni. Egyik nap egy csillogó – villogó autócsoda állt meg a ház előtt. A sofőr – elegáns, pocakos ember, minden mozdulatára megcsörrent a vastag aranylánca és karkötője – kinyitotta a hátsó ajtót és egy nagy, fényes szőrű kutyát lökött az útra.

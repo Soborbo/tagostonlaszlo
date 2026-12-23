@@ -10,6 +10,7 @@ helyszin: "Paradicsom, Ararát"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 4}]
 szavak: 593
+kepek: [{"fajl": "a-satan-meg-a-bor-1.webp", "alt": "Fahordó facsappal egy borospincében", "szerzo": "WFranz", "szerzoUrl": "https://pixabay.com/users/WFranz-7477911/", "oldal": "https://pixabay.com/photos/barrel-wooden-barrel-tap-basement-4863277/", "forras": "Pixabay"}]
 ---
 
 A Sátán, meg a bor Valamikor Ádám és Éva korában kezdődött a dolog. Mármint ez a rivalizálás. És mindennek a munkanélküliség volt az oka. Igen, mert a Paradicsomban se dolgoztak az emberek. Az a kettő, aki volt. Éva asszony ott üldögélt a Paradicsom tó partján és a szépségét bámulta a víz tükrében, meg a sminkjét igazgatta, hogy ha netán mégis jönne valaki… Ádám úr pedig mint afféle lusta hím, a fák árnyékában vakargatta a… pocakját. A kígyó időnként megjelent a szájában egy–egy almával. Tulajdonképpen Évának nyújtogatta volna, de Ádám közelebb volt, kivette a fogai közül a gyümölcsöt és röhögve befalta.

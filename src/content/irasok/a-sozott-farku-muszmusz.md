@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 16}]
 szavak: 591
+kepek: [{"fajl": "a-sozott-farku-muszmusz-1.webp", "alt": "Fiatal mezei nyúl lapul a virágos fűben", "szerzo": "TheOtherKev", "szerzoUrl": "https://pixabay.com/users/TheOtherKev-9436196/", "oldal": "https://pixabay.com/photos/young-hare-leveret-hare-baby-hare-5374708/", "forras": "Pixabay"}]
 ---
 
 Nagyapám majdnem minden tavaszon hozott egy vadnyulat a szőlőből. Hogyan fogta, hol szerezte, soha se tudtuk kideríteni. Amikor kérdeztük, hamiskásan elmosolyodott, és csak annyit mondott: „Megsóztam a farkát, és belebújt a tarisznyámba.”

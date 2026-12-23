@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "Kanta család otthona, Berlin"
 korosztaly: "felnőtt"
 szavak: 1304
+kepek: [{"fajl": "lufi-1.webp", "alt": "Hőlégballonok lebegnek a párás táj fölött a sárga égen", "szerzo": "Cleverpix", "szerzoUrl": "https://pixabay.com/users/Cleverpix-2508959/", "oldal": "https://pixabay.com/photos/sky-hot-air-balloons-sunset-1373167/", "forras": "Pixabay"}]
 ---
 
 – Te, apa! – szólt ki a tévé elől Kantáné a férjének. – Mi a fene az a turisztikai ballon?

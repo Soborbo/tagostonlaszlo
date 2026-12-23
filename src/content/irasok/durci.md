@@ -10,6 +10,7 @@ helyszin: "lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 1}, {"id": "durci", "sorrend": 1}, {"id": "hazatert-liliomok", "sorrend": 14}]
 szavak: 943
+kepek: [{"fajl": "durci-1.webp", "alt": "Cirmos kismacska egy kis labdával játszik", "szerzo": "AdinaVoicu", "szerzoUrl": "https://pixabay.com/users/AdinaVoicu-485024/", "oldal": "https://pixabay.com/photos/the-cat-little-animated-play-ball-3544149/", "forras": "Pixabay"}]
 ---
 
 Igaz mesék egy cirmos cicáról

@@ -10,6 +10,7 @@ helyszin: "város, lakótelep"
 korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 1}]
 szavak: 690
+kepek: [{"fajl": "ladak-1.webp", "alt": "Többemeletes házak ablakai, a homlokzaton a lenyugvó nap fénye", "szerzo": "ValterM", "szerzoUrl": "https://pixabay.com/users/ValterM-24820004/", "oldal": "https://pixabay.com/photos/building-windows-wall-construction-9114701/", "forras": "Pixabay"}]
 ---
 
 Egy ládán ülök a plató végében. Tenyeremen érzem a deszka szálkás ölelését, és minden zökkenőnél közelebb ugrik hozzám egy másik láda.

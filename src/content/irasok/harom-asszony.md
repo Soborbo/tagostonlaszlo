@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 3}]
 szavak: 3184
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "harom-asszony-1.webp", "alt": "Téglatörmelékkel teli talicska egy épülő ház fala előtt", "szerzo": "sandid", "szerzoUrl": "https://pixabay.com/users/sandid-356019/", "oldal": "https://pixabay.com/photos/barrow-bricks-wheel-barrow-wall-420728/", "forras": "Pixabay"}]
 ---
 
 Amikor elkezdték ásni a kertvárosi ház alapját, eszükbe se jutott Kovácséknak, hogy valamiféle csicsás, nagy épületet, netán tetőtér beépítéses palotát húzzanak fel rá. Kinek? Minek? Aztán meg miből is? A gyárban a szakszervezeti bizalmi mondta, hogy a tanács felmérette a városszéli földeket, és a soványakat, ami már a téesznek se kell, fölparcellázzák, és kiosztják építési teleknek a gyár dolgozói között. No, persze nem ingyen, meg nem mindenkinek adnak belőle, hanem csak azoknak, akiket a párt, meg a szakszervezet javasol. Elsősorban a törzsgárda tagoknak. Pali abban az évben kapta meg az ötéves törzsgárda tagsági jelvényét, meg a brigádjuk is elnyerte a szocialista címet, így aztán az elsők között került föl a neve a telekigénylők listájára. Húszéves részletfizetésre adták, de azzal a szigorú kikötéssel, hogy két éven belül meg kell kezdeni az építkezést. A gyár kamatmentes kölcsönt is adott hozzá huszonöt évre, de ha valaki közben felmondta a munkaviszonyát, vagy netán kirúgták valamiért, egy összegben és azonnal vissza kellett fizetni a kölcsönt.

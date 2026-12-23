@@ -10,6 +10,7 @@ helyszin: "folyóparti kisváros"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 13}]
 szavak: 790
+kepek: [{"fajl": "gereblyes-pista-1.webp", "alt": "Ködös, csendes folyó száraz nádas, bokros partok között", "szerzo": "Peggychoucair", "szerzoUrl": "https://pixabay.com/users/Peggychoucair-1130890/", "oldal": "https://pixabay.com/photos/riverbank-fog-flow-river-landscape-7885727/", "forras": "Pixabay"}]
 ---
 
 Pista nagyon unta már, hogy hetek óta üres tarisznyával tér haza a folyóparti horgászatokról. No, de ez még a kisebbik baj lett volna, hiszen bárkivel megeshet, hogy elpártol tőle a szerencse. A nagyobbik az volt, hogy a felesége, a lepcses szájú Annus telekiabálta a várost, hogy ő bizony nem engedi meg az urának, hogy befizesse a horgászengedély felemelt árát, mert ez a szerencsétlen még arra se képes, hogy egy húszcentis keszeget megakasszon. Bezzeg mások ötkilós pontyokat, meg tizenöt kilós csukákat visznek haza. Így aztán ő mehet a piacra a halászlébe valóért...

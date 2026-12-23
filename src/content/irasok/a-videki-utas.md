@@ -12,6 +12,7 @@ kotetek: [{"id": "eltekozolt-evek", "sorrend": 14}]
 szavak: 2156
 valogatas: 51
 jelzes: ["erőszak"]
+kepek: [{"fajl": "a-videki-utas-1.webp", "alt": "Szürke, ködös városi utca parkoló autókkal", "szerzo": "jwvein", "szerzoUrl": "https://pixabay.com/users/jwvein-5584447/", "oldal": "https://pixabay.com/photos/way-street-architecture-city-4005288/", "forras": "Pixabay"}]
 ---
 
 A kopott, szürke öltönyt és svájcisapkát viselő férfi beült a droszton álló első taxiba. Gesztikulálva magyarázott valamit a sofőrnek, aki felhúzta a vállát, megcsóválta a fejét, és válaszolt valamit, de Feri ezt nem hallotta. Harmadik volt a sorban a kocsija. Unalmában a szélvédőt törölgette. Ügyet se vetett volna az utasra, ha nem állnának ott már több, mint fél órája, s nem lenne olyan elnyűtt, vidékiesen kopott az öltözete. Az a kitérdelt, öreg nadrág, a lógó zakó, meg a füléig húzott svájcisapka... Valamikor a háború után járhattak így az emberek.

@@ -10,6 +10,7 @@ helyszin: "családi otthon"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "durci", "sorrend": 21}]
 szavak: 991
+kepek: [{"fajl": "macskaszemmel-1.webp", "alt": "Macska ül háttal az ablakban a függöny mellett, fekete-fehérben", "szerzo": "kucukgulberkan", "szerzoUrl": "https://pixabay.com/users/kucukgulberkan-3508087/", "oldal": "https://pixabay.com/photos/cat-pet-window-black-and-white-5383045/", "forras": "Pixabay"}]
 ---
 
 Mielőtt hozzánk került volna Durci, többen is figyelmeztettek bennünket, hogy jobb, ha előre kicseréljük a kárpitozott bútorainkat valamilyen szilárdabb felületűre, mert a macska karmai rövid időn belül kis bolyhos utacskákat marnak benne. Magyarán mondva hamarosan kidobhatjuk az egészet. Csak hallgattuk ezeket a rosszindulatú megjegyzéseket, és legyintettünk rájuk. Már csak azért is, mert ki volt az, aki e nézeteket terjesztette? Természetesen Maris néni, a szomszédasszonyunk, Morzsi kutya gazdája, aki eredendően gyűlöli a macskákat.

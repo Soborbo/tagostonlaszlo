@@ -12,6 +12,7 @@ kotetek: [{"id": "eltekozolt-evek", "sorrend": 19}]
 szavak: 1673
 valogatas: 5
 jelzes: ["erőszak"]
+kepek: [{"fajl": "topolcsanyi-macskaja-1.webp", "alt": "Cirmos macska áll egy kopott faládán, mögötte szürke deszkafal", "szerzo": "miezekieze", "szerzoUrl": "https://pixabay.com/users/miezekieze-607096/", "oldal": "https://pixabay.com/photos/animal-feline-cat-mammal-pet-6934928/", "forras": "Pixabay"}]
 ---
 
 Alig hangzott el a déli harangszó a szemközti templomtoronyban, megjelent a kapuban Topolcsányi, a téemká vezetője, és bebocsátást kért. Nem volt nála más, csak egy nejlonszatyor. A portás éppen ebédelni készült, a kis villanyrezsón melegítette az otthonról hozott babfőzeléket. Bosszúsan nézett ki az ablakon; ki a fene zavarog itt vasárnap délben? Csak nem ellenőrzés már megint? Tegnap éjfélkor volt itt a munkaügyis pasas a szondájával. Végigfújatta a portásokat, az öltözőőröket, a fűtőket, meg akiket a műhelyben talált, aztán elment. Szerencsére senki se ivott. Hajnalban beengedte a váltást, azóta csend volt. Most meg jön ez. Mi a fenét akarhat? Mára se túlóralistát, se külső céges névsort nem adtak le. No mindegy, majd megmondja, mit akar... Levette a lábost a főzőlapról, leakasztotta a kapukulcsot, aztán komótosan kiballagott. Hadd lássa az ellenőr, hogy ő nyugodt, nincs mitől tartania. Ezen a portán minden a legnagyobb rendben van.

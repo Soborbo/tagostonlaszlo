@@ -10,6 +10,7 @@ helyszin: "lakás"
 korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 15}]
 szavak: 1361
+kepek: [{"fajl": "azok-a-piros-pontok-1.webp", "alt": "Fazék és fakanál piros alapon fehér pöttyös szalaggal a konyhában", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/pot-kitchen-cook-wooden-spoon-544071/", "forras": "Pixabay"}]
 ---
 
 Hány piros pontot látsz a képen? – kérdezte az interneten érkezett levél. Az alatta lévő fotón egy kreol bőrű, fiatal férfi látszott feltartott kezekkel, mintha éppen megadná magát. Előtte meg öt piros pont. Kicsi, nagyobb, még nagyobb. Összesen öt.

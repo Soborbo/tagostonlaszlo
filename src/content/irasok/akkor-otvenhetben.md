@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 10}, {"id": "napijegy-a-holtagra", "sorrend": 2}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 4}, {"id": "hazatert-liliomok", "sorrend": 19}]
 szavak: 1707
 valogatas: 11
+kepek: [{"fajl": "akkor-otvenhetben-1.webp", "alt": "Kopár, deres szőlősorok és ködbe burkolt völgy", "szerzo": "Nordseher", "szerzoUrl": "https://pixabay.com/users/Nordseher-6327161/", "oldal": "https://pixabay.com/photos/vineyard-fog-leaves-winter-rest-6885444/", "forras": "Pixabay"}]
 ---
 
 Sok hajlott hátú kérdőjellel köszönt ránk 1957. Nagyapám többnyire az ágyat nyomta, alig volt már több negyven kilónál. Az orvos többször javasolta, hogy meg kellene operálni a gyomorrákját. Ő azonban összeszorított ajakkal csóválta a fejét.

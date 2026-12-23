@@ -10,6 +10,7 @@ helyszin: "erdő, mesebirodalom"
 korosztaly: "felnőtt"
 szavak: 1051
 jelzes: ["erőszak"]
+kepek: [{"fajl": "leo-a-harmadik-1.webp", "alt": "Sörényes oroszlánfej szobra közelről", "szerzo": "plasterbrain", "szerzoUrl": "https://pixabay.com/users/plasterbrain-845275/", "oldal": "https://pixabay.com/photos/lion-statue-bust-animal-face-671193/", "forras": "Pixabay"}]
 ---
 
 Már az első szavannai levegővétel után megmutatta az oroszlánkörmeit III. Leó, a császár. Igaz, csak harmadik hercegnek született, de bárki láthatta, meg a bőgéséből is rögtön kitetszett, hogy ő itt az első az egyenlők között. Aki netán másképp gondolta volna, annak személyesen kaparta ki a szemét. Végtére is neki járt a legjobb minőségű anyatej, a legdorombolóbb simogatás, meg minden. Így gondolta ezt az apja, második, vagy aranyszívű Leó is, aki előrelátóan száműzte a trónra veszélyes rokonokat, és állatközi szerződésben biztosította fiának a nyugodt uralkodás feltételeit, no meg az alattvalók feltétlen hűségét. Megnyitotta a korábban lakatra zárt kapukat, hogy aki netán nem ért ezzel egyet, gyorsan eltűnhessen a világban. Olyan gyorsan, ahogy a lába bírja, de volt aki alá szárnyakat is adott.

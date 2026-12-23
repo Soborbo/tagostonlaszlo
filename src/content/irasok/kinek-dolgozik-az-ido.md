@@ -9,6 +9,7 @@ kor: "1957–1989"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 8}]
 szavak: 449
+kepek: [{"fajl": "kinek-dolgozik-az-ido-1.webp", "alt": "Régi fa falióra virágmintás tapétán", "szerzo": "Peggy_Marco", "szerzoUrl": "https://pixabay.com/users/Peggy_Marco-1553824/", "oldal": "https://pixabay.com/photos/still-life-clock-retro-wallpaper-1681168/", "forras": "Pixabay"}]
 ---
 
 Ugye maguk is szeretnék tudni? Nem csigázom a kíváncsiságukat, megmondom nyíltan, kerek perec, ahogy manapság szokás nálunk: nem tudom. Nem azért nem tudom, mert nem szabad tudnom, vagy valaki azt mondta, hogy jobb nekem, ha nem tudom, vagy netán előnyösebb, ha elfelejtem, hogy tudtam valaha. Volt idő, amikor úgy gondoltam, hogy sejtem. Most már ez se kötelező.

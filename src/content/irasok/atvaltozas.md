@@ -10,6 +10,7 @@ helyszin: "Balaton"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 44}]
 szavak: 567
+kepek: [{"fajl": "atvaltozas-1.webp", "alt": "Üres napozóstég paddal a sima vizű Balatonon, háttérben nádas és vitorlás.", "szerzo": "almapapi", "szerzoUrl": "https://pixabay.com/users/almapapi-12469209/", "oldal": "https://pixabay.com/photos/lake-serenity-water-calm-4254641/", "forras": "Pixabay"}]
 ---
 
 Szörnyű csapás ért a tavasszal. Csapás? Egyenesen tragédia. Tízévi házasság után rájöttem, hogy nem szeretem a feleségemet. No, mondjuk ki köntörfalazás nélkül; utálom. No, meg ő is engem. Mert ha csak egy kicsit is szeretne, mivel várná haza az éjjel – nappal a családjáért robotoló férjét? No mivel? Mit tudom én, de semmiképp nem azzal a színehagyott, ezeréves, gusztustalan hálóingével. Mert én csak azt látom belőle évek óta, meg azt a kócos haját. Este tizenegy óra, mire hazavetődök. Föl se kel az ágyból, csak kiszól a dunna alól: „ott a kajád a gázon, melegítsd meg!” Aztán amikor meg erőt vesz magán az ember, és hozzá bújna a sötétben, akkor meg; „hagyj békén, szúrsz! Különben is fáradt vagyok... Adj ötezer forintot, mert a Józsikának megint szétment a kínai cipője!”

@@ -10,6 +10,7 @@ helyszin: "lakás és kis kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 2}, {"id": "durci", "sorrend": 2}]
 szavak: 776
+kepek: [{"fajl": "az-uszolecke-1.webp", "alt": "Csíkos kiscica a fűben, százszorszépek között", "szerzo": "IlonaBurschl", "szerzoUrl": "https://pixabay.com/users/IlonaBurschl-3558510/", "oldal": "https://pixabay.com/photos/kitty-playful-flowers-wildflowers-2948404/", "forras": "Pixabay"}]
 ---
 
 Durci, az ordas macskakölyök nagyon hamar otthonra talált nálunk. Néha már úgy érezzük, mi vagyunk a vendégek nála, és nem fordítva. Hogy miért ordas? Semmi köze a farkasokhoz. Csupán arról van szó, hogy a mi vidékünkön az efféle szürkésbarna alapon fekete csíkos bundájú jószágot ordasnak nevezik. És neki még emellett fehér szakálla is van. Ettől olyan huncut kifejezés ül a pofijára, mintha állandóan nevetne. Mondjuk ki kertelés nélkül; az arcunkba röhög.

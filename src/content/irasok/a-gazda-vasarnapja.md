@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 szavak: 3139
 valogatas: 26
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "a-gazda-vasarnapja-1.webp", "alt": "Gumicsizmás ember lábai hátulról egy füves ösvényen", "szerzo": "TRAPHITHO", "szerzoUrl": "https://pixabay.com/users/TRAPHITHO-3244107/", "oldal": "https://pixabay.com/photos/person-farmer-work-boots-armenia-3061586/", "forras": "Pixabay"}, {"fajl": "a-gazda-vasarnapja-2.webp", "alt": "Két pohár borostyánszínű ital fekete háttér előtt", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/alcohol-drink-glasses-beverage-428319/", "forras": "Pixabay"}]
 ---
 
 Lassú, nyugodt léptekkel sétált végig a falu főutcáján, és betért a templommal szemben lévő kocsmába. Sarkig tárta az ajtót, nehogy elkerülje a vendégek figyelmét, hogy megérkezett. Vendégek… No, igen, ott támasztotta az állát a sarokasztalnál két ritkán borotválkozó, színehagyott, kopott kötött sapkát és sáros gumicsizmát viselő, kortalan férfi. Amikor meglátták, fölugrottak a székről, úgy köszöntötték. „Jó reggelt, főnök úr!” A csapos is kiegyenesedett a söntéspult mögött, gondosan megtörölte a kezét a fél lábszárig érő kötényében, és szolgálatkészen, mosolyogva bólogatott. „Adhatom a szokásosat, Gazda?”

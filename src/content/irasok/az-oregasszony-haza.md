@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 17}, {"id": "hazatert-liliomok", "sorrend": 9}]
 szavak: 1014
 valogatas: 7
+kepek: [{"fajl": "az-oregasszony-haza-1.webp", "alt": "Öreg ház ablaka kopott zöld zsalugáterekkel, pergő vakolatú falon", "szerzo": "wilhei", "szerzoUrl": "https://pixabay.com/users/wilhei-883152/", "oldal": "https://pixabay.com/photos/window-house-building-rustic-695987/", "forras": "Pixabay"}]
 ---
 
 Az öregasszony a ház sarkánál állt, és körmével a málló vakolatot kapirgálta. Tudta ő enélkül is, hogy a százéves vályogfal úgy pergeti le magáról az öreg maltert, mint kígyó a bőrét, de ismét meg akart győződni róla, mielőtt odacsődíti a fiait. Mert azok ugyan akármiért neki nem állnak... Már tavaly is mondta nekik, hogy megvedlett a lábazat. El is jöttek megnézni. No, akkor még csak kisebb foltokban esett le a malter, meg itt – ott felpúposodott. „Táskásodik” mondták, aztán elmentek. Hozasson két köbméter homokot, meszet, cementet, aztán majd egy szombaton hazaugranak, és pitty – putty, gatyába rázzák az egészet.

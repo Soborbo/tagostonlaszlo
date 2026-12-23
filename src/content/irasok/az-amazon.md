@@ -10,6 +10,7 @@ helyszin: "kertes ház"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 18}, {"id": "durci", "sorrend": 17}]
 szavak: 1195
+kepek: [{"fajl": "az-amazon-1.webp", "alt": "Cirmos macska nagyot nyújtózik és ásít a kerti deszkákon", "szerzo": "jonathansautter", "szerzoUrl": "https://pixabay.com/users/jonathansautter-1125250/", "oldal": "https://pixabay.com/photos/cat-tired-yawn-stretch-814952/", "forras": "Pixabay"}]
 ---
 
 Durci az ablakban ül és remegő bajusszal, aprókat nyaffantva lesi az udvaron élelem után kutató madarakat. Nemrég kelt föl a nap, vörösen szikrázó sugarai visszapattannak a dérlepte háztetőkről. Még csak november vége van, de hajnalonta a hőmérő higanyszála egyre mélyebb minuszokra száll. Eddig a gerlék, meg a szarkák jártak ide reggelente a nagy diófa ágairól dicsérni a napot. Most már a varjak is egyre beljebb merészkednek, s a házak között keresgélik a hullott gyümölcsöt.

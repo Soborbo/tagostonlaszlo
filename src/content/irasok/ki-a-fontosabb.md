@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "káposztáskert"
 korosztaly: "gyerek (6–12)"
 szavak: 388
+kepek: [{"fajl": "ki-a-fontosabb-1.webp", "alt": "Nagy zöld káposztafejek a veteményesben", "szerzo": "ulleo", "szerzoUrl": "https://pixabay.com/users/ulleo-1834854/", "oldal": "https://pixabay.com/photos/cabbage-herb-white-cabbage-3722517/", "forras": "Pixabay"}]
 ---
 
 A káposztáskertben már kora reggel hangos csicsergéssel üdvözölték a madarak a felkelő Napot.

@@ -12,6 +12,7 @@ kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 31}, {"id": "nomos-tassi-novel
 szavak: 1119
 valogatas: 9
 jelzes: ["erőszak"]
+kepek: [{"fajl": "kese-1.webp", "alt": "Süldők heverésznek a napsütötte udvar földjén", "szerzo": "Lichtsammler", "szerzoUrl": "https://pixabay.com/users/Lichtsammler-11059614/", "oldal": "https://pixabay.com/photos/animals-pigs-mammal-species-fauna-4028140/", "forras": "Pixabay"}]
 ---
 
 Ágoston nagyapám udvara mindig tele volt rikácsoló, hápogó, gágogó baromfiakkal, és a disznóólban is röfögött egy-két malac, vagy gömbölyödő hízó. No persze nemcsak nála volt ez így, hanem szinte minden falusi iparosembernél. A gazdák ugyanis csak akkor tudtak fizetni az elvégzett munkáért, ha eladták a betakarított terményt, vagy kövérre hízott jószágot. A mesterembernek meg jól jött, hogy még akár válogathat is a legszebb állatok között. A gazdának nem kellett elvinnie a piacra vagy vásárba és olcsóbban számította meg a jószágot.

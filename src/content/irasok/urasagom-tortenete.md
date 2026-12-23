@@ -9,6 +9,7 @@ kor: "1990–2004"
 helyszin: "város, park, munkaközvetítő"
 korosztaly: "felnőtt"
 szavak: 602
+kepek: [{"fajl": "urasagom-tortenete-1.webp", "alt": "Színes őszi juharlevelek egy fapad lécein", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/autumn-leaves-maple-leaves-1740841/", "forras": "Pixabay"}]
 ---
 
 A minap rájöttem, hogy harminc éven át becsaptak. Ne igazítsanak ki, nem a „felszabadulásra” gondoltam! Egyszerűen arról van szó, hogy harminc éve dolgozom. Sőt, egyfolytában dolgozom, egyetlen nap megszakítás nélkül. Mert én elhittem, hogy a munka becsület és tisztesség dolga. Sőt, azt is elhittem, hogy nemesít. No, meg a nagyfene nemesség mellett pénzre is volt szükségem, és én, tökfej azt hittem, hogy azt a munkáért adják. Csak ne mosolyogjanak, maguk közül is nagyon sokan azt hitték.

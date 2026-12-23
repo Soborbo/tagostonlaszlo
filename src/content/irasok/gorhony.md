@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 13}, {"id": "nomos-tassi-novellak", "sorrend": 29}]
 szavak: 925
 valogatas: 45
+kepek: [{"fajl": "gorhony-1.webp", "alt": "Régi zománcozott sparhelt, rajta cserépfazék", "szerzo": "FotoArt-Treu", "szerzoUrl": "https://pixabay.com/users/FotoArt-Treu-796002/", "oldal": "https://pixabay.com/photos/old-oven-furnace-historical-oven-1508554/", "forras": "Pixabay"}]
 ---
 
 Az ötvenes évek elején nehéz idők jártak a falusi emberre. Különösen arra, akinek úgy egyébként lett volna mit a tejbe aprítania. Akire rásütötték a kulák bélyeget, jobban tette volna, ha meg se születik. Az állatait elhajtották adó gyanánt, s még a padlását is lesöpörték, mert az utolsó szem búzájára is szüksége volt a proletár államnak. Ha szerencsés ember volt, megúszta ennyivel. Ha nem, kilakoltatták a házából valami ócska melléképületbe, s a tisztaszobájába beültették az egykori cselédjét, vagy hoztak valahonnét egy sokgyerekes, megbízható proletár családot. Akit még ennél is osztályellenségebbnek ítéltek, lerakták a Hortobágy kellős közepén, vagy Recsken jelölték ki az átmeneti szállását.

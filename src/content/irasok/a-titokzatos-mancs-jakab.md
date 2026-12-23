@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 2}, {"id": "hazatert-liliomok", "sorrend": 6}]
 szavak: 2174
 valogatas: 16
+kepek: [{"fajl": "a-titokzatos-mancs-jakab-1.webp", "alt": "Aranyszínű szélkakas a torony csúcsán, kék ég előtt", "szerzo": "birgitw2", "szerzoUrl": "https://pixabay.com/users/birgitw2-555679/", "oldal": "https://pixabay.com/photos/steeple-weathercock-faucet-figure-2616061/", "forras": "Pixabay"}]
 ---
 
 Szülőfalujába, Zengőszentmártonba hívták az írót, mutatná be a gyerekkori barátoknak, meg a község többi lakosának a legutóbb megjelent novelláskötetét. No, meg számoljon be arról a közel félszáz esztendőről, amit szerencsét próbáló legkisebb királyfiként a nagyvilágban töltött. Nem is rossz ötlet ez a legkisebb királyfi hasonlat – veregette meg gondolatban a saját vállát –, meg a nagyvilág. Igaz, mindenki tudja róla, hogy az apja, meg a nagyapja is becsületes iparosemberek voltak. Mindkettő asztalos. Pont annyi közük volt a mesebeli királysághoz, mint neki, első szülöttnek a legkisebb királyfihoz, meg Budapestnek a Nagyvilághoz. De indításnak nem hangzik rosszul. Legföljebb rákérdeznek, hogy is van ez, és máris kialakult egyfajta kontaktus előadó és közönsége között. Innét már csak folytatni kell valamiféle gyermekkori történettel. Azzal meg tele a padlás. Kétkötetnyi novellát írt a gyermekkori emlékeiből.

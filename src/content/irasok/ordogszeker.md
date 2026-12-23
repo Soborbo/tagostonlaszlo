@@ -12,6 +12,7 @@ kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 9}, {"id": "nomos-tassi-no
 szavak: 5668
 valogatas: 2
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "ordogszeker-1.webp", "alt": "Öreg fa parasztszekér száraz, sárgás füvű legelőn.", "szerzo": "Auluz", "szerzoUrl": "https://pixabay.com/users/Auluz-5602483/", "oldal": "https://pixabay.com/photos/farm-wagon-field-wheel-2565006/", "forras": "Pixabay"}, {"fajl": "ordogszeker-2.webp", "alt": "Hosszú szarvú magyar szürke marha legel az őszi réten.", "szerzo": "smoms_photography", "szerzoUrl": "https://pixabay.com/users/smoms_photography-18429179/", "oldal": "https://pixabay.com/photos/cow-steppe-cattle-animal-hungarian-7704056/", "forras": "Pixabay"}]
 ---
 
 Még javában törték a kukoricát a partoldalon, a cukorrépa egy része is ásóra várt, amikor elkezdték híresztelni a faluban, hogy jönnek a tagosítók és megszervezik a téeszcsét. Aki nem akar belépni, annak elveszik a földjét, és az ingoványosban kap helyette valami ócska, sást termő sziket. Máskor ilyen nagy dologidőben a gyerekeket küldték a gazdák a csarnokba a tejjel. Most bezzeg mindegyik maga ment. Ott álldogáltak a jégverem mellett, meg az artézi kútnál, és kannaöblítés közben napról napra aggodalmasabb arccal kérdezgették egymástól: "Hé, koma, nem hallottál valami újabb hírt a téeszcséről?"

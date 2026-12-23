@@ -9,6 +9,7 @@ kor: "1990–2004"
 helyszin: "falu és szemklinika"
 korosztaly: "felnőtt"
 szavak: 1664
+kepek: [{"fajl": "misi-szeme-fenye-1.webp", "alt": "Kerek, fakeretes szemüveg egy asztalon", "szerzo": "topeasokere", "szerzoUrl": "https://pixabay.com/users/topeasokere-17844366/", "oldal": "https://pixabay.com/photos/glasses-eye-glasses-frame-wooden-5486967/", "forras": "Pixabay"}]
 ---
 
 Szegény Bordás Misi eleve gyengén látónak született. Különben életerős, virgonc baba volt, a védőnő szerint fejlettebb is a koránál, csak amikor fölfedezték nála ezt a kis látáshibát, akkor ragasztották rá a sajnálkozó szegény jelzőt. Ki? Ki? Természetesen a nagyanyja, aki azt is tudni vélte, ki követte el az orvosi hibát.

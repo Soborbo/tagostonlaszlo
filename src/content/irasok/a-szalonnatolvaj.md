@@ -10,6 +10,7 @@ helyszin: "szőlőhegy a város fölött"
 korosztaly: "felnőtt"
 szavak: 1630
 jelzes: ["erőszak"]
+kepek: [{"fajl": "a-szalonnatolvaj-1.webp", "alt": "Széncinege havas ágon", "szerzo": "Russell_Yan", "szerzoUrl": "https://pixabay.com/users/Russell_Yan-3002189/", "oldal": "https://pixabay.com/photos/bird-nature-tree-wildlife-songbird-3192489/", "forras": "Pixabay"}]
 ---
 
 Pongrácznak volt egy kis darab szőlője H-ban, a dombtetőn. Mindössze 250 négyszögöl egy kis hétvégi házzal. Egyetlen 2 X. 3 méteres helyiség, előtte a terasz, alatta a pince, amibe a szerszámait, meg a másfél hektó borát tartotta. Alattuk meg a város. Derült, nyári napokon még a harmadik falu tornyát is látták. Tavasztól késő őszig itt töltötték a hétvégeket. Ástak, kapáltak, permeteztek, lesték az első érett gyümölcsöt, és szívták magukba a napfényt, meg a friss levegőt. Esténként kiültek a teraszra, és egy pohár maguk termelte bor mellett hallgatták a tücskök ciripelését, nézték a város hunyorgó fényeit.

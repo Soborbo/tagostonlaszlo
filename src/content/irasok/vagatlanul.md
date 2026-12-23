@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "menedek", "sorrend": 11}]
 szavak: 2390
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "vagatlanul-1.webp", "alt": "Fonendoszkóp és vérnyomásmérő fehér asztalon", "szerzo": "Bru-nO", "szerzoUrl": "https://pixabay.com/users/Bru-nO-1161770/", "oldal": "https://pixabay.com/photos/blood-pressure-stethoscope-medical-1584223/", "forras": "Pixabay"}]
 ---
 
 – No jó, hát ez nem megy – mondta bosszúsan az orvos és félretolta a készüléket. – Ha legközelebb jön, figyelmeztessen, hogy vizsgáljam meg az ultrahanggal is! Mégis csak bosszantó, hogy az ember dolgozna – fordult a nővér felé –, de a technika ahelyett, hogy segítené, inkább hátráltatja a munkáját.

@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 39}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 11}]
 szavak: 767
 valogatas: 38
+kepek: [{"fajl": "kolbaszka-1.webp", "alt": "Felszeletelt házikolbász, kenyér és kés egy fa vágódeszkán", "szerzo": "Pavlofox", "szerzoUrl": "https://pixabay.com/users/Pavlofox-514753/", "oldal": "https://pixabay.com/photos/dinner-dish-breakfast-cooking-1063801/", "forras": "Pixabay"}]
 ---
 
 Ágoston nagyapám nagyon szerette a kolbászt. No igen, de nem akármilyet, hanem azt, amit a saját disznajából a saját nyári konyhájában készített a böllér barátja. A disznóvágás külön rítus, s nem kis vita övezte nálunk. Nagyanyám már előre számolgatta, hogy mennyi hús kell pecsenyének, mennyi hurkát, kolbászt, meg egyebet kell elküldeni kóstolónak. Egyebet, mert a jó barátoknak még a szalonnából, tepertőből is jutott. Hogy küldeni kell, az nem képezte vita tárgyát, hiszen a szomszédok, barátok, ismerősök is küldtek nekünk. Így alakult ki az a különös helyzet, hogy mi minden télen csak egy, legföljebb két disznót vágtunk, mégis szinte minden héten került friss hús az asztalunkra. No meg az is megesett, hogy mire minden adag kóstolót szétmért nagyanyám, alig maradt valami a kétmázsás hízóból.

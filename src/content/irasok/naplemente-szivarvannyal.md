@@ -10,6 +10,7 @@ helyszin: "falu, horgásztó"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 2844
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "naplemente-szivarvannyal-1.webp", "alt": "Narancsszínű naplemente egy tó fölött, előtérben nádszálak", "szerzo": "TomMarc", "szerzoUrl": "https://pixabay.com/users/TomMarc-890614/", "oldal": "https://pixabay.com/photos/lake-reeds-sunset-landscape-nature-696098/", "forras": "Pixabay"}, {"fajl": "naplemente-szivarvannyal-2.webp", "alt": "Halvány szivárvány aranybarna alkonyi felhők között", "szerzo": "wpquadrosemolduras", "szerzoUrl": "https://pixabay.com/users/wpquadrosemolduras-13495262/", "oldal": "https://pixabay.com/photos/rainbow-sky-landscape-clouds-5039388/", "forras": "Pixabay"}]
 ---
 
 Amint ott ballagott az erdőszélen, egyszer csak mintha a nádasból lépett volna elő, ott termett előtte a Szabó Saci üde fiatalon, fülig érő szájjal, a fenekére simuló alig szoknyában. Valahogy úgy, ahogy negyven éve utoljára látta. Észveszejtően csinos, kívánatos volt, bár egy kicsit furcsán hatott a lábán a fél lábszárig érő fűben a magas sarkú cipő. No, de mindig olyat hordott, miért pont most váltott volna strandpapucsra? És miért éppen strandpapucsra? Világéletében utálta a papucsot. Azt mondta, az a férfiaknak való, hogy abban szolgálják ki az asszonyokat.

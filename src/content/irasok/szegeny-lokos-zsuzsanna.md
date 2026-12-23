@@ -10,6 +10,7 @@ helyszin: "Zádorfalva, Gömör; Árpádföld"
 korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 2}]
 szavak: 1136
+kepek: [{"fajl": "szegeny-lokos-zsuzsanna-1.webp", "alt": "Viseltes fekete fűzős cipőpár sötét zugban", "szerzo": "tookapic", "szerzoUrl": "https://pixabay.com/users/tookapic-1386459/", "oldal": "https://pixabay.com/photos/shoes-old-worn-retro-footwear-933295/", "forras": "Pixabay"}]
 ---
 
 Az ezerkilencszázas évek elején nagy, népnyomorító szegénység szakadt Magyarországra. Az egykor jómódú családok elszegényedtek. Abból éltek, hogy eladogatták amijük volt, s minden este így fohászkodtak: „Add meg Uram, Istenem, hogy elmúljon a fejünk fölül ez a csapás, és ember módjára élhessünk, mint régen!” A szegények nincstelenné váltak, s ezrével vonultak Fiume felé, ahonnét Amerikába indultak a kivándorlókat szállító hajók.

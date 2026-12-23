@@ -10,6 +10,7 @@ helyszin: "kisváros, Tök Ász kocsma"
 korosztaly: "felnőtt"
 szavak: 2262
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "biciglis-lajos-meg-a-ralocsoles-1.webp", "alt": "Kosaras, sárgás régi kerékpár egy napsütötte fal mellett", "szerzo": "danfador", "szerzoUrl": "https://pixabay.com/users/danfador-55851/", "oldal": "https://pixabay.com/photos/bike-bicycle-wheels-bicycle-wheels-190483/", "forras": "Pixabay"}]
 ---
 
 Ezen az álmos, fülledt nyári délutánon biciklit lopni indult Lajos. Vagy ahogy ő mondta a maga sajátos nyelvén; biciglit. Ilyenkor mindig végigjárta a város üzleteit, kocsmáit, meg a vásárcsarnokot (pontosabban ezek bejáratait), hátha talál valahol egy lezáratlanul hagyott drótszamarat, amire föl lehet pattanni, mintha a sajátja lenne. Aztán? Mit aztán? Aztán foghatják azt a bizonyos botot, és üthetik vele a nyomát. Még soha se tudták rajtakapni a lopáson, pedig jó néhány éve űzi ezt a szakmát. Hát persze, mert nem hülye ő, hogy követhető nyomot hagyjon maga után. Csak akkor lép akcióba, ha biztos benne, hogy be is tudja fejezni, és senki nem foghatja fülön a személyi tulajdon elidegenítése miatt. Néha maga is elcsodálkozik rajta, milyen szépeket, meg okosakat tud mondani, de hát azért profi a profi, hogy ismerje a szakma minden csínját-bínját. Ide értve a jogi vonatkozásokat is. Végtére is ebből él az ember…

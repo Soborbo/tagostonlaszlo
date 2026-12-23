@@ -12,6 +12,7 @@ kotetek: [{"id": "menedek", "sorrend": 8}]
 szavak: 2084
 valogatas: 54
 jelzes: ["erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "konok-kunok-1.webp", "alt": "Toll egy kockás füzeten, mögötte összegyűrt papírgalacsinok", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/notes-paper-ball-of-paper-memo-514998/", "forras": "Pixabay"}]
 ---
 
 Kun Pistának nemcsak a neve volt kun, hanem a jelleme is. Ősei a sziket termő alföldi legelőkön terelgették nyájaikat, ahol kevés szóból is értett az ember, de annak a kevésnek helyénvalónak kellett lennie. Mert ha nem... Hát bizony könnyen meglódult a rézfokos, meg a vasalt végű pásztorbot.

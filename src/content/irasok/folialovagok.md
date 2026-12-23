@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 21}]
 szavak: 1707
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "folialovagok-1.webp", "alt": "Üres pad egy kivilágított sétányon este", "szerzo": "Krzysiek", "szerzoUrl": "https://pixabay.com/users/Krzysiek-105128/", "oldal": "https://pixabay.com/photos/warsaw-street-evening-autumn-243005/", "forras": "Pixabay"}]
 ---
 
 A két fiú a tér sarkán lévő padon ült, és mereven figyelte a szemközti dohánybolt ajtaját. Olyan tizenöt-tizenhat év körüliek voltak. Fésületlenek és pattanásos arcúak. Olykor ráemelték tekintetüket, végigmustrálták az előttük elvonuló lányokat, némelyiknek még utána is füttyentettek arra várva, hátha visszaszól, de aztán gyorsan visszatért a tekintetük a fóliával gondosan lefedett trafikajtóra. Most az volt a fontosabb, sőt a legfontosabb. Már egy hete figyelték a ki-bejáró vásárlókat, meg a két eladót, ki mikor érkezik, mikor megy el, milyen szatyrot, vagy táskát visz magával. Mindent tudni akartak róluk. No, meg a rendőrről is, aki néha bekukkantott hozzájuk. Ő nyilván nem vásárló, mert még sose látták dohányozni. Azt is megfigyelték, hogy csak ez az őrmester jár be hozzájuk. Amikor nem ő van szolgálatban, egész nap nem lehet egyenruhást látni a környéken. Ezt biztosan megfizetik, hogy vigyázzon rájuk. Hát persze, mert szinte minden nap lehet olvasni az újságban a hírt, hol, milyen trafikot raboltak ki, kit öltek meg, vagy vertek nyomorékká a néhány ezer forintos bevételért. A tévében még meg is mutatják a tettest, amint vezetőszáron kísérik a rendőrök.

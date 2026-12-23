@@ -12,6 +12,7 @@ kotetek: [{"id": "menedek", "sorrend": 20}]
 szavak: 2354
 valogatas: 41
 jelzes: ["erőszak"]
+kepek: [{"fajl": "vadhajtas-goncolszekerrel-1.webp", "alt": "Csillagos éjszakai égbolt sötét fák koronái fölött", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/dark-milky-way-night-silhouette-1867202/", "forras": "Pixabay"}]
 ---
 
 Major Kinga nem volt szép lány. Csinosnak, meg okosnak se mondták a körülötte legyeskedő fiúk. Ezért is féltette az anyja, hogy ha egyszer mégis megtörténik vele, amitől már óvodás kora óta óvta, hát ő biz’ Isten belefojtja a kútba, és maga is utána ugrik. El is mondta neki naponta százszor, hogy az ilyen szegény lánynak, mint ő, a becsülete a mindene. Ha csak egyszer is megengedi, hogy a szoknyája alá nyúljon valaki, mehet a vakvilágba fényes csillagot keresni, soha többé nem becsüli senki.

@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "felnőtt"
 szavak: 915
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "szikora-az-ellenzeki-1.webp", "alt": "Régi írógép billentyűi sötét háttér előtt", "szerzo": "sa_ba_sabrina", "szerzoUrl": "https://pixabay.com/users/sa_ba_sabrina-25590070/", "oldal": "https://pixabay.com/photos/typewriter-vintage-keyboard-letter-7686633/", "forras": "Pixabay"}]
 ---
 
 – Nézd már, miféle hivatalos levél ez!? – vitte be a szokatlanul hosszúkás borítékot Szikoráné az ujját nyomogató férjének. Valami szerkesztőség… Csak nem írtál ezeknek is valamit?

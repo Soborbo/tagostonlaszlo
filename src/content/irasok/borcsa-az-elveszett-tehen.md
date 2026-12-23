@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "Balinka, Bakony"
 korosztaly: "minden korosztály"
 szavak: 564
+kepek: [{"fajl": "borcsa-az-elveszett-tehen-1.webp", "alt": "Szarvas tehén néz ki a sötét istállóból, fekete-fehér kép", "szerzo": "Bertsz", "szerzoUrl": "https://pixabay.com/users/Bertsz-1667539/", "oldal": "https://pixabay.com/photos/cow-barn-animal-horn-farm-nature-3953638/", "forras": "Pixabay"}]
 ---
 
 Gyermekkorom nagy élménye volt, hogy a nyár egy részét Balinkán tölthettem nagyapáméknál. Nemcsak a Bakony, meg az erdő volt újdonság a számomra, hanem az is, hogy volt egy tehenük. Nohiszen – mondhatják –, az alföldi faluból a Dunántúlra kellett mennem, hogy közelről megnézhessek egy tehenet? Nem egészen így volt, de majdnem. Nekünk ugyanis otthon volt csirkénk, libánk, még egy-egy birka is felnőtt az udvarunkban, de tehenünk sose volt. A szomszédban, Jóska barátoméknak kettő is állt az istálójukban, de ezeket óvták tőlünk. A barátom ugyanis, ahogy a felnőttektől látta, nagy előszeretettel sózott oda egyet-kettőt a tomporukra, amitől méltatlankodó bőgésbe kezdtek. Mi meg iszkoltunk a szalmakazlak közé, nehogy az apja utolérjen bennünket.

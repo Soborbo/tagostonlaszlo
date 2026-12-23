@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 13}]
 szavak: 562
+kepek: [{"fajl": "a-mikulas-csizmaja-1.webp", "alt": "Régi fa hintaló és gyerekjáróka egy parasztszoba deszkapadlóján", "szerzo": "Trigger64", "szerzoUrl": "https://pixabay.com/users/Trigger64-3004674/", "oldal": "https://pixabay.com/photos/fathers-day-kids-open-air-museum-2441260/", "forras": "Pixabay"}]
 ---
 
 Tél volt. A verebek fázósan borzolták föl a tollukat, és a kert fái közt csivitelve lesték, mikor szór nagyanyám kukoricát a tyúkoknak. Nagyapám bekecsbe, prémes sapkába öltözött, s az eget leste, jönnek-e a hófelhők. Anyám meg lefekvéskor arról mesélt, hogy hamarosan jön a Mikulás, és valami szép ajándékot tesz az ablakba kirakott cipőmbe.

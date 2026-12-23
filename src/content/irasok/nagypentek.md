@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 2605
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "nagypentek-1.webp", "alt": "Régi tárcsás telefon esti szobában, mellette meleg fényű asztali lámpa", "szerzo": "51019616", "szerzoUrl": "https://pixabay.com/users/51019616-51019616/", "oldal": "https://pixabay.com/photos/phone-digital-electronics-retro-9677683/", "forras": "Pixabay"}, {"fajl": "nagypentek-2.webp", "alt": "A budai Vár és a Mátyás-templom sötét körvonala narancsszínű esti ég előtt", "szerzo": "falco", "szerzoUrl": "https://pixabay.com/users/falco-81448/", "oldal": "https://pixabay.com/photos/budapest-eve-lighting-night-2532006/", "forras": "Pixabay"}]
 ---
 
 Azt mondják, nagypénteken halt meg Kisbányai, az író. De az is lehet, hogy csak egyszerű pénteki nap volt… Vagy csak kedd, vagy csütörtök, illetve akármelyik nap a hétből. Olyan régóta egybefolytak a napjai, hogy már a vasárnap is feketén árválkodott a naptárában. Az is lehet, hogy régóta halott volt már, csak nem vették észre. Ő nem adott életjelt magáról, az olvasói meg nem hiányolták. Akkora volt a csatazaj akkoriban, hogy az ő halk szava akkor is elveszett volna a hangzavarban, ha a vihar közepébe ordítja bele… a mit is? Hát ez a kérdés, hogy mit üvöltött volna bele, ha a vihar eleve nem zúgja túl a suttogását.

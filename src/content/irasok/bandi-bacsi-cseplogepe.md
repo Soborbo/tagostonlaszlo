@@ -10,6 +10,7 @@ helyszin: "falu, Duna menti tanya"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 14}, {"id": "a-bicskafalo-csuka", "sorrend": 21}]
 szavak: 751
+kepek: [{"fajl": "bandi-bacsi-cseplogepe-1.webp", "alt": "Érett gabonakalászok alkonyi fényben.", "szerzo": "3centista", "szerzoUrl": "https://pixabay.com/users/3centista-8056740/", "oldal": "https://pixabay.com/photos/wheat-wheat-field-wheat-ears-7346741/", "forras": "Pixabay"}]
 ---
 
 Bandi bácsi, a lakatos néhány háznyira lakott tőlünk. Odahallatszott a kalapácsa fémes csattogása, meg a motorberregés. Időnként átosontunk hozzá a barátaimmal, és a műhelyajtóból lestük, amint szerelt, vagy éppen a csavarokat húzogatta. Úgy tett, mintha észre se vett volna bennünket, könyékig olajos kezében meg se állt a szerszám. Aztán gondolt egyet, összesöpörte a satupadon a vasreszeléket, meggyújtott egy olajos papírt, és rászórta. Úgy röpködtek a tüzes vasszikrák, mint karácsonykor a csillagszóró sziporkái.

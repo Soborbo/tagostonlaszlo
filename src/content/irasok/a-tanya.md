@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 8}]
 szavak: 3392
 valogatas: 39
+kepek: [{"fajl": "a-tanya-1.webp", "alt": "Fehérre meszelt, nádtetős parasztház kéménnyel, kék ég alatt.", "szerzo": "Bergadder", "szerzoUrl": "https://pixabay.com/users/Bergadder-20679/", "oldal": "https://pixabay.com/photos/old-house-house-building-old-pise-626633/", "forras": "Pixabay"}, {"fajl": "a-tanya-2.webp", "alt": "Gémeskút és fakarám a kiégett füvű síkságon.", "szerzo": "TomasOrth", "szerzoUrl": "https://pixabay.com/users/TomasOrth-5544864/", "oldal": "https://pixabay.com/photos/hortob%C3%A1gy-hungary-lowlands-plain-4572580/", "forras": "Pixabay"}]
 ---
 
 Gubányi elhatározta, hogy vesz egy tanyát. Igazi, alföldi tanyát, ahol nincs más, csak napfény és fű, meg tücsökciripelés. Nagyon unta már a nagyváros zaját, az örökös tülekedést. Azt se bánta, ha távol esik a vasúttól, csak csend legyen. Nagy csend, és sok napfény. Pénteken délután kiszabadulni a város bűzös, zajos forgatagából, és vasárnap estig embert se látni... Zamárdiban volt ugyan egy víkendháza ötven négyszögöles telekkel, de nem szerette. Mindig azt panaszolta a feleségének, hogy ott még jobban belelátnak a levesébe, mint otthon, a lakótelepen. Látott is egy hirdetést a Szabad Földben. Valami olyasféle szövege volt, hogy „tanya ötszáz négyszögöles telekkel elhalálozás miatt sürgősen eladó. Olcsó ár jeligére a kiadóba.”

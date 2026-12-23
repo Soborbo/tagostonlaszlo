@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "erdő, mocsár"
 korosztaly: "felnőtt"
 szavak: 965
+kepek: [{"fajl": "golyabiro-1.webp", "alt": "Két gólya a kéményre rakott fészekben, kék ég előtt", "szerzo": "fotoblend", "szerzoUrl": "https://pixabay.com/users/fotoblend-87167/", "oldal": "https://pixabay.com/photos/storks-birds-nest-beak-chimney-8656803/", "forras": "Pixabay"}]
 ---
 
 Az Üveghegyen túli Brilltenger menti szél zúgatta nagyerdőben bíróválasztásra gyűltek össze a választási korhatárt elért nagykorú lakosok: úgy, mint a süldő mangalicák, a fészekből kirepült gerlék, anyjukat elhagyó medvebocsok, oroszlánék hosszúkörmű kölykei, meg a többiek. Szóval mindenki, aki kidobta már maga alól a pelenkát. A bölcs bagoly, aki eddig ítélkezett a bűnözők és az utat tévesztettek fölött, egy reggel arra ébredt, hogy az ő okos feje fölött is eljárt az idő. Hullik a tolla, és billeg az orra hegyén az okuláré. Homályosan látja a legújabb törvényeket, és a bírói kalapács is meg-megremeg a kezében. Leó, az oroszlán szánakozva nézte az igazságszolgáltatás kivénhedt bajnokát, és nyugdíjba küldte, mielőtt fölfalták volna az örökké és mindenre éhes hiénák.

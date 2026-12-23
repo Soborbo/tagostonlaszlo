@@ -10,6 +10,7 @@ helyszin: "horgásztó"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 1}]
 szavak: 1658
+kepek: [{"fajl": "a-csucsoritos-partizan-1.webp", "alt": "Két horgászbot állványon a nádas vízparton", "szerzo": "dortyi", "szerzoUrl": "https://pixabay.com/users/dortyi-20359/", "oldal": "https://pixabay.com/photos/serenity-rest-recreation-78464/", "forras": "Pixabay"}]
 ---
 
 Amint kipakolták a kocsiból a horgászfelszerelést, az öregember megsimogatta a hosszabbik bot nyelét és odaszólt élete párjának, aki már merítette is a vizet az etetőanyag gyúrásához:

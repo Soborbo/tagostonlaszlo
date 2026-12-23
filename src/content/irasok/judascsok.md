@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 14}]
 szavak: 3059
 jelzes: ["erőszak"]
+kepek: [{"fajl": "judascsok-1.webp", "alt": "Ledőlt sakkkirály a sötétben, fénycsóvában álló sakktáblán", "szerzo": "davevs", "szerzoUrl": "https://pixabay.com/users/davevs-10647217/", "oldal": "https://pixabay.com/photos/chess-still-life-chessboard-king-3833459/", "forras": "Pixabay"}, {"fajl": "judascsok-2.webp", "alt": "Ezüstpénzek egy régi kötésű könyvön és körülötte, gyöngyfüzérrel, fehér háttér előtt", "szerzo": "stanislavjakub", "szerzoUrl": "https://pixabay.com/users/stanislavjakub-538586/", "oldal": "https://pixabay.com/photos/betrayal-judas-silver-sale-1051907/", "forras": "Pixabay"}]
 ---
 
 Miután Jézus tanítani és gyógyítani kezdett, sok ember követte őt bármerre ment Galileától Júdeán át Jeruzsálemig, sőt jöttek a Jordánon túlról is. Egy napon tanítványaival elvonult a tenger mellé, és egy csónakba szállt, hogy ne tolongjanak körülötte, s onnét szólt az egybegyűlt tömeghez. A tisztátalan lelkek pedig leborultak előtte, és így kiáltottak; „Te vagy az Isten fia!” Ő megtiltotta nekik az efféle beszédet, mert tudta, hogy az ellenségei minden lépését figyelik, vádakat koholnak ellene, s az életére törnek. Különösen akkor fordultak heves indulattal ellene, amikor kijelentette, hogy:”Én vagyok az élet kenyere. Aki énhozzám jön, nem éhezik meg, és aki énbennem hisz, nem szomjazik meg soha.”

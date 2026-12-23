@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 30}]
 szavak: 577
+kepek: [{"fajl": "sonaj-ocskavasa-1.webp", "alt": "Rozsdás szerszámok, láncok és csavarok halomban", "szerzo": "domeckopol", "szerzoUrl": "https://pixabay.com/users/domeckopol-610494/", "oldal": "https://pixabay.com/photos/old-tool-scrap-metal-screws-rust-928989/", "forras": "Pixabay"}]
 ---
 
 Az ötvenes években, amikor én gyerek voltam, minden évben megrendezték a vasgyűjtő hónapokat. Igen, így többes számban; egyiket tavasszal, a másikat ősszel. Osztályfőnökünk, Rózsa tanár bácsi brigádokra osztotta az osztályt, és a rajgyűlésen kihirdette a nagy verseny kezdetét. Külön jutalmat kaptak a rajverseny győztesei, meg a csapatverseny élenjárói is. Az egész iskola alkotott egy csapatot, s mégse lett volna igazságos, hogy a kis negyedikesek azonos elbírálás alá essenek a nagy lakli nyolcadikosokkal.
