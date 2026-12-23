@@ -12,6 +12,7 @@ kotetek: [{"id": "eltekozolt-evek", "sorrend": 23}]
 szavak: 900
 valogatas: 22
 jelzes: ["erőszak"]
+kepek: [{"fajl": "delibab-1.webp", "alt": "Járókelők sötét alakjai és hosszú árnyékai az arany délutáni fényben egy téren", "szerzo": "wal_172619", "szerzoUrl": "https://pixabay.com/users/wal_172619-12138562/", "oldal": "https://pixabay.com/photos/people-sun-shade-silhouette-8587897/", "forras": "Pixabay"}]
 ---
 
 Megyek az utcán. Lazán, kényelmesen, arcomat fürdetve az áldott napsütésben. Látom, mások is ezt teszik. Így aztán nem véletlen, hogy olykor-olykor egymásnak koccanunk a járdán. De semmi baj, mert az egész univerzumot áthatja ez a békebeli romantikus hangulat. Biccentünk, és lazán sétálunk tovább. Egyre csak árad ez az aranysárga optimizmus. Megcsillan a kirakatok üvegén, és némi opálkékkel vegyülve szikrázik át a túloldalra.

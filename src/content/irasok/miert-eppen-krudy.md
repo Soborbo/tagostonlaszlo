@@ -10,6 +10,7 @@ kor: "1957–1989"
 helyszin: "Budapest, Óbuda"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 833
+kepek: [{"fajl": "miert-eppen-krudy-1.webp", "alt": "Töltőtoll egy kézzel írt papírlapon", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/fountain-pen-notebook-paper-writing-1854169/", "forras": "Pixabay"}]
 ---
 
 Húsz év, két évtized, majd’ egyharmad élet... Egy alapítólevél, egy működési szabályzatmásolat, egy névre szóló tagsági igazolvány, meg az egykori tagnévsor. Ez maradt az asztalfiókomban tárgyi bizonyítékául annak a szellemiségnek, mely 1982. októberének végén megalakította az óbudai Zichy – kastélyban a Krúdy Gyula Irodalmi Kört. Pontosan mikor is? Az alapítólevél tanúsága szerint október 25-én. A valóságban két nappal korábban, szombaton délután, de ezt a dátumot (október 23 ) nem lett volna tanácsos odabiggyeszteni az „okmány” aljára, hiszen nem volt olyan hivatalnok széles e hazában, akinek szemet ne szúrt volna ez a dátum, s be ne tiltotta volna a működésünket. Különösen akkor, ha az alapítók névsorába is belepillant, s meglátja mondjuk Tóbiás Áron, Kopré József, Bíró András, Elek Mihály nevét. Gyevi Karcsi barátunk, a Kossuth Könyvkiadó nyugalmazott főszerkesztője – aki amúgy a sajtójogi ismereteinek köszönhette doktori címét – figyelt föl erre az „apróságra”, s azon nyomban módosította a dátumot.

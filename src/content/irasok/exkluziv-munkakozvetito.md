@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 18}]
 szavak: 1908
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "exkluziv-munkakozvetito-1.webp", "alt": "Kopott, régi lépcsőház fakorlátos lépcsővel és zárt ajtóval", "szerzo": "depaulus", "szerzoUrl": "https://pixabay.com/users/depaulus-59413/", "oldal": "https://pixabay.com/photos/stairs-steps-old-architecture-426389/", "forras": "Pixabay"}]
 ---
 
 Beállt a sor végére, és egykedvűen hallgatta az asszonyok fecsegését. Toporgott ott néhány férfi is, de ők inkább csak hallgattak, és magukba süppedten fújták a füstöt. Mintha szégyellnék, hogy itt töltik a drága idejüket ahelyett, hogy valami értelmesebb elfoglaltság után néznének.

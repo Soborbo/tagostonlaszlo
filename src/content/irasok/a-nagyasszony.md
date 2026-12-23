@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 5}, {"id": "tukorponty-a-harangozonak", "sorrend": 18}, {"id": "tapicskolo", "sorrend": 13}]
 szavak: 2500
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "a-nagyasszony-1.webp", "alt": "Égő lámpaoszlop egy tó partján szürkületben, kikötött csónakokkal", "szerzo": "manolofranco", "szerzoUrl": "https://pixabay.com/users/manolofranco-1029720/", "oldal": "https://pixabay.com/photos/dusk-removal-park-madrid-sunset-2441773/", "forras": "Pixabay"}]
 ---
 
 – Oda nézz! – bökte oldalba a kollégáját Szentesi. – Micsoda nő! Ennek még köszönni is csak szmokingban szabad.

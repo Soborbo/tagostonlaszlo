@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "falu, templomtorony"
 korosztaly: "gyerek (6–12)"
 szavak: 398
+kepek: [{"fajl": "hopelyhecske-1.webp", "alt": "Hópelyhek kristályai közelről, kékeslila háttér előtt", "szerzo": "lorilorilo", "szerzoUrl": "https://pixabay.com/users/lorilorilo-22405715/", "oldal": "https://pixabay.com/photos/snowflake-winter-season-crystal-6566453/", "forras": "Pixabay"}]
 ---
 
 Tél elején nagy pelyhekben kezdett hullani a hó. Mindegyik tudta, mi a dolga, csak egyetlen apró hópelyhecske nem. Órákig lebegett, kereste a helyét, hol csilloghatna egyedül.

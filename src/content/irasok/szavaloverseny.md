@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "felnőtt"
 szavak: 1534
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "szavaloverseny-1.webp", "alt": "Mikrofon állványon, elmosódott háttér előtt", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/mic-microphone-sound-check-sing-1132528/", "forras": "Pixabay"}]
 ---
 
 ( bohózat négy hangra )

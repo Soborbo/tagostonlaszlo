@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 szavak: 1936
 valogatas: 10
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "kutyapiszok-1.webp", "alt": "Vizsla fekszik a repedezett aszfalton, és felfelé néz", "szerzo": "boldogsag", "szerzoUrl": "https://pixabay.com/users/boldogsag-5663501/", "oldal": "https://pixabay.com/photos/dog-vizsla-hungarian-vizsla-2414355/", "forras": "Pixabay"}]
 ---
 
 – Már megbocsásson, szomszéd, de megtenné, hogy fölszedi az udvarról a kutyaszart? – mondta némi éllel Bárdosi a kapu felé igyekvő Kelemennek. – Reggel majd’ hanyatt estem, akkorát csúsztam rajta.

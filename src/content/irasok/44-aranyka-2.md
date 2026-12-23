@@ -10,6 +10,7 @@ helyszin: "Horány, Duna-part"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 7}]
 szavak: 937
+kepek: [{"fajl": "44-aranyka-2-1.webp", "alt": "Hátulról látható kisfiú horgászbottal egy stégen, mellette kis vödör", "szerzo": "822640", "szerzoUrl": "https://pixabay.com/users/822640-822640/", "oldal": "https://pixabay.com/photos/boy-child-fishing-fishing-rod-909552/", "forras": "Pixabay"}]
 ---
 
 Augusztus elején Horányban nyaraltunk. Gyönyörű vidék a Szentendrei-sziget déli csücske. A Duna-part tele vízbehajló fűzfákkal, amelyek olyan sejtelmesen susognak a legkisebb szélrezdülésre is, mintha évszázados nagy titkokat akarnának elmesélni az alattuk ülőknek. És azok a levegőbe kapaszkodó, hatalmas gyökerek... Olyanok, akár a zsákmányát szorongató polip. Pedig semmi vérengző ösztön nem szorult beléjük, csak azt a kis életet adó földet szeretnék megtartani, amit a nagy sodrású ár unos – untalan kimos közülük. Amelyik végképp alulmaradt a reménytelen küzdelemben, a gyökerét égnek emelve, az oldalára fordulva várja sorsa beteljesedését.

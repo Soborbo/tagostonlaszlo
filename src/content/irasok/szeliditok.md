@@ -10,6 +10,7 @@ helyszin: "lakás, kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 3}, {"id": "durci", "sorrend": 3}]
 szavak: 1047
+kepek: [{"fajl": "szeliditok-1.webp", "alt": "Cirmos kiscica egy papucsba kapaszkodva", "szerzo": "AdinaVoicu", "szerzoUrl": "https://pixabay.com/users/AdinaVoicu-485024/", "oldal": "https://pixabay.com/photos/the-cat-play-slippers-funny-little-1487817/", "forras": "Pixabay"}]
 ---
 
 Feltehetően az emberiséggel egyidős az a dilemma, mennyire szelídíthetők az állatok, s mennyi bennük a megmásíthatatlan, ősi ösztön. Ha a fatörzseket cipelő elefántokra, piruettező cirkuszi lovakra gondolok, szinte végtelennek tűnnek ezek a határok. Nem is beszélve az emberi szavakat szajkózó papagájokról, meg az éppen hogy csak meg nem szólaló, de akaratukat mozgással, csaholással kifejező kutyákról. No, de nem is róluk akarok én beszélni, hanem Durciról, a mi cirmos kiscicánkról.

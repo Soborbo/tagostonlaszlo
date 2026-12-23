@@ -10,6 +10,7 @@ helyszin: "óvoda"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 20}]
 szavak: 588
+kepek: [{"fajl": "a-sarkanyolo-lovag-1.webp", "alt": "Piros vödör és színes homokozójátékok a homokban", "szerzo": "EME", "szerzoUrl": "https://pixabay.com/users/EME-240202/", "oldal": "https://pixabay.com/photos/sandpit-toy-toy-bucket-sand-780855/", "forras": "Pixabay"}]
 ---
 
 Kérem, ne vessenek rám követ, ha kimondom: én bizony már kora gyermekkoromban elkezdtem érdeklődni a szebbik nem iránt. Gondolom, más is így lehetett ezzel, csak hát a jó erkölcs nevében illik letagadni. A szüleim arra neveltek, hogy a lányok gyengébbek, félénkebbek, s a fiúknak az a dolguk, hogy megvédjék őket. No, hiszen... Találkoztam én olyan lányokkal is, akik hat fiún túltettek nyelvelésben. Arról nem is beszélve, hogy olyan éles körmük volt, mint egy macskának.

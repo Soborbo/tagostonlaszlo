@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 22}]
 szavak: 1144
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "zongorajatek-1.webp", "alt": "Kopott, régi pianínó billentyűzete közelről, fekete-fehérben", "szerzo": "DariuszSankowski", "szerzoUrl": "https://pixabay.com/users/DariuszSankowski-1441456/", "oldal": "https://pixabay.com/photos/piano-instrument-music-keys-notes-1396971/", "forras": "Pixabay"}]
 ---
 
 Az ötvenes évek elején történt, hogy a szomszédunkba költözött Ilonka néni, a tiszttartó lánya. Azt pletykálták róla a vénasszonyok, hogy az apja valami grófi birtokon volt gazdatiszt. Lóháton járt, gumirádlis hintója volt, meg tán még autója is. Hát ebből vajmi kevés látszott rajta. Megtört, sántikáló, sápadt arcú, mondhatni haldokló öregember volt. Nem is húzta sokáig, a következő tavaszon meghalt.

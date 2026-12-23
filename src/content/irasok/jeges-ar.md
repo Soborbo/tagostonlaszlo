@@ -10,6 +10,7 @@ helyszin: "Duna menti falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 9}]
 szavak: 611
+kepek: [{"fajl": "jeges-ar-1.webp", "alt": "Jeges, havas partú folyó naplementekor, a parton kopár nyírfák", "szerzo": "AlainAudet", "szerzoUrl": "https://pixabay.com/users/AlainAudet-631535/", "oldal": "https://pixabay.com/photos/winter-landscape-sunset-twilight-2995987/", "forras": "Pixabay"}]
 ---
 
 Az árvíz mindig félelmetes, bármilyen évszakban töri is át a gátat a rohanó folyó vagy patak. Hát még a jeges ár, az ám a vérfagyasztó látvány! A zajló jégtáblák egymásra torlódnak, s recsegve, ropogva birkóznak egymással a továbbjutásért. Isten legyen irgalmas ahhoz, aki, vagy ami az útjukba kerül, mert ők senkinek és semminek nem kegyelmeznek. Kíméletlenül meglékelik az útjukba eső csónakokat, derékban elvágják a fákat, sőt még a házak falát is bedöntik.

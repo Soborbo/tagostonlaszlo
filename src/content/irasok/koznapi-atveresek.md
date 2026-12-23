@@ -10,6 +10,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 10}, {"id": "pacsirta-a-diofan", "sorrend": 6}]
 szavak: 1590
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "koznapi-atveresek-1.webp", "alt": "Fekete tárcsás telefon kézzel írt levél és töltőtoll mellett.", "szerzo": "526663", "szerzoUrl": "https://pixabay.com/users/526663-526663/", "oldal": "https://pixabay.com/photos/phone-letter-fountain-pen-dial-499991/", "forras": "Pixabay"}]
 ---
 
 Az ügynök hangja egyre türelmetlenebbre váltott, s bármennyire próbálta palástolni a bosszúságát, csak átcsorgott a készüléken. Már hogyne lett volna ideges, amikor második napja képtelen volt letenni az asztalra egy új szerződést, pedig egész nap be nem állt a szája. Majd hogy ki nem pálik a sok hülyeségtől – gondolta magában– ez a vén prosztó meg csak hallgatja és mondja a magáét, hogy neki ugyan nagyon jó ez a régi, nem akar új telefont.

@@ -10,6 +10,7 @@ helyszin: "balatoni üdülőpark"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 11}, {"id": "napijegy-a-holtagra", "sorrend": 9}]
 szavak: 1931
+kepek: [{"fajl": "otszaz-ponty-1.webp", "alt": "Horgászok sziluettje a stégen, aranyló tó és lecsüngő fűzfaágak", "szerzo": "mazsoka", "szerzoUrl": "https://pixabay.com/users/mazsoka-9659602/", "oldal": "https://pixabay.com/photos/sunset-lake-anglers-nature-trees-3722398/", "forras": "Pixabay"}]
 ---
 
 Különös dolog ez a divat – morfondírozott magában Szakolcai. – Nagyapáink korában a városi polgár volt a mintakép; a pantallós ember. Miközben a paraszt legény térdig sárban, bokáig ganéban almozott az istállóban, arról álmodozott, hogy otthagyja az egészet, és elmegy a nagyvárosba házmesternek, vagy legalább kubikosnak valami nagy építkezésre. Ha szerencséje van, akár még valamiféle mesterséget is kitanulhat. Miért is ne? Akkor aztán ha este leteszi a szerszámot, fölhúzza a fényesre suvickolt cúgos cipőt, meg az élesre vasalt pantallót, és úgy állít be a kocsmába, mint egy igazi úriember. Nincs gondja arra, mikor ellik a tehén, meg hogy a két ló össze ne rúgjon az elválasztó rúd alatt. Csak arra kell ügyelnie, hogy tánc közben jó szorosra fogja a szabadnapos cselédlány derekát.

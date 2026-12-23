@@ -10,6 +10,7 @@ helyszin: "lakás, kert, pince"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 7}, {"id": "durci", "sorrend": 7}]
 szavak: 1340
+kepek: [{"fajl": "a-legtornasz-1.webp", "alt": "Cirmos macska fapolcon, mögötte könyvek", "szerzo": "mermaidtoon", "szerzoUrl": "https://pixabay.com/users/mermaidtoon-12066645/", "oldal": "https://pixabay.com/photos/cat-pet-feline-animal-fur-kitty-4097325/", "forras": "Pixabay"}]
 ---
 
 Eljött az ősz a ködös, szürke, egyre rövidülő délutánjaival. A sárguló, vörhenyes leveleket zörgető október, meg a rozsdás lombokat vetkőztető, deres november. Durci, a hét hónapos kamasz macska még nem látott ilyet. Ő csak a mosolygós tavaszt ismerte, meg a forró leheletű nyarat. És a zöldet, meg a kéket, az ezerszínű virágszőnyeget, meg a tarka lepkét, amelyikkel olyan jókat lehetett kergetőzni a bokrok között. Csak nézett, szagolgatott, és nem értette. Nem értette, hová lett a ragyogás, hová tűntek a zümmögő méhek, a mancsa alól oly nagy igyekezettel menekülő bogarak, s miért lett olyan hűvös a szaletli köve, amelyen nyáron olyan jókat lehetett sütkérezni. S ha már nem értette, úgy döntött, hogy nem is érdekli az egész. Korábban elég volt csak halkan annyit mondani, hogy „Gyere, Durci, lemegyünk a kertbe!” A lakás legtávolabbi zugából is ugrott, s mire én odaértem, ő már ott ült és türelmetlenül várt az ajtónyitásra.

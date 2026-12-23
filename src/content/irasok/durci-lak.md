@@ -10,6 +10,7 @@ helyszin: "lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 17}, {"id": "durci", "sorrend": 9}]
 szavak: 884
+kepek: [{"fajl": "durci-lak-1.webp", "alt": "Cirmos kiscica vesszőkosárban, szürke takarón", "szerzo": "katerinavulcova", "szerzoUrl": "https://pixabay.com/users/katerinavulcova-7453549/", "oldal": "https://pixabay.com/photos/kitten-cat-cute-pet-animal-young-10437275/", "forras": "Pixabay"}]
 ---
 
 Az én házam az én váram – mondja a hűvös modorú angol úr, és bezárkózik erős zárakkal védett otthonába, hogy senki ne leshesse ki szigorúan őrzött titkait. Természetesen nem mindenki olyan hűvös és titkolózó, mint az a bizonyos közszájon forgó angol úr, de mindenkinek szüksége van valamiféle kis kuckóra, ahová bármikor visszavonulhat egy kis elmélkedésre, sebnyalogatásra, hogy azt ne mondjam, önsajnálkozásra. Erre való a házőrző, csahos kutyának a háza, a madárnak a pihe – puhára bélelt fészke, a cicának meg a jó melegre fűtött kemencepadka.

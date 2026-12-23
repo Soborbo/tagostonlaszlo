@@ -10,6 +10,7 @@ helyszin: "lakótelep"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 45}]
 szavak: 658
+kepek: [{"fajl": "karambol-1.webp", "alt": "Magányos, üres babakocsi az aszfalton", "szerzo": "Antranias", "szerzoUrl": "https://pixabay.com/users/Antranias-50356/", "oldal": "https://pixabay.com/photos/stroller-buggy-alone-vehicle-child-337698/", "forras": "Pixabay"}]
 ---
 
 *Nem az útviszonyoknak megfelelő sebességgel vezette olasz gyártmányú, az Európai Unió szabványainak megfelelő, ám rendszám nélküli gyermekkocsiját Káposzta Alajosné huszonnyolc éves gyed-anyuka. Járműve a zebrán fölborult, és a hathónapos Alajos Tádé nevű gyermeke, aki bekötött biztonsági öv nélkül tartózkodott a járműben, keserves szirénázásba kezdett. Az esetet az éppen arra járó Kolbász Dénes kisnyugdíjas jelentette a hatóságoknak. Természetesen a számára kijelölt anonim tanúvonalon, mert hogy az ingyen van, meg állampolgári kötelesség, aztán meg az a hülye kölyök már kétszer fölébresztette ebéd utáni szendergéseiből. Az anyagi kár meghaladja a kétszáz forintot. Személyi sérülés nem történt, így a mentők és a tűzoltók beavatkozás nélkül térhettek vissza állomáshelyükre. A rendőrség nagy erők bevonásával megkezdte a nyomozást a felelősség és a bejelentő személyének megállapítására.*

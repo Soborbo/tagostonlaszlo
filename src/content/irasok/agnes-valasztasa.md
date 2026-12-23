@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 25}]
 szavak: 696
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "agnes-valasztasa-1.webp", "alt": "Feltört tojás héja és sárgája fekete lapon, mögötte habverő", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/egg-eggshell-broken-yolk-shell-943413/", "forras": "Pixabay"}]
 ---
 
 Ágnes gyönyörű szép, és csinos lány. Örökké mosolygó, csillogó fekete szemekkel kacag a világba. Hosszú, sötétbarna haja olyan, mint a Niagara vízesés csillagtalan éjszakákon. A szája egy édes kis ropogós, májusi cseresznye. A combja hosszú és kerek, a csípője ringó és ringató, a melle, a melle, az a két Himalája... vagy a Mont Blanc? Nem is tudom, melyikhez hasonlít inkább. Talán az egyik az egyikhez, a másik a másikhoz. És amikor megszólal... Amikor csak úgy, a szája szögletéből, abból az édes kis csókos szája szögletéből odaveti, hogy „...no, szállj le rólam! Elmész ám a sunyiba!” Hát az fenomenális. Meg kell dögleni érte. Úgy van, dögöljön meg érte a riválisunk!

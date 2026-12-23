@@ -13,6 +13,7 @@ kotetek: [{"id": "bumerang", "sorrend": 4}]
 szavak: 2925
 valogatas: 3
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "nagyanyam-fulbevaloja-1.webp", "alt": "Vésők, fakalapács és fűrész a gyalupadon, faforgácsok között", "szerzo": "CentrArredo", "szerzoUrl": "https://pixabay.com/users/CentrArredo-4223633/", "oldal": "https://pixabay.com/photos/tools-carpenter-wood-2423826/", "forras": "Pixabay"}, {"fajl": "nagyanyam-fulbevaloja-2.webp", "alt": "Régi aranyszínű fülbevalók világos alapon, néhányon gyöngy és türkiz kő", "szerzo": "47ronin47", "szerzoUrl": "https://pixabay.com/users/47ronin47-169423/", "oldal": "https://pixabay.com/photos/earrings-vintage-fashion-glamour-274251/", "forras": "Pixabay"}]
 ---
 
 Nagyapám köztiszteletben álló iparosember volt a faluban. Legtöbben azért becsülték, mert a környéken senki se tudott olyan szép és jó ajtókat, ablakokat készíteni, mint ő, de a bútorokhoz is értett. Emlékszem, egyszer éppen a műhelyben lábatlankodtam, amikor egy ágy flóderozásáról alkudozott vele valaki. Bekecses, testes, pirospozsgás arcú parasztember volt. A harmadik faluból hozta el az ágyát, mert neki csak úgy volt jó, ahogy nagyapám csinálta.

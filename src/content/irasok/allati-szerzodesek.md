@@ -10,6 +10,7 @@ helyszin: "lakás és kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 4}, {"id": "durci", "sorrend": 4}]
 szavak: 1098
+kepek: [{"fajl": "allati-szerzodesek-1.webp", "alt": "Szürke fiatal macska egy sötét fabútoron, lelógó mancsokkal", "szerzo": "alex_dorohov", "szerzoUrl": "https://pixabay.com/users/alex_dorohov-19279329/", "oldal": "https://pixabay.com/photos/cat-feline-whiskers-pet-dark-7552840/", "forras": "Pixabay"}]
 ---
 
 A teremtett világban egyedül az embernek adatott meg az a lehetőség, hogy ne csak elfogadja, s megpróbáljon élni azzal a környezettel, amibe beleszületik, hanem alakíthassa is a legjobb tudása és lelkiismerete szerint. Ehhez kapta a Teremtőtől azt a többletet, amit léleknek neveznek. Ez emeli a többi teremtmény fölé, s egyben kötelezi is arra, hogy ne zsarnok uralkodó legyen, hanem első az egyenlők között. Közvetítője annak a szeretetnek, amit bizományosként kapott, s tovább kell adnia, hogy megsokszorozva kaphassa vissza. Valamennyien tudván tudjuk ezt... Na jó, maradjunk abban, hogy nagyon sokan tudják. Még többen sejtik, vagy már hallottak róla. Miért van mégis, hogy a legtöbb ember csak az ÉRDEK – et ismeri, s az vezérli minden cselekedetét? Aztán csodálkozik, netán káromkodik, ha nem úgy sikerül minden, ahogy ő elképzelte, ahogy ő akarja. Pedig hát minden racionális érv őt igazolja...

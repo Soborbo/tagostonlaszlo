@@ -10,6 +10,7 @@ helyszin: "kórház"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 36}]
 szavak: 531
+kepek: [{"fajl": "kalmopyrin-1.webp", "alt": "Üres, pergő festékű folyosó, a végén kétszárnyú ajtó", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/lost-places-expired-old-abandoned-1647657/", "forras": "Pixabay"}]
 ---
 
 Amint ott ültek a kórház folyosóján a kis fehér padon, Sutányi szeme a felhólyagosodott, pergő festékre tévedt, és megcsóválta a fejét.

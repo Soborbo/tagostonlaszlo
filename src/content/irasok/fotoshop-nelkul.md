@@ -8,6 +8,7 @@ ev: 2014
 kor: "2005–2017"
 korosztaly: "felnőtt"
 szavak: 385
+kepek: [{"fajl": "fotoshop-nelkul-1.webp", "alt": "Kinyitott régi fényképalbum megsárgult papírképekkel", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/photos-album-old-photo-album-256889/", "forras": "Pixabay"}]
 ---
 
 (Előszó Botz Domonkos Papírképek c. novelláskötetéhez)

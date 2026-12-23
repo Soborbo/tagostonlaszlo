@@ -10,6 +10,7 @@ helyszin: "lakás"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 31}]
 szavak: 429
+kepek: [{"fajl": "az-ejszakai-latogato-1.webp", "alt": "Gyűrött takaró az éjszakai sötétben, hideg fényfolttal", "szerzo": "CameraKevin", "szerzoUrl": "https://pixabay.com/users/CameraKevin-14005505/", "oldal": "https://pixabay.com/photos/pillow-light-night-bedroom-bed-4564389/", "forras": "Pixabay"}]
 ---
 
 Arra ébredtem az éjjel, hogy valaki járkál a szobában. Nem oson, nem settenkedik, nem sompolyog, sőt még nem is téblábol, hanem határozott léptekkel jár-kál. Először arra gondoltam, hogy valami besurranó tolvaj, vagy álkulcsos betörő, aki azt gondolta, hogy nem vagyok itthon, és most összeszedhet minden mozdíthatót. De nem. Rám nézett, elmosolyodott, aztán odalépett a szék karfáján nyugvó zakómhoz, kivette a zsebéből az utolsó százasomat, leült az ágyam szélére, és fintorogva vizsgálgatta.

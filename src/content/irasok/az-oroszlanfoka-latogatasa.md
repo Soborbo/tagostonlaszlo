@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "mesebeli nagyerdő"
 korosztaly: "felnőtt"
 szavak: 861
+kepek: [{"fajl": "az-oroszlanfoka-latogatasa-1.webp", "alt": "Oroszlánfóka feje bukkan ki a zöldes vízből, csukott szemmel", "szerzo": "Mylene2401", "szerzoUrl": "https://pixabay.com/users/Mylene2401-10328767/", "oldal": "https://pixabay.com/photos/sea-lion-seal-seals-mammal-water-5550885/", "forras": "Pixabay"}]
 ---
 
 A tudomány és technika legfrissebb eredményeinek felhasználásával szervezte meg birodalmát az Üveghegyen, meg a Brilltengeren is túli szél zúgatta nagyerdőben Leó császár. Tisztában volt azzal, hogy nem elég az egyszerű oroszlánbőgés ahhoz, hogy azonnal és gondolkodás nélkül végrehajtsák utasításait az alattvalók. Olyannak kell lennie annak a bizonyos oroszlánbőgésnek, amilyen senki más torkát nem hagyhatja el, csak az övét. Gyakorolta is szorgalmasan ezt az erényt már jóval a trónra lépése előtt, és elégedetten nézegette, hogyan hajlik meg előtte a fű, meg a bokor. Az ezeréves tölgyek azonban kinevették az erőlködését, hiszen ők átéltek már sokkal erősebb viharokat is. Mit tehetett volna egyebet, a gyökérásó vakondokhoz, meg a lyukban lakó ürgéhez fordult baráti segítségért, mondván, hogy az a rafinált vén tölgy a gyökerei közé rejtette a legféltettebb kincseit, meg a legfinomabb makkjait. Aki előbb megtalálja, megtarthatja a legjavát. Ezen kívül elnyerheti a legjobb gyökértúró címet, és még bárói méltóságra is emelkedhet. Csoda-e, hogy néhány napon belül nem maradt föld a fa gyökerei alatt, és földig hajlott előtte a bölcs, öreg tölgyfa?

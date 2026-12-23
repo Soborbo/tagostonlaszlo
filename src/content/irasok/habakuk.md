@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 7}]
 szavak: 1748
 jelzes: ["erőszak"]
+kepek: [{"fajl": "habakuk-1.webp", "alt": "Petróleumlámpa és öreg cserépfazék csíkos vászonterítőn.", "szerzo": "ELG21", "szerzoUrl": "https://pixabay.com/users/ELG21-3764790/", "oldal": "https://pixabay.com/photos/still-life-vintage-pot-3721652/", "forras": "Pixabay"}]
 ---
 
 Habakuk próféta fenyegető álmot látott. Elment hát Jójákim királyhoz, hogy elmondja neki Isten üzenetét. A nép elé is kiállt, s megjövendölte, hogy kegyetlen és vérszomjas barbár sereg támad, s rabláncra fűzik majd Júda és Jeruzsálem népét, mint ahogy lerombolták Ninivét a babiloniak és a médek.

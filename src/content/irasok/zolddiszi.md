@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "lakás, Budapest"
 korosztaly: "minden korosztály"
 szavak: 550
+kepek: [{"fajl": "zolddiszi-1.webp", "alt": "Makk a sötétzöld levelek között", "szerzo": "giolac22", "szerzoUrl": "https://pixabay.com/users/giolac22-5110158/", "oldal": "https://pixabay.com/photos/acorn-oak-leaves-nature-green-9826372/", "forras": "Pixabay"}]
 ---
 
 Laci fiam két és fél éves volt, és nagyon szerette a mesét. Nem telt el úgy egyetlen délután, vagy este sem, hogy ne hozta volna valamelyik mesekönyvét, rábökve az egyik történetre: „ezt meséld el, apu!” S mit tehet egy jól nevelt szülő: vagy én, vagy az anyja leültünk a fotelba, ölünkbe vettük Lacikát, és fölolvastuk neki a kért mesét. Közben a konyhában ott állt a mosatlan edény, vagy az írógépben befűzve a papír, és arra várt, hogy Lacika meséje után folytathassuk a megkezdett munkát.

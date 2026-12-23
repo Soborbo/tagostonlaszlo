@@ -10,6 +10,7 @@ helyszin: "reumatológiai rendelő váróterme"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 17}]
 szavak: 1646
+kepek: [{"fajl": "anyosok-1.webp", "alt": "Üres piros székek sora egy váróhelyiség fehér fala mellett.", "szerzo": "ulleo", "szerzoUrl": "https://pixabay.com/users/ulleo-1834854/", "oldal": "https://pixabay.com/photos/chairs-red-red-chairs-seating-2093368/", "forras": "Pixabay"}]
 ---
 
 Amint a hőmérő higanyszála nulla fok alá süllyed, és a fák ágai csupaszon meredeznek az ég felé, megtelnek a reumatológiai szakrendelők betegváró folyosói csodára váró, egykor fürge és büszke járású betegekkel. Naphosszat csörögnek a telefonok a rendelési időpontot beosztó betegirányító hölgy asztalán, aki nagyon sokszor valami csendesebb és melegebb helyre kívánja magát mielőtt belebúgja a telefonba hogy „nagyon sajnálom, de erre az évre már nem tudok időpontot adni önnek. Próbálja meg talán januárban…” Erre a páciens vagy elkanyarít valami magyaros gorombaságot, vagy csak lilára vált fejjel lecsapja a kagylót és elkezd számolgatni, hogy mennyibe is kerülhetne mindez a magánrendelőben. Mert ott nincs mentegetőzés, naptárlapozgatás. A bársonyos hangú asszisztensnő legföljebb az iránt érdeklődik, hogy a délelőtti, vagy a délutáni időpont kedvezőbb-e a kedves betegnek. Távozóban akár áfás számlát is kaphat. No, igen… meg kell gondolni, hogy ki lehet-e ezt gazdálkodni a konyhapénzből.

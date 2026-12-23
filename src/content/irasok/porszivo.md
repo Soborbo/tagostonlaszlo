@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 19}, {"id": "napijegy-a-holtagra", "sorrend": 12}]
 szavak: 2650
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "porszivo-1.webp", "alt": "Porszívó gégecsővel és szívófejjel a szőnyegen", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/vacuum-cleaner-carpet-cleaner-657719/", "forras": "Pixabay"}, {"fajl": "porszivo-2.webp", "alt": "Autópálya teherautókkal, havas útszéllel és narancsos alkonyi éggel", "szerzo": "MarcinZ83", "szerzoUrl": "https://pixabay.com/users/MarcinZ83-31639313/", "oldal": "https://pixabay.com/photos/way-sky-clouds-street-forest-7642285/", "forras": "Pixabay"}]
 ---
 
 Gyurikám, a mama szemefénye megnősült. Feleségül vette Pirikémet, a Kovácsné szeme fényét. Tulajdonképpen várhattak volna még azzal az esküvővel, hiszen egyiküknek se volt kialakult elképzelése a jövőjéről, csak úgy éltek bele a vakvilágba egyik bulitól a másikig. A fiú éppen árufeltöltő volt az egyik Auchan áruházban, a lány meg ugyanott a pénztárgép mellett ült.

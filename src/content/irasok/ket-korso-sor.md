@@ -11,6 +11,7 @@ helyszin: "kerthelyiség egy nyaralófaluban"
 korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 18}]
 szavak: 1436
+kepek: [{"fajl": "ket-korso-sor-1.webp", "alt": "Habos söröspoharak és cserép virág egy napfoltos kerti asztalon", "szerzo": "Tama66", "szerzoUrl": "https://pixabay.com/users/Tama66-1032521/", "oldal": "https://pixabay.com/photos/beer-wheat-yeast-foam-wheat-beer-1379581/", "forras": "Pixabay"}]
 ---
 
 A kerthelység szellős teraszán ücsörögve kortyolgatták a sörüket, miközben a szemük időről-időre a szemközti oszlopon függő hőmérőre tévedt. Mindössze ketten voltak a vendéglőben. A pocakos, meg a szikárabbik. A tanítványaik szkeptikusnak és futuristának nevezték el őket. Amikor megtudták, jót nevettek rajta, és maguk is így kezdték el becézni egymást.

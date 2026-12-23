@@ -10,6 +10,7 @@ helyszin: "város, villanegyed"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 38}]
 szavak: 752
+kepek: [{"fajl": "konkurencia-1.webp", "alt": "Sárgaréz kulcs egy faajtó zárjában, félhomályban", "szerzo": "felix_w", "szerzoUrl": "https://pixabay.com/users/felix_w-6547745/", "oldal": "https://pixabay.com/photos/to-graduate-door-wood-entrance-3083812/", "forras": "Pixabay"}]
 ---
 
 Az éjjel betörtek Kovácsék Zöldalma úti villájába. Amint a rendőrség helyszínelés előtti első jelentéséből kitűnik, valószínűleg nem besurranó tolvaj volt a tettes. Már csak azért sem, mert az elkövetés időpontjában, azaz péntek reggel hat óra tíz perc, és kedd este húsz óra három perc között senki sem volt otthon, aki a besurranónak nyitva felejthette volna az ajtót. Így hát az a szerencsétlen kénytelen volt betörni. Hogy miért éppen éjszaka? Mert akkor feltehetően kevesebb rendőr jár az utcán, és nem annyira feltűnő, ha valaki az arcán viseli a harisnyát. Mivel hogy így nem kopik annyira.

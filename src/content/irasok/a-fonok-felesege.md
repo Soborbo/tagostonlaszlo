@@ -10,6 +10,7 @@ helyszin: "Pusztalak, az 5-ös út Kecskemét mellett, tanya"
 korosztaly: "felnőtt"
 szavak: 6764
 jelzes: ["szexuális utalások", "erős szavak", "erőszak"]
+kepek: [{"fajl": "a-fonok-felesege-1.webp", "alt": "Behavazott parkoló autó sűrű hóesésben, este, utcai lámpák fényében", "szerzo": "Iv_image", "szerzoUrl": "https://pixabay.com/users/Iv_image-14987606/", "oldal": "https://pixabay.com/photos/winter-snow-snowfall-ice-evening-4783186/", "forras": "Pixabay"}, {"fajl": "a-fonok-felesege-2.webp", "alt": "Magányos ház havas mező szélén, alkonyi égbolt alatt", "szerzo": "ewirz", "szerzoUrl": "https://pixabay.com/users/ewirz-74614/", "oldal": "https://pixabay.com/photos/snow-house-field-cottage-cabin-5925180/", "forras": "Pixabay"}]
 ---
 
 */ tévéfilm – forgatókönyv /*

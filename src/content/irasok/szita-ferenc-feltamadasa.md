@@ -10,6 +10,7 @@ helyszin: "város, lakótelep, szőlőhegy"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 2}, {"id": "tukorponty-a-harangozonak", "sorrend": 1}, {"id": "napijegy-a-holtagra", "sorrend": 4}]
 szavak: 2973
+kepek: [{"fajl": "szita-ferenc-feltamadasa-1.webp", "alt": "Régi kerti szerszámok egy fakapun, mögötte zöld rét", "szerzo": "HOerwin56", "szerzoUrl": "https://pixabay.com/users/HOerwin56-2108907/", "oldal": "https://pixabay.com/photos/garden-tools-old-second-hand-worn-1478547/", "forras": "Pixabay"}, {"fajl": "szita-ferenc-feltamadasa-2.webp", "alt": "Sorokba rendezett szőlő egy domboldalon", "szerzo": "Foto_Rudi", "szerzoUrl": "https://pixabay.com/users/Foto_Rudi-53582305/", "oldal": "https://pixabay.com/photos/vineyard-grapes-symmetry-vine-10005761/", "forras": "Pixabay"}]
 ---
 
 Február végén Szitáék is elköltöztek a lakótelepről. Azért mondom, hogy ők is, mert amikor bejelentették a rádióban és a tévében a nagyarányú gáz-meg távfűtési díjemelést, aki tehette, kereket oldott a panel falak közül. Volt olyan nap, hogy ketten is költöztek egyszerre. Alig fért el a két kocsi a kapu előtt. A költöztető fuvarosok rögtön el is feledkeztek a holtszezonra meghirdetett árengedményről, sőt a benzin áremelésre hivatkozva megemelték a kilométer díjat.

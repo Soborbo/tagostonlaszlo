@@ -10,6 +10,7 @@ helyszin: "utca"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 33}]
 szavak: 410
+kepek: [{"fajl": "allam-ur-a-kiskoru-1.webp", "alt": "Macskaköves utca éjjel, utcai lámpák fényében", "szerzo": "PublicDomainPictures", "szerzoUrl": "https://pixabay.com/users/PublicDomainPictures-14/", "oldal": "https://pixabay.com/photos/alley-street-night-evening-city-89197/", "forras": "Pixabay"}]
 ---
 
 A minap, amint mentem az utcán, arra lettem figyelmes, hogy a túloldalon settenkedik valaki. Valaki, aki nagyon ismerős valahonnét, de ha a fejemet veszik, se tudom megmondani, kicsoda. Furdalta, erősen furdalta az oldalamat a dolog, így aztán a legközelebbi zebránál átmentem és mögé kerültem, hogy közelebbről láthassam az arcát. Igen, hát így még ismerősebb – nyugtáztam magamban –, de az az álszakáll… Talán a hangja közelebb vinne a megoldáshoz. Ráköszöntem hát jó hangosan, hogy

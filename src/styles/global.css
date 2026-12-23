@@ -127,7 +127,7 @@
   .sor:hover .sor-cim, .csempe:hover .sor-cim { color: var(--color-kek); }
   .sor-szam { flex: none; width: 24px; padding-top: 3px; color: var(--color-halvany); font-variant-numeric: tabular-nums; }
   /* Amíg egy íráshoz nincs kép, a sor csak szöveg. */
-  .sor-kep { flex: none; width: 34%; max-width: 220px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; }
+  .sor-kep { flex: none; align-self: flex-start; width: 34%; max-width: 220px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; }
 
   /* Kötetek */
   .csempe { display: block; color: var(--color-szoveg); text-decoration: none; }

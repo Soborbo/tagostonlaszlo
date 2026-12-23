@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tapicskolo", "sorrend": 12}]
 szavak: 1825
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "bananhej-1.webp", "alt": "Porszívó szívófeje sötét fapadlón, éles oldalfényben", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/vacuum-cleaner-vacuuming-cleaning-268161/", "forras": "Pixabay"}]
 ---
 
 ─ Hú, micsoda éjszakám volt! ─ mondta Paticsné a porszívó csövét igazgató Nagy Pirosnak. Kissé elharapta a szó végét, mintha már meg is bánta volna, hogy egyáltalán szóba hozta a dolgot. No, meg azért is, hadd pukkadjon meg az irigységtől ez a lassacskán kóróvá vénülő… mi is? Ja, vászoncseléd. A rendészek becézik így, mert úgy fönnhordja az orrát, mintha valami igazgatói belső szaktanácsadó lenne, nem egy koszos takarítónő. Beszélő porrongy. Idejük van, híg agyuk is van hozzá, dől belőlük a hülyeség. Ezért utálja őket a Piros.

@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Galícia, Körösmező"
 korosztaly: "felnőtt"
 szavak: 275
+kepek: [{"fajl": "wurttemberg-huszarok-2-1.webp", "alt": "Ménes gázol át a vízen, fröccsenő cseppek között", "szerzo": "XtianDuGard", "szerzoUrl": "https://pixabay.com/users/XtianDuGard-5845424/", "oldal": "https://pixabay.com/photos/horses-animals-river-running-3697217/", "forras": "Pixabay"}]
 ---
 
 Az 1848. március 15-én kitört pesti forradalom követeléseinek 10. pontja így hangzott: „A’ katonaság esküdjék meg az alkotmányra, magyar katonáinkat ne vigyék külföldre, a’ külföldieket vigyék el tőlünk.” V. Ferdinánd király fejet hajtott a népakarat előtt, elfogadta az „áprilisi törvényeket” is, csak éppen a végrehajtásban nem jeleskedett. A magyar minisztertanács április 20-án határozatot hozott a magyar ezredek hazavezényléséről, majd titkos utakon eljuttatta hozzájuk a „Néhány szó idegenben szolgáló katonáinkhoz” című röpiratot. Ezt követően megszaporodtak a szökések a magyar ezredektől.

@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 24}]
 szavak: 774
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "en-nem-politizalok-kerem-1.webp", "alt": "Régi téglaépület magas gyárkéménnyel", "szerzo": "PublicDomainPictures", "szerzoUrl": "https://pixabay.com/users/PublicDomainPictures-14/", "oldal": "https://pixabay.com/photos/steam-victorian-industrial-dudley-164196/", "forras": "Pixabay"}]
 ---
 
 Én nem politizálok, kérem! Én szeretek nyugodtan, mélyen aludni, és allergiás vagyok arra, ha rossz szövegkörnyezetben emlegetik a mutert. Olyankor, kérem, az én zsebemben kinyílik a bicska, és akkor én odabökök, kérem. Mármint amikor illetlenül emlegetik az édesanyámat. Hát hiányzik ez nekem, kérem? Ugyan... Hát ezért nem politizálok.

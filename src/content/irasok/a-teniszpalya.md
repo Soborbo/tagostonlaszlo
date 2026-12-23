@@ -10,6 +10,7 @@ helyszin: "vidéki gimnázium, Duna-part"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 27}, {"id": "a-bicskafalo-csuka", "sorrend": 29}]
 szavak: 645
+kepek: [{"fajl": "a-teniszpalya-1.webp", "alt": "Lapát egy homokrakás oldalába szúrva", "szerzo": "Alexei_other", "szerzoUrl": "https://pixabay.com/users/Alexei_other-9114223/", "oldal": "https://pixabay.com/photos/sand-shovel-construction-break-5086122/", "forras": "Pixabay"}]
 ---
 
 Nem is igazi diák az, aki nem ragad meg minden alkalmat arra, hogy valamilyen indokkal ellógjon egy-két órát. A dolgozatírásról nem is beszélve. A tanárok eleve bekalkulálják ezt a tanterv év eleji összeállításánál, hiszen a tanár is volt diák, még ha némelyiken nem is látszik meg. No, de most nem róluk van szó, hanem a leleményes, mindent meg – és kimagyarázni képes, furfangos diákokról, akik mi voltunk több, mint negyven évvel ezelőtt.

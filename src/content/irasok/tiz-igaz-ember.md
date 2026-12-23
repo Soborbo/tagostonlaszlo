@@ -12,6 +12,7 @@ kotetek: [{"id": "tapicskolo", "sorrend": 1}, {"id": "arany-betuk-a-kartonlapon"
 szavak: 5370
 valogatas: 61
 jelzes: ["erőszak"]
+kepek: [{"fajl": "tiz-igaz-ember-1.webp", "alt": "Kopott, sötét kötésű régi könyv faasztalon, meleg fényben", "szerzo": "Pezibear", "szerzoUrl": "https://pixabay.com/users/Pezibear-526143/", "oldal": "https://pixabay.com/photos/a-book-old-antique-old-book-809355/", "forras": "Pixabay"}, {"fajl": "tiz-igaz-ember-2.webp", "alt": "Gyümölcsfák sorai füves lejtőn, alacsonyan járó esti napfényben", "szerzo": "viarami", "szerzoUrl": "https://pixabay.com/users/viarami-13458823/", "oldal": "https://pixabay.com/photos/sunset-trees-orchards-6700815/", "forras": "Pixabay"}]
 ---
 
 Mióta ez a Jani gyerek beköltözött a kertvégi kis házba, úgy érzi, hogy kicsúszott a kezéből a gyeplő. Már nem ő irányítja a család szekerét, hanem az események irányítják őt. Az asszony, meg a lány. Azt hiszik, hogy ők ketten okosabbak nála. Mert a női megérzés, meg az anyai ösztön, meg efféle marhaságok… Pedig hát a világot emberemlékezet óta a könyörtelen logika vezérli, nem az érzelmek diktálta kompromisszumok. Nem is hagyná ő magát az orránál fogva vezetni, csak hát ez a különös betegség, ami évek óta a rabságában tartja, amire a doktor is csak hümmögni tud…

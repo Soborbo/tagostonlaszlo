@@ -10,6 +10,7 @@ helyszin: "lakás egy emeletes házban"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 6}, {"id": "durci", "sorrend": 6}]
 szavak: 1118
+kepek: [{"fajl": "repulni-jo-1.webp", "alt": "Cirmos macska az ablak mellett, meleg fényben felfelé néz", "szerzo": "Dan-Reyes", "szerzoUrl": "https://pixabay.com/users/Dan-Reyes-51456068/", "oldal": "https://pixabay.com/photos/cat-feline-animal-domestic-window-9751060/", "forras": "Pixabay"}]
 ---
 
 Nehéz, iszonyúan nehéz bánni ezekkel a mai kamaszokkal. Hisztisek, kiszámíthatatlanok. Egyik percben a fellegekben járnak, vidámak, gondtalanok, féktelenek, a másikban meg elfogja őket a kétség, a világfájdalom. Búskomorak lesznek, sértődöttek és bosszúállók. Azt se tudja az ember, hogyan járjon a kedvükben. Ők meg hol nyalnák – falnák, majd elolvadnak a kedvességtől, hol meg figyelemre se méltatják. Átnéznek rajta, sőt szinte megvetéssel néznek rá, mintha ő lenne a világ minden szörnyűségének okozója. Mindezt még súlyosbítja, ha ez a bizonyos kamasz nem is egy önmagát kereső emberpalánta, hanem egy féléves, süldő, nagy, mafla, selymesszőrű, csillogó szemű, ordas cicalány. Igen, Durci, a mi kis kandúrként kapott, de leánnyá serdült macskánk. Nem az ő hibája, hogy a gazdája fiúnak nézte. No, de ettől még nem kellene éjszakánként a szekrény tetején futkároznia, meg a virágvázákat borogatnia...

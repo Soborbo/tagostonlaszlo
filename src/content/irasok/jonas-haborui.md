@@ -10,6 +10,7 @@ helyszin: "Ninive, tenger"
 korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 6}]
 szavak: 2778
+kepek: [{"fajl": "jonas-haborui-1.webp", "alt": "Tajtékos hullámok és sötét viharfelhők a tenger fölött", "szerzo": "dimitrisvetsikas1969", "szerzoUrl": "https://pixabay.com/users/dimitrisvetsikas1969-1857980/", "oldal": "https://pixabay.com/photos/waves-smashing-sea-stormy-weather-7327952/", "forras": "Pixabay"}, {"fajl": "jonas-haborui-2.webp", "alt": "Zöld bokrok a homokdűnék között, tiszta ég alatt", "szerzo": "Wolfgang_Hasselmann", "szerzoUrl": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/", "oldal": "https://pixabay.com/photos/desert-nature-sand-landscape-9985132/", "forras": "Pixabay"}]
 ---
 
 Álmot látott Jónás, Amittaj fia, a próféta. Semmi különös nem volt ebben, máskor is így adta tudtára az Úr az akaratát. Jónás pedig felébredt, s tette, amit az ő Istene, Izrael Istene megparancsolt neki. Prédikált az embereknek a templomban, vagy akár a hegytetőn, ha kellett. Kemény szavakkal ostorozta a bűneiket, s megtérésre, bűnbánatra, engesztelő áldozatok bemutatására ösztökélte őket. Többnyire hajlottak is a jó szóra, leborultak Isten szolgája előtt, és fennhangon imádták a Mindenség Teremtőjét.

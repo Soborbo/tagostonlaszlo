@@ -9,6 +9,7 @@ kor: "időtlen"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 1}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 10}]
 szavak: 415
+kepek: [{"fajl": "karacsonyi-gondolatok-1.webp", "alt": "Két égő mécses üvegtartóban a hóban, dérlepte ablak előtt", "szerzo": "Couleur", "szerzoUrl": "https://pixabay.com/users/Couleur-1195798/", "oldal": "https://pixabay.com/photos/candles-candlelight-christmas-6828695/", "forras": "Pixabay"}]
 ---
 
 Uram, hol a szeretet, amit oly bőkezűen szórtál közénk? Hol a megváltás, amelyért tenfiadat adtad? Hol a fül, mely megértené szavadat? A keresztfából dárdát faragtunk, s egymás fejét tűzzük rá győzelmi jelvénynek. Az üstben, amelyben egykor vizet melegítettünk, hogy megtisztítsuk magunkat a mocsoktól, most ólom fortyog. Egymás fülébe öntjük, hogy a saját jajunkat se halljuk meg.

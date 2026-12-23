@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 6}, {"id": "a-bicskafalo-csuka", "sorrend": 1}]
 szavak: 709
+kepek: [{"fajl": "tojasos-nokedli-1.webp", "alt": "Régi kerékpár fehérre meszelt ház fala előtt, fekete-fehérben", "szerzo": "RAFABRITTO", "szerzoUrl": "https://pixabay.com/users/RAFABRITTO-35765756/", "oldal": "https://pixabay.com/photos/bike-vintage-monochrome-7950617/", "forras": "Pixabay"}]
 ---
 
 Gyermekorom nagy álma a kerékpár volt. Nagyanyám kivételével mindenki kerékpározott a családban. Apám azzal járt munkába, nagyapám a szőlőbe, anyám pedig bevásárolni. Egyedül én jártam gyalog. Nem mondom, ha együtt mentünk valahová, fölültettek a csomagtartóra, vagy apám elé a vázra, de ez még sem volt az igazi. Magam szerettem volna hajtani, kormányozni. Csak az volt a bökkenő, hogy nekem nem volt kerékpárom, ők meg féltették a sajátjukat, hogy pöttöm emberke létemre tönkreteszem. Ha éppen volt egy kis idejük velem foglalkozni, odaerősítettek egy rudat a nyereghez, és azt tartva futottak mellettem. De ki bírja ezt tüdővel? Néhány méter után kifulladtak, én meg nagybúsan mehettem karikázni.

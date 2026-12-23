@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 11}]
 szavak: 542
+kepek: [{"fajl": "csutkalo-es-bordo-hegedu-1.webp", "alt": "Bordó és tarka szemű száraz kukoricacsövek csuhéval", "szerzo": "Mylene2401", "szerzoUrl": "https://pixabay.com/users/Mylene2401-10328767/", "oldal": "https://pixabay.com/photos/corn-harvest-fall-thanksgiving-9135131/", "forras": "Pixabay"}]
 ---
 
 Hallottatok már a csutkalóról, meg a bordó hegedűről? Nem? Hát akkor figyeljetek, elmesélem!

@@ -10,6 +10,7 @@ helyszin: "álom, majd egy szoba heverője"
 korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 22}]
 szavak: 772
+kepek: [{"fajl": "51-t-agoston-laszlo-almomban-nagyhatalom-voltam-1.webp", "alt": "Sakktábla felállított bábukkal fekete háttér előtt", "szerzo": "Felix-Mittermeier", "szerzoUrl": "https://pixabay.com/users/Felix-Mittermeier-4397258/", "oldal": "https://pixabay.com/photos/chess-board-game-board-game-2730034/", "forras": "Pixabay"}]
 ---
 
 Álmomban nagyhatalom voltam. Pontosabban NAGYHATALOM csupa nagybetűvel. Nem holmi hatalmacska, piaci bábjátékos, hanem maga a MINDEN. Az volt a nevem, hogy ÉN. És akkora voltam, hogy magam se láttam a végemet. Lehet, hogy nem is volt olyan, és rólam nevezték el a végtelent… Ezt még tisztázni kell, nehogy a végén még valaki kétségbe vonhassa. Valaki? Micsoda vérlázító szó ez! Hát lehet még VALAKI rajtam kívül is?

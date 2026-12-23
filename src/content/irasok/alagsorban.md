@@ -12,6 +12,7 @@ kotetek: [{"id": "eltekozolt-evek", "sorrend": 11}]
 szavak: 2574
 valogatas: 40
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "alagsorban-1.webp", "alt": "Kopott, számozott fémrekeszek fala egy alagsori lépcső mellett.", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/lost-places-architecture-abandoned-4861676/", "forras": "Pixabay"}, {"fajl": "alagsorban-2.webp", "alt": "Rozsdás, régi kulcsok sorban egy fagerenda kampóin.", "szerzo": "GLady", "szerzoUrl": "https://pixabay.com/users/GLady-768/", "oldal": "https://pixabay.com/photos/key-old-metal-open-lock-padlock-271786/", "forras": "Pixabay"}]
 ---
 
 Már több, mint egy éve ücsörgött a portásfülkében P., de még mindig nem tudta megszokni az új foglalkozását. Eleve felborította az életrendjét a huszonnégy órás szolgálat. Soha nem tudott nappal aludni. Építész korában is előfordult, hogy ellenőriznie kellett az éjszakás műszakot, vagy egy határidős munka a hajnali órákig a rajzasztalhoz kötötte. Ilyenkor hideg vízzel jól megmosakodott, és folytatta a dolgát, mintha akkor ébredt volna. No igen, de akkor még fiatal volt, és nem is minden másnap történt ilyen.

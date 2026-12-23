@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 16}, {"id": "hazatert-liliomok", "sorrend": 24}]
 szavak: 2391
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "41-pacsirta-a-diofan-1.webp", "alt": "Csipeszekkel kiteregetett ruhák szárítóköteleken egy kertben.", "szerzo": "wal_172619", "szerzoUrl": "https://pixabay.com/users/wal_172619-12138562/", "oldal": "https://pixabay.com/photos/laundry-clothes-line-clothing-8424501/", "forras": "Pixabay"}]
 ---
 
 ─ Este bejössz a krimóba? ─ kérdezte Bot Gergőtől a barátja, Nagy Bence, amikor a Vas-Szerk Kft lakatos részlegének kerékpártárolója mellett elváltak az útjaik. Az egyik jobbra indult, a másik balra.

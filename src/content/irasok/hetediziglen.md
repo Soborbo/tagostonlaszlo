@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 13}]
 szavak: 3379
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "hetediziglen-1.webp", "alt": "Üres fahinta láncokon, alatta lehullott őszi levelek", "szerzo": "Surprising_Media", "szerzoUrl": "https://pixabay.com/users/Surprising_Media-11873433/", "oldal": "https://pixabay.com/photos/swing-park-outdoors-seat-childhood-6897295/", "forras": "Pixabay"}, {"fajl": "hetediziglen-2.webp", "alt": "Átkötött kartondoboz, a zsinegen régi kulcs lóg", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/move-key-new-apartment-catchment-2481718/", "forras": "Pixabay"}]
 ---
 
 Angyal szállt át a szobán – gondolta Kelemen. Ezt szokták mondani, amikor hirtelen elszakad a beszélgetés fonala, mindenki csak ül, mintha megkukult volna, s arra vár, hogy valaki más törje meg a csendet. No igen, de ez a bizonyos angyal egy idő után már kezd arkangyallá válni, és a pallosát forgatva köröz a fejek fölött.

@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Komárom"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 3740
+kepek: [{"fajl": "guyon-es-lenkey-komaromban-1.webp", "alt": "Régi ágyú fa lövegtalpon, vesszőfonatos sáncok mögött, borult ég alatt", "szerzo": "Stan89", "szerzoUrl": "https://pixabay.com/users/Stan89-6352324/", "oldal": "https://pixabay.com/photos/cannon-old-history-weapons-2713913/", "forras": "Pixabay"}, {"fajl": "guyon-es-lenkey-komaromban-2.webp", "alt": "Megsárgult, kézzel írt levéllapok sötét asztalon", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/old-letters-letters-handwritten-436503/", "forras": "Pixabay"}]
 ---
 
 Meglehetősen szorongatott helyzetben volt az osztrákoktól körülzárt Komárom vára 1849. tavaszán, hiszen közel fél éve lőtték, rombolták az erődítményt és a várost Windisch – Grätz ostromágyúi. Vukovics Sebő<sup>1</sup> ilyennek látta a várost 1849. április 22-én, amikor a nagysallói ütközet után végre bevonulhattak a felmentő honvéd csapatok.

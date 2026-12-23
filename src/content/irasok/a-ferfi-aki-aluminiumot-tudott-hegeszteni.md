@@ -12,6 +12,7 @@ kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 16}]
 szavak: 3016
 valogatas: 29
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "a-ferfi-aki-aluminiumot-tudott-hegeszteni-1.webp", "alt": "Hegesztőpisztoly lángja izzó fém fölött a sötétben", "szerzo": "Shutterbug26", "szerzoUrl": "https://pixabay.com/users/Shutterbug26-2077322/", "oldal": "https://pixabay.com/photos/acetylene-torch-welding-welder-1239328/", "forras": "Pixabay"}, {"fajl": "a-ferfi-aki-aluminiumot-tudott-hegeszteni-2.webp", "alt": "Elhagyott, üres üzemcsarnok betonoszlopokkal", "szerzo": "Tama66", "szerzoUrl": "https://pixabay.com/users/Tama66-1032521/", "oldal": "https://pixabay.com/photos/factory-hall-abandoned-ruin-3337207/", "forras": "Pixabay"}]
 ---
 
 A borostás képű, ápolatlan külsejű férfi a patak menti cserjésben kószált. Látszólag céltalanul ődöngött a magasra nőtt fűben, csak a maga elé mormolt félszavak és a keserű indulatot sejtető karmozdulatok jelezték, hogy keres valamit.

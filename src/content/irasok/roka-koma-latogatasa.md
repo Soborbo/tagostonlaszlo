@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "Balinka, Bakony"
 korosztaly: "minden korosztály"
 szavak: 570
+kepek: [{"fajl": "roka-koma-latogatasa-1.webp", "alt": "Vörös róka áll a hóban, kopár bokrok előtt", "szerzo": "AlainAudet", "szerzoUrl": "https://pixabay.com/users/AlainAudet-631535/", "oldal": "https://pixabay.com/photos/fox-nature-animals-roux-fauna-715588/", "forras": "Pixabay"}]
 ---
 
 Balinkán, ahol anyai nagyapám kovács volt, gyakran látogattak a faluba a rókák. A gazdák eleve számoltak vele, hogy bármennyire igyekeznek is megvédeni a baromfiakat, a legéberebb kutya mellett is elvisznek néhány tyúkot vagy libát. Éjszakánként óvatosan kisettenkedtek a Bakony rengeteg erdejéből, elosontak a tyúkólakig, a hátukra vetettek egy-egy jó kövér tyúkot, s már iszkoltak is vissza az erdőbe. Mire a kutyákat fölébresztette a baromfiak ijedt kárálása, már árkon – bokron túl jártak.

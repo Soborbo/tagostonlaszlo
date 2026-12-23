@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 7}]
 szavak: 1696
 jelzes: ["erőszak", "szexuális utalások"]
+kepek: [{"fajl": "mire-az-ablak-kinyilik-1.webp", "alt": "Nyitott ablak egy félhomályos, üres szoba falán", "szerzo": "Bertsz", "szerzoUrl": "https://pixabay.com/users/Bertsz-1667539/", "oldal": "https://pixabay.com/photos/window-old-abandoned-ivy-overgrown-1533513/", "forras": "Pixabay"}]
 ---
 
 Már fél éve munkanélküli volt. Az első hónapokban hetenként körbejárta a tervezőintézeteket, építőipari vállalatokat, hátha akad valahol munka a számára. A régi ismerősök közül többen is bíztatták, hogy X Y hamarosan nyugdíjba megy, és ha egy mód lesz rá, őt fogják javasolni a helyére. Aztán X Y valóban nyugdíjba került, de az ő nevét meg se említették. A régi ismerős széttárta a karját és sajnálkozott.

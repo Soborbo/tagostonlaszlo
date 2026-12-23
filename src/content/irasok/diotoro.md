@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "napijegy-a-holtagra", "sorrend": 24}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 18}, {"id": "hazatert-liliomok", "sorrend": 26}]
 szavak: 2602
 valogatas: 17
+kepek: [{"fajl": "diotoro-1.webp", "alt": "Kalapács, feltört diók és mogyorók fadeszkán, zsákvászonnal", "szerzo": "alandsmann", "szerzoUrl": "https://pixabay.com/users/alandsmann-25753869/", "oldal": "https://pixabay.com/photos/nuts-hazelnuts-harvest-meal-8283540/", "forras": "Pixabay"}, {"fajl": "diotoro-2.webp", "alt": "Két gerle ül egymás mellett egy faágon", "szerzo": "evgeniypetrenko82", "szerzoUrl": "https://pixabay.com/users/evgeniypetrenko82-909832/", "oldal": "https://pixabay.com/photos/bird-pigeon-turtle-dove-706801/", "forras": "Pixabay"}]
 ---
 
 Tenyerével összesöpörte az asztalon szétszóródott dióbél morzsákat és kidobta a kerti útra a madaraknak. Majd megtalálják, ha pirkadatkor inni jönnek a kis tóra. Sokféle madár járt a szomját csillapítani erre a kis földbe süllyesztett medencére. Gerlék, galambok, fekete rigók, cinegék, meg verebek csapatostul. Télen olykor még a varjak is meglátogatták. No meg az átvonuló fenyőrigók. Gyakran egymást riogatva rajcsúroztak a kert bokrai között, hiszen a környéken alig volt olyan hely, ahol vizet találtak volna. S ha már itt voltak, odaszórta nekik a konyhai hulladékot is, hogy minél tovább gyönyörködhessen bennük.

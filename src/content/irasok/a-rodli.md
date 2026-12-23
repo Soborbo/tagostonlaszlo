@@ -10,6 +10,7 @@ helyszin: "falu, Kiskunság"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 7}]
 szavak: 557
+kepek: [{"fajl": "a-rodli-1.webp", "alt": "Fa szánkó piros ülőkével és kötéllel a havon", "szerzo": "foturo", "szerzoUrl": "https://pixabay.com/users/foturo-463512/", "oldal": "https://pixabay.com/photos/sleds-snow-winter-fun-sleigh-ride-600597/", "forras": "Pixabay"}]
 ---
 
 Amint leesik az első hó, rögtön megtelnek a domboldalak szánkázó gyerekekkel. Így volt ez az én gyerekkoromban is. Csakhogy nálunk, a Kiskunságban nincsenek lejtős domboldalak, lankás hegyek. Ameddig a szem ellát, olyan sík a vidék, hogy még a vakondtúrást is messziről észreveszi az ember.

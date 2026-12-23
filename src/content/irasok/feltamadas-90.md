@@ -9,6 +9,7 @@ evPontos: true
 kor: "1990–2004"
 korosztaly: "felnőtt"
 szavak: 401
+kepek: [{"fajl": "feltamadas-90-1.webp", "alt": "Templomtorony emelkedik ki a hajnali ködből", "szerzo": "oliver_lampert", "szerzoUrl": "https://pixabay.com/users/oliver_lampert-2070653/", "oldal": "https://pixabay.com/photos/fog-steam-church-tomorrow-quiet-7730073/", "forras": "Pixabay"}]
 ---
 
 Uram, közel a feltámadás! Heródest eltemettük, Augusztus száműzte Archelauszt, s Názáretben értünk cseperedik a gyermek. Még fülünkben cseng Ráchel és a betlehemi asszonyok jajveszékelése, de tudjuk, most már biztosan tudjuk, hogy nem volt hiábavaló az áldozat.

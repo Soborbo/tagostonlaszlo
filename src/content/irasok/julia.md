@@ -10,6 +10,7 @@ helyszin: "lakótelep, szalagház"
 korosztaly: "felnőtt"
 szavak: 1145
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "julia-1.webp", "alt": "Kulcscsomó türkiz kulcsjelzővel világos asztallapon", "szerzo": "Anestiev", "szerzoUrl": "https://pixabay.com/users/Anestiev-2736923/", "oldal": "https://pixabay.com/photos/keys-home-door-keys-house-estate-2070722/", "forras": "Pixabay"}]
 ---
 
 Júlia Péter feleségének a barátnője volt. Egy szalagházban laktak, gyakran följárt hozzájuk. Esténként hármasban kártyáztak, vagy éppen matematikára okították. Esti tagozaton végezte a gimnáziumot, és sehogy se tudta megérteni a másodfokú egyenletrendszereket.

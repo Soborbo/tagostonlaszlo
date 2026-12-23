@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "Balinka, Bakony"
 korosztaly: "minden korosztály"
 szavak: 641
+kepek: [{"fajl": "csuri-1.webp", "alt": "Fiatal veréb ül egy edény peremén, mellette levendula", "szerzo": "Oldiefan", "szerzoUrl": "https://pixabay.com/users/Oldiefan-740865/", "oldal": "https://pixabay.com/photos/animal-bird-sparrow-sperling-5173154/", "forras": "Pixabay"}]
 ---
 
 Jenő, a nagybátyám, alig öt évvel volt idősebb nálam. Nagyapám öt gyermeke közül ő volt a legfiatalabb, a vakarék. Anyám, az első szülött, tizenöt évvel előzte meg őt, s tizenkilenc évesen ment férjhez apámhoz. Így aztán Jenő inkább a barátom lett, mintsem a nagybátyám. Nyaranként együtt jártuk a Bakony ősrengetegét. Nekem, a Duna – parti gyereknek minden izgalmasan új volt. Otthon a szőlőhegy volt a vidék legmagasabb pontja. Egy homokból összehordott kunhalom, amely majdnem tíz méterrel emelkedett a határtalan sík vidék fölé. Balinkán meg, ahol nagyapám lakott, a szomszéd utcában susogott az erdő. A háromszáz méternyire lévő fűszeres üzlete öt – hat háznyival magasabban feküdt, mint nagyapám műhelye. Reggelente, ha kiengedték a libákat, egyenes sorban tipegtek föl a hegytetőre. Az itatás se okozott gondot; az oldalban folydogált a patak. Itt gyűlt össze a falu összes libája. Őrizni se nagyon kellett őket, háborítatlanul legelésztek egész nap. Esteledvén, amikor lebukni készült a nap, hangos szárnycsattogással húztak el a fejünk fölött. Mindegyik hazatalált. Olyan volt ez nekem, mint valami tündérmese.

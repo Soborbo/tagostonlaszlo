@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "mesebeli nagyerdő"
 korosztaly: "felnőtt"
 szavak: 902
+kepek: [{"fajl": "a-szarka-gyemant-felkrajcarja-1.webp", "alt": "Szarka egy faágon, narancssárga őszi levelek között", "szerzo": "Netti_Nu_Nu", "szerzoUrl": "https://pixabay.com/users/Netti_Nu_Nu-21673442/", "oldal": "https://pixabay.com/photos/bird-gold-yellow-orange-tree-9207453/", "forras": "Pixabay"}]
 ---
 
 Az Üveghegyen túli szél zúgatta nagyerdőbe beköltöztek a szarkák. Először csak úgy próbaképpen repültek egy-egy kört a fák ágai közt, de a kacagó gerlék elkezdtek hahotázni, amikor meglátták őket. Egymás hasát fogták a röhögéstől, mondván, hogy miféle színehagyott, tarka varjak ezek? Csak nem albínók szegények? A göndör szőrű mangalicák úgy vélekedtek a dologról, hogy feltehetően elfogyott Természet Anyánk ibrikjében a fekete festék, amikor őket alkotta, ezért maradtak itt-ott fehérek. Hasonlóképp jártak ők is, hiszen a vadmalacok festése közben is elfogyott a csík, és az ő porontyaikra már nem jutott.

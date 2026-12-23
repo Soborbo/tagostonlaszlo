@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "menedek", "sorrend": 19}]
 szavak: 1883
 valogatas: 56
+kepek: [{"fajl": "furge-cselle-1.webp", "alt": "Apró halak sűrű raja a vízben", "szerzo": "Himmelstraeume", "szerzoUrl": "https://pixabay.com/users/Himmelstraeume-28503001/", "oldal": "https://pixabay.com/photos/fish-winnow-switzerland-silsersee-8929739/", "forras": "Pixabay"}]
 ---
 
 A férfi a tévét bámulta, az asszony meg a számítógép képernyőjét. Csak amúgy, megszokásból, mert a tévéhíradó minden csatornán ugyanarról szólt, az interneten kínált üdülési lehetőségek meg egyaránt elérhetetlenek voltak a kispénzű nyugdíjasok számára.

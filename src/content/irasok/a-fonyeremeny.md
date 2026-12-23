@@ -13,6 +13,7 @@ kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 2}, {"id": "napijegy-a-
 szavak: 1839
 valogatas: 57
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-fonyeremeny-1.webp", "alt": "Sötét ajtó kilinccsel, a résén meleg fény szűrődik ki", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/dark-door-door-handle-light-open-1852985/", "forras": "Pixabay"}]
 ---
 
 Gondosan bezárta az ajtót, zsebre vágta a kulcsot és egy széllel bélelt, kopott nyári nadrágban, hasonlóképp elnyűtt pólóban, és mezítlábas papucsban lecsoszogott a földszintre a postaládához. Nem nagy dolog – gondolta –, ki a fene nézegetné őt a lépcsőházban délelőtt tizenegy órakor? A lakók többsége dolgozik, vagy munkahely után kajtat. A nyugdíjasok meg ki se dugják az orrukat, mert minden ajtónyitásnál hűlik a lakás, és már újra emelték a gáz árát. Az a francos óra úgy pörög, mintha hajtanák. A minap beszélték a lépcsőházban, hogy az öreg Csókáné a negyediken már a harmadik felszólítást kapta, hogy kikapcsolják nála a gázt, meg a villanyt, ha nyolc napon belül nem fizeti be a tartozását. El is ment a városházára segélyt kérni, és megújítatni a közgyógyellátási papírját. Azt mondta ott neki valami hivatalnok, hogy elkésett, mert kifogyott a keret. No, hát akkor hogy is van ez? Ha nem fizet, márpedig nem tud fizetni, akkor megfagy a sötétben?... Ezek a szolgáltatók nem tréfálnak. Ha azt mondják, hogy kikapcsolják, akkor ki is kapcsolják. No persze a közös költséget se fizeti már több, mint fél éve...

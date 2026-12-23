@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "falu"
 korosztaly: "felnőtt"
 szavak: 674
+kepek: [{"fajl": "a-tanacsado-1.webp", "alt": "Egy korsó sör kopott asztal sarkán, félhomályos kocsmában", "szerzo": "Fotorech", "szerzoUrl": "https://pixabay.com/users/Fotorech-5554393/", "oldal": "https://pixabay.com/photos/beer-drink-alcohol-heineken-bar-5940889/", "forras": "Pixabay"}]
 ---
 
 Nyújtsa föl a bal kezét, aki nem ismeri azt a Móricka viccet, hogy megkérdezi a tanító néni a gyerekektől, ki mi akar lenni, ha felnő. Na, ugye? Mindenki tudja mi akart lenni a Móricka. Azt azonban még nem tudjátok, mi akarok lenni én. Nem, nem kell semmiféle tizennyolc éven felülieknek szóló karikát kirakni. Jól van, megmondom nyíltan, bele a szemetekbe. Tanácsadó.

@@ -10,6 +10,7 @@ helyszin: "ártéri erdő"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 42}]
 szavak: 879
+kepek: [{"fajl": "kisvasut-1.webp", "alt": "Keskeny nyomközű sín kanyarog a lombtalan erdőben", "szerzo": "MabelAmber", "szerzoUrl": "https://pixabay.com/users/MabelAmber-1377835/", "oldal": "https://pixabay.com/photos/train-railroad-track-transport-4029117/", "forras": "Pixabay"}]
 ---
 
 Hol volt, hol nem volt, volt egyszer egy Kisvasút. De nem ám akármilyen, hanem erdei, amelyik hatalmas fák és ezredévek óta háborítatlan állatsereglet között vitte a kíváncsi természetbarátokat egyik végállomástól a másikig. Pontosabban az ezeréves fenyőtől a matuzsálem tölgyig. Közben meg sem állt, csak lassított egy kicsit a törött ágú csernél. Szusszant egy picit, ahol fölfelé ívelt az útja a dombtetőre, amelyen az örvös galamb nevelte rakoncátlan fiókáit, melyek egész nap az ég felé nyújtogatták soha be nem álló, örökké éhes csőrüket.

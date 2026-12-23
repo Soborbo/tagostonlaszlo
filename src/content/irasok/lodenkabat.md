@@ -12,6 +12,7 @@ kotetek: [{"id": "harom-drama", "sorrend": 3}]
 szavak: 5098
 valogatas: 67
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "lodenkabat-1.webp", "alt": "Régi kézi gyalu faforgácsok között egy asztalos munkapadján", "szerzo": "Dormeur74", "szerzoUrl": "https://pixabay.com/users/Dormeur74-11136106/", "oldal": "https://pixabay.com/photos/plane-flat-band-plane-shavings-4015113/", "forras": "Pixabay"}, {"fajl": "lodenkabat-2.webp", "alt": "Ócska olló, fejsze, véső, ceruza és üres jegyzetfüzet sötét fadeszkán", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/vintage-tools-pencil-notepad-922933/", "forras": "Pixabay"}]
 ---
 
 */ dráma egy felvonásban /*

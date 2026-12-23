@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 23}, {"id": "a-bicskafalo-csuka", "sorrend": 12}]
 szavak: 847
+kepek: [{"fajl": "nyiha-bumm-vadaszat-1.webp", "alt": "Havas mező nyomokkal, deres fák a ködben", "szerzo": "katerinavulcova", "szerzoUrl": "https://pixabay.com/users/katerinavulcova-7453549/", "oldal": "https://pixabay.com/photos/country-winter-forest-icing-snow-9401550/", "forras": "Pixabay"}]
 ---
 
 Gabi bácsi, a kőműves, nagyapámnak jó barátja volt. Igaz, jó néhány évvel fiatalabb volt nála, de azt tartották a környékbeliek, hogy az a ház, amelyiknek Gabi bácsi húzta föl a falát, és nagyapám készítette az ajtaját, ablakát, örökké tart, vagy talán még azután is egy évig. Így aztán elég gyakran megfordult nálunk, sőt karácsonykor mindig ő szállította nagyanyám konyhájára az ünnepi ebédnek való nyulat. Mert nemcsak jó kőműves volt, hanem a falubeli vadásztársaság legjobb szemű, legügyesebb kezű vadásza is.

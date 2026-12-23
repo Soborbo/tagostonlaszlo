@@ -12,6 +12,7 @@ kotetek: [{"id": "tapicskolo", "sorrend": 3}, {"id": "arany-betuk-a-kartonlapon"
 szavak: 2457
 valogatas: 48
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-togazda-1.webp", "alt": "Tartóállványra fektetett horgászbotok a tükörsima tó fölött", "szerzo": "chemid", "szerzoUrl": "https://pixabay.com/users/chemid-5730925/", "oldal": "https://pixabay.com/photos/fishing-fish-pond-ryba%C5%99ina-carp-3302535/", "forras": "Pixabay"}]
 ---
 
 Csak nézte az északi kiszögelésben horgászó férfit, és egyre inkább izgatta a gondolat, hogy már látta valahol. Nem, nem pontos a szó, inkább az ingerel a helyes kifejezés erre az állapotra. Igen, határozottan ingerelte, ahogy a távcsövön keresztül figyelte. Ő ott a nádas mellett nyilván nem is sejti, hogy nézi valaki. Azt meg végképp nem tudhatja, hogy az a valaki éppen a tulajdonos. A tó, meg a vizet körülvevő ötven hektár föld tulajdonosa.

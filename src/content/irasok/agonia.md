@@ -10,6 +10,7 @@ helyszin: "Budapest, szerkesztőség és hivatal"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 40162
 jelzes: ["szexuális utalások", "erőszak", "erős szavak"]
+kepek: [{"fajl": "agonia-1.webp", "alt": "Régi fekete írógép befűzött papírlappal, ablak melletti asztalon, félhomályban", "szerzo": "Tama66", "szerzoUrl": "https://pixabay.com/users/Tama66-1032521/", "oldal": "https://pixabay.com/photos/typewriter-write-old-vintage-8622984/", "forras": "Pixabay"}, {"fajl": "agonia-2.webp", "alt": "Magasra tornyozott, megsárgult iratkötegek és dossziék", "szerzo": "fulopszokemariann", "szerzoUrl": "https://pixabay.com/users/fulopszokemariann-10698699/", "oldal": "https://pixabay.com/photos/documents-files-irat-file-dossier-3816835/", "forras": "Pixabay"}]
 fejezetes: true
 ---
 

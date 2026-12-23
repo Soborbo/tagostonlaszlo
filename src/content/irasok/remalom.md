@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 20}]
 szavak: 1580
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "remalom-1.webp", "alt": "Kanyarban elmosódva suhanó villamos fényei éjszaka.", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/tram-corner-turn-tunnel-budapest-2733080/", "forras": "Pixabay"}]
 ---
 
 A villamoson ült, ölében tartva a táskáját, és a le – felszálló utasokat bámulta. Igen, bámulta, mert lényegében ugyanazok a megfáradt, semmitmondó arcok voltak, amelyeket évek óta látott maga körül hazafelé, meg munkába menet, mégis idegenek. Például az a nő, ott a kapaszkodónál. Időtlen idők óta ott áll, és időtlen idők óta azt a színehagyott, kopott barna táskát hordja a vállán. A haja, a frizurája se változik. Az a másik meg ott, a gyerekkel az ölében. Vajon mióta ül ott az a gyerek? Hová mehetnek, és miért nem szállnak le sehol? Ugyanabban a ruhában, ugyanúgy bámulnak ki az ablakon. Furcsa… Soha nem növi ki a ruháját az a gyerek?

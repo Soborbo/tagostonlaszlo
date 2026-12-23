@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 29}]
 szavak: 678
+kepek: [{"fajl": "a-nagy-iro-1.webp", "alt": "Töltőtoll egy üres vonalas jegyzettömbön, faasztalon", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "forras": "Pixabay"}]
 ---
 
 Az író nagy volt és terjedelmes. Mert a Nagy Írókat sorra fizetik. A Nagy Író jól tudta ezt, éppen ezért megpróbált teleírni minden fehérre meszelt papírt, ami csak a tolla közelébe került. És elküldte művét minden folyóirat minden szerkesztőjének, akinek a neve bele volt írva a kis zsebnaptárába, ahová a jó barátok nevét szokta bejegyezni. Mert a Nagy Írónak sok barátja volt. Mondhatni, szinte minden szerkesztőt a barátjaként jegyzett. Már akit jegyeztek a szakmában. Az egyik barát jobb volt, mint a másik. Annak függvényében, hogy melyik mennyi sordíjat fizetett. Így aztán ő is ennek függvényében közölte a saját lapjában a barátok és jó barátok írásait és eszerint osztotta el köztük a honoráriumnak nevezett javadalmakat.

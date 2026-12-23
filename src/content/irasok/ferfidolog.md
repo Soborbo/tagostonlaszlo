@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 5}]
 szavak: 667
+kepek: [{"fajl": "ferfidolog-1.webp", "alt": "Régi léckerítés és kapu lombos fák árnyékában", "szerzo": "Antranias", "szerzoUrl": "https://pixabay.com/users/Antranias-50356/", "oldal": "https://pixabay.com/photos/wooden-fence-fence-nature-wood-1610150/", "forras": "Pixabay"}]
 ---
 
 Péter már tízéves nagyfiú volt, de még mindig félt az éjszakai árnyaktól. A fák sejtelmes susogásától, a szél trombitálásától, a szekrény rejtelmes recsegésétől. Nem egyszer előfordult, hogy éjszaka felriadt álmából, és beszaladt nagyanyja szobájába.

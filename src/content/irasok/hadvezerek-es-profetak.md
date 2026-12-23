@@ -10,6 +10,7 @@ helyszin: "Jeruzsálem, Magyarország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 11}]
 szavak: 2622
+kepek: [{"fajl": "hadvezerek-es-profetak-1.webp", "alt": "Ősi kőfalak romjai felhős ég alatt", "szerzo": "MAGICBOIRO", "szerzoUrl": "https://pixabay.com/users/MAGICBOIRO-3065848/", "oldal": "https://pixabay.com/photos/stones-ruin-monument-petra-6406046/", "forras": "Pixabay"}, {"fajl": "hadvezerek-es-profetak-2.webp", "alt": "Elhamvadó tűz parázsló fahasábjai", "szerzo": "Omonskis", "szerzoUrl": "https://pixabay.com/users/Omonskis-26451758/", "oldal": "https://pixabay.com/photos/fireplace-campfire-heat-christmas-7474651/", "forras": "Pixabay"}]
 ---
 
 Uzzijjá király halálának évében történt, hogy Amóc fia, Ézsaiás színről színre meglátta az Egek Urát, és nagyon megijedt, mert tudta, hogy aki Őt látja, annak meg kell halnia. Magas trónon ült Izráel Istene, és szeráfok álltak mellette. Egyikük hangos szóval így kiáltott: „Szent, szent a Seregek Ura, dicsősége betölti az egész földet!” Mire Ézsaiás a fejéhez kapott”Jaj nekem! Elvesztem, mert tisztátalan ajkú vagyok, és tisztátalan ajkú nép között lakom. Láttam a Királyt, a Seregek Urát!” Erre az egyik szeráf fogóval parazsat vett le az oltárról, és Ézsaiás szájához érintette. „Íme, ez megérintette ajkadat, bűnöd el van véve, vétked megbocsátva.” Aztán maga az Úr szólt hozzá.

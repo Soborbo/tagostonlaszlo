@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tapicskolo", "sorrend": 5}]
 szavak: 1667
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "asszonyverok-1.webp", "alt": "Régi falazott tűzhely teáskannával, előtte kis fa hokedli", "szerzo": "ignartonosbg", "szerzoUrl": "https://pixabay.com/users/ignartonosbg-21428489/", "oldal": "https://pixabay.com/photos/old-fashioned-traditional-kitchen-7361614/", "forras": "Pixabay"}]
 ---
 
 ─ Különös teremtménye Istennek az ember ─ mondta elgondolkodva a keze alatt sziszegő, jajgató szomszédasszonyának Tóth Róza, miközben a sebét fertőtlenítette valamiféle olcsó kölnivel. ─ Addig nem tud a seggén maradni, míg bele nem rúg valaki. Akkor aztán dühöng, ordít, és meg nem nyugszik, míg nem talál valakit, vagy valamit, akibe ő is belerúghat.

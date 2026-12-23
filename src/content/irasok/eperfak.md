@@ -10,6 +10,7 @@ helyszin: "falu a Duna mellett"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 18}]
 szavak: 497
+kepek: [{"fajl": "eperfak-1.webp", "alt": "Fehér selyemhernyók eperfaleveleken", "szerzo": "41330", "szerzoUrl": "https://pixabay.com/users/41330-41330/", "oldal": "https://pixabay.com/photos/silkworm-silk-worm-cocoon-closeup-931555/", "forras": "Pixabay"}]
 ---
 
 A falunk utcáit hajdan hatalmas eperfák szegélyezték. A házunk előtt is állt három vagy négy. Ezeken tanultam meg fára mászni. Szükség is volt erre a tudományra, mert a legtöbb házban selyemhernyót tenyésztettek. Május elején kikeltek a petékből ezek az apró csúszómászók, és zsákszámra követelték az eleséget. Különös ízlésük volt, mert semmi más nem kellett nekik, csak a zsenge eperfalevél. Ezért is volt tele a falu eperfával.

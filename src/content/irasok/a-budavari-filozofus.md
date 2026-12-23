@@ -10,6 +10,7 @@ kor: "19. század"
 helyszin: "Budavár, Pest, Csejte"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 2057
+kepek: [{"fajl": "a-budavari-filozofus-1.webp", "alt": "Díszes lúdtoll, kézzel írt levél, pecsétviasz és tintásüveg gyertyák mellett.", "szerzo": "Bru-nO", "szerzoUrl": "https://pixabay.com/users/Bru-nO-1161770/", "oldal": "https://pixabay.com/photos/feather-write-communicate-3237961/", "forras": "Pixabay"}]
 ---
 
 Az Andrássy grófok és Petőfi Zoltán nevelője

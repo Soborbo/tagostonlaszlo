@@ -10,6 +10,7 @@ helyszin: "Zalakaros, Kis-Balaton"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 9}]
 szavak: 2281
+kepek: [{"fajl": "gyogyviz-1.webp", "alt": "Két horgászbot a tartóján a nádas partján, csendes víz előtt", "szerzo": "SiauWorks", "szerzoUrl": "https://pixabay.com/users/SiauWorks-6722977/", "oldal": "https://pixabay.com/photos/fishing-rod-fish-water-nature-2853585/", "forras": "Pixabay"}]
 ---
 
 – Mozog a hal? – kérdezte a férfi csak úgy megszokásból, hogy valamivel szóra bírja a másikat.

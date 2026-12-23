@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "lakás, szőlőhegy"
 korosztaly: "minden korosztály"
 szavak: 867
+kepek: [{"fajl": "pityus-az-oreg-haver-1.webp", "alt": "Világoskék hullámos papagáj egy vastag kötélen", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/budgie-bird-blue-white-1820620/", "forras": "Pixabay"}]
 ---
 
 Pityuval, a világoskék tollú hullámos papagájfiúval akkor kerültünk igazán meghitt kapcsolatba, amikor ketten maradtunk otthon. Engem az orvos ítélt szobafogságra, ő meg éppen a harmadik neje elvesztésén búslakodott.

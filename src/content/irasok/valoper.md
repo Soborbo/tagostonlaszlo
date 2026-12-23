@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "bíróság, albérlet"
 korosztaly: "felnőtt"
 szavak: 978
+kepek: [{"fajl": "valoper-1.webp", "alt": "Két üres fehér pad egymástól távol egy sárga fal előtt, zöld gyep fölött.", "szerzo": "Peggychoucair", "szerzoUrl": "https://pixabay.com/users/Peggychoucair-1130890/", "oldal": "https://pixabay.com/photos/bank-park-to-sit-outdoors-terrace-6629880/", "forras": "Pixabay"}]
 ---
 
 Második emelet kettőszázhuszonkettő. Csak ülsz az ajtó előtti kopott, barna padon, s bámulod a számokat. Akár három térdeplő, fehér csuhás, ősz szerzetes, amint az esti imájukat mormolják az oltár előtt. „Párizsban élt egy fehér apát..” dúdolgatod magadban rezignáltan ezt a fene tudja hol hallott sanzont. Magad se tudod, miért, hiszen ide többnyire nem a szent életű apát urak járnak. A szószékről se a megbocsátás ájtatos hangjai áradnak szét a teremben, hanem „a Magyar Köztársaság nevében...” kezdetű ige, amelyet ítéletnek, vagy bírósági határozatnak neveznek.

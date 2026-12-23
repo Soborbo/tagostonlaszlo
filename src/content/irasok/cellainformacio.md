@@ -10,6 +10,7 @@ helyszin: "város, téli reggel"
 korosztaly: "felnőtt"
 szavak: 2027
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "cellainformacio-1.webp", "alt": "Autók égő lámpákkal a havas, latyakos úton, sűrű hóesésben", "szerzo": "pasja1000", "szerzoUrl": "https://pixabay.com/users/pasja1000-6355831/", "oldal": "https://pixabay.com/photos/snow-road-twilight-greasy-traffic-3916172/", "forras": "Pixabay"}]
 ---
 
 Az ilyen ködös, nyálkás, téli reggeleken – mint például ez a mai – nehézkesen indul a család élete. Az óra csörgésére felriad ugyan az alvó asszony, tudja, hogy kelni kell, de olyan jó lenne legalább még egy percre, egy apró percecskére visszazuhanni a félig álmodott álomba. Legalább álomban végigélvezni azt a tavaszi hangulatot a madárcsicsergéstől hangos vízparton. Apa horgászik, anya a pléden elterülve élvezi a langyos napsugarak bársonyos simogatását, Lalika meg homokvárat épít az apja mellett azzal a műanyag vödörrel, meg kislapáttal, amit a nagyapjától kapott Siófokon. Minden olyan nyugodt, békés, hogy már szinte gyanús. Aztán belebúg a csendbe egy durva dudaszó a víz felől. De hiszen ezen a kis tavon nem is járnak hajók! Nemhogy hajók, de még motorcsónakok sem. – Ó, te szent ég! – riad föl az asszony. – Ez nem hajó kűrt, hanem a busz az utcáról. – Felkapcsolja az éjjeli lámpát és megrázogatja a férje vállát.

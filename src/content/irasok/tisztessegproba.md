@@ -10,6 +10,7 @@ helyszin: "kis kert a lakás mellett"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "durci", "sorrend": 19}]
 szavak: 903
+kepek: [{"fajl": "tisztessegproba-1.webp", "alt": "Fekete macska ül háttal egy fakerítésen, a lombos kertet figyeli.", "szerzo": "Pamjpat", "szerzoUrl": "https://pixabay.com/users/Pamjpat-6320763/", "oldal": "https://pixabay.com/photos/black-cat-fence-trees-park-4507309/", "forras": "Pixabay"}]
 ---
 
 Azon a tavaszon Durci már nyolcéves volt. Okos, jól nevelt cicalány, aki nemcsak azt tudta, hogyan kell hízelegni a gazdinak, hanem azt is, hogyan kell szinte észrevétlenül érvényre juttatni az ő akaratát. Némi hízelgéssel, némi rafinációval, de mindig nagy szeretettel. Mondhatnám úgy is, hogy öntudatos szingli lett, hiszen már a kora és az életmódja is erre utalt, de minden összehasonlítás sántít. Durci az Durci és kész.

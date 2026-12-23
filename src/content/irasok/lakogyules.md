@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tapicskolo", "sorrend": 15}]
 szavak: 1921
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "lakogyules-1.webp", "alt": "Sárga bérházhomlokzat nagy foltokban lehullott vakolattal és fehér ablakokkal", "szerzo": "pasja1000", "szerzoUrl": "https://pixabay.com/users/pasja1000-6355831/", "oldal": "https://pixabay.com/photos/old-plaster-elevation-yellow-wall-4498206/", "forras": "Pixabay"}]
 ---
 
 ─ Az volt a szerencsém, hogy néhány centivel mellettem esett le az a nagydarab vakolat, vagy mi a fene ─ magyarázta az asszony a boltvezetőnek ─ különben akár ott is maradhattam volna alatta.

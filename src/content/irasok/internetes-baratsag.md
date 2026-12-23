@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 6}, {"id": "napijegy-a-holtagra", "sorrend": 16}]
 szavak: 1873
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "internetes-baratsag-1.webp", "alt": "Csésze kávé és süteményszeletek tálcán, mellettük fehér orchidea", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/coffee-breakfast-bed-food-cake-6024401/", "forras": "Pixabay"}]
 ---
 
 A számítógépen keresgélve talált rá Subára. Mondhatni, szinte véletlenül. A fia, Béla mutatta meg neki, hogyan lehet az iwiw-en kapcsolatot teremteni ismerős, vagy akár ismeretlen emberekkel. Csak be kell írni a keresőbe az illető nevét, nemét, körülbelüli életkorát, aztán egyetlen kattintás, és a gép sorban dobja ki az ennek megfelelő személyek adatait, fényképét. Ezek után már gyerekjáték kiválasztani közülük azt, akit keresünk.

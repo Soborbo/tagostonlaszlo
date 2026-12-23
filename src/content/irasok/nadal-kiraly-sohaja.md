@@ -9,6 +9,7 @@ kor: "2005–2017"
 helyszin: "mesebeli Szőlőhegy"
 korosztaly: "felnőtt"
 szavak: 730
+kepek: [{"fajl": "nadal-kiraly-sohaja-1.webp", "alt": "Őszi szőlősorok alacsony napfényben, a háttérben hegy", "szerzo": "BeJan", "szerzoUrl": "https://pixabay.com/users/BeJan-3893186/", "oldal": "https://pixabay.com/photos/dawn-sz%C3%A1rsomly%C3%B3-baranya-grape-3808969/", "forras": "Pixabay"}]
 ---
 
 Nadal király háromszor megverte Kontracé seregét és bevonult a Szőlőhegyi Palotába. Szertartásosan felsétált a mikrofonállványhoz, barátságosan széttárta a karját mind a négy világtáj felé, és széles mosollyal dörögte az éterbe: NA-DAL! És erre, mintegy varázsütésre minden sarokból felhangzott a dal. A győzelmi dal. Később ezt átkeresztelték himnusznak és átírták nagyzenekarra, de ott, és akkor mindössze önfeledt örömtánc kísérte az acapella előadást.

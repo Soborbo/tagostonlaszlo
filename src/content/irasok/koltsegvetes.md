@@ -10,6 +10,7 @@ helyszin: "otthon"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 22}]
 szavak: 290
+kepek: [{"fajl": "koltsegvetes-1.webp", "alt": "Ceruza és összegyűrt papírgalacsin egy kockás jegyzettömbön", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/pencil-notebook-crumpled-paper-1891732/", "forras": "Pixabay"}]
 ---
 
 Összeültünk a nejemmel, hogy elkészítsük a jövő évi költségvetésünket. Pontosabban ő ült össze magával, mert hát ő jár a piacra, feketére és fehérre egyaránt, ő ismeri az aktuális árakat. Én már majdnem egy hete nem voltam ott, az én ismereteim enyhén szólva elavultak. No igen, ez a felgyorsult kommunikációs társadalom, ahol ötévenként kárba vész egy diploma... No, hát így aztán rábíztam a tételek összeállítását, de fenntartottam a jogot, hogy az életbeléptetés előtt megvitassuk. Igaz, vétójogom nincs, és ő van többségben – 20 kilóval nehezebb nálam –, de így demokratikus.

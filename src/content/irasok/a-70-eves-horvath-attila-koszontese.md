@@ -10,6 +10,7 @@ kor: "1945–1956"
 helyszin: "Tass"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 561
+kepek: [{"fajl": "a-70-eves-horvath-attila-koszontese-1.webp", "alt": "Festékfoltos üvegedényben álló ecsetek elmosódott háttér előtt", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/brushes-painter-work-shop-bowl-3129361/", "forras": "Pixabay"}]
 ---
 
 Hölgyeim és Uraim!

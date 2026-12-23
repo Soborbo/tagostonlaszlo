@@ -10,6 +10,7 @@ helyszin: "erdő, park"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 40}]
 szavak: 742
+kepek: [{"fajl": "madarmese-1.webp", "alt": "Két verébfióka egy mohos ágon", "szerzo": "Oldiefan", "szerzoUrl": "https://pixabay.com/users/Oldiefan-740865/", "oldal": "https://pixabay.com/photos/sparrows-birds-perched-sperlings-3434123/", "forras": "Pixabay"}]
 ---
 
 Tavasz volt. Napsütéses, madárfüttyös, vidám tavasz. A napsugarak pajkosan ugrándoztak a fák erőtől duzzadó fiatal ágai között, s minden ugrásukkal kipattintottak egy-egy friss rügyet. Aztán futottak tovább, hogy megcsodálják magukat a tegnap hullott tavaszi zápor éppen felszáradni készülő apró tócsáiban.

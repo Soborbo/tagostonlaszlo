@@ -11,6 +11,7 @@ helyszin: "Budapest"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 43}]
 szavak: 1187
+kepek: [{"fajl": "allam-bacsi-szuletesnapja-1.webp", "alt": "Epres torta sok égő gyertyával, félhomályban.", "szerzo": "Efraimstochter", "szerzoUrl": "https://pixabay.com/users/Efraimstochter-12351/", "oldal": "https://pixabay.com/photos/birthday-cake-burn-candles-757103/", "forras": "Pixabay"}]
 ---
 
 – Jó napot! – billentette meg a kalapját Józsi, az átlag magyar állampolgár.

@@ -12,6 +12,7 @@ kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 2}]
 szavak: 3541
 valogatas: 69
 jelzes: ["erős szavak", "szexuális utalások", "erőszak"]
+kepek: [{"fajl": "falusi-tortenet-1.webp", "alt": "Száradó ruhák kötélen egy vidéki ház udvarán", "szerzo": "ulleo", "szerzoUrl": "https://pixabay.com/users/ulleo-1834854/", "oldal": "https://pixabay.com/photos/rope-clothes-line-dry-laundry-3747536/", "forras": "Pixabay"}, {"fajl": "falusi-tortenet-2.webp", "alt": "Üres kocsma meleg fényben, előtérben vaskos faasztal", "szerzo": "DonnaSenzaFiato", "szerzoUrl": "https://pixabay.com/users/DonnaSenzaFiato-8845382/", "oldal": "https://pixabay.com/photos/bar-pub-comfortable-the-atmosphere-3407484/", "forras": "Pixabay"}]
 ---
 
 Az asszony a gangon állt, és az oszlopok közé kifeszített vékony kötélre teregette a mosott ruhát. A fiú – magas, vékony, szőke gyerek – mellette toporgott, s nem tudta eldönteni, segítsen-e az anyjának a munkában, ahogy korábban szokta, vagy ez már nem illik egy majdnem férfi számba menő fiatalembernek.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 5}]
 szavak: 2385
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "bumerang-1.webp", "alt": "Esőcseppes ablak, mögötte borús, sötét esti ég", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/dark-rain-windows-glass-windows-1850684/", "forras": "Pixabay"}]
 ---
 
 Az ablaknál állt és egykedvűen nézte a feketén csillogó aszfaltot. Nem szerette az esőt. Gyűlölt mindent, ami kizökkentette a megszokott, köznapi életrendjéből. Ha ilyenkor az utcára lép, elő kell vennie az esernyőt. Vizes, lucskos minden körülötte, felcsapják a nadrágjára a koszos latyakot. Brr... No, meg ez a sok hőbörödött, rohanó, tolakodó ember az utcán, a járműveken... Az ember közlekedni se tud az esernyővel. Úton – útfélen egymásba ütköznek, majd’ kiverik egymás szemét az esernyő merevítődrótjával. Néhányat már alaposan kioktatott közülük. És mi volt a válasz? „Menj a francba, te vén hülye!” És még a bámészkodók is nekik adtak igazat. Rendben van, befogja ő a pofáját, soha többé nem szól senkinek semmiért. Falják föl egymást, mint a kannibálok, szúrják a gombostű hegyére, tegyék spirituszba, mint ő diákkorában a bogarakat, nem érdekli. Csak őt hagyják ki a kisded játékaikból! És egyáltalán: menjenek a francba, hagyják őt békén!...

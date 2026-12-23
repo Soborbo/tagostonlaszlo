@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Galícia, Mariampol, Stanislau, Eger"
 korosztaly: "felnőtt"
 szavak: 7546
+kepek: [{"fajl": "wurttemberg-huszarok-1.webp", "alt": "Lovas sötét árnyképe és tükörképe egy vízparton, naplementében", "szerzo": "jplenio", "szerzoUrl": "https://pixabay.com/users/jplenio-7645255/", "oldal": "https://pixabay.com/photos/reiter-horse-water-sunset-dawn-3372907/", "forras": "Pixabay"}, {"fajl": "wurttemberg-huszarok-2.webp", "alt": "Ködfoszlányok egy erdős domboldal fölött, elszórt faházakkal", "szerzo": "jpeter2", "szerzoUrl": "https://pixabay.com/users/jpeter2-697843/", "oldal": "https://pixabay.com/photos/hills-trees-fog-morning-fog-foggy-615429/", "forras": "Pixabay"}]
 ---
 
 Petőfi Sándor:

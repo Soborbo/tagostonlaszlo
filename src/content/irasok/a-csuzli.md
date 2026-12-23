@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 22}]
 szavak: 564
+kepek: [{"fajl": "a-csuzli-1.webp", "alt": "Faágból készült csúzli egy napsütötte párkányon", "szerzo": "rafaelpublio", "szerzoUrl": "https://pixabay.com/users/rafaelpublio-2513513/", "oldal": "https://pixabay.com/photos/hunting-slingshot-childhood-1505594/", "forras": "Pixabay"}]
 ---
 
 Ha valaki kiforgatta volna a zsebeinket, háromféle tárgyat biztosan talál benne: bicskát, csúzlit és apró kavicsokat. A magamfajta tíz-tizenkét éves falusi gyerek e nélkül nem is érezte volna jól magát. Akinek nem volt a zsebében, az vagy ügyetlen volt és nem tudott készíteni magának, vagy afféle úri gyerek volt és nem is tartozott közénk.

@@ -10,6 +10,7 @@ helyszin: "város, bár és játszótér"
 korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 3}]
 szavak: 1123
+kepek: [{"fajl": "dulcinea-1.webp", "alt": "Ködös éjszakai park paddal és utcai lámpákkal", "szerzo": "Arcaion", "szerzoUrl": "https://pixabay.com/users/Arcaion-2057886/", "oldal": "https://pixabay.com/photos/park-bench-night-evening-fog-mist-3116883/", "forras": "Pixabay"}]
 ---
 
 Amint belépett az ajtón, rögtön észrevette, hogy egy szempár szegeződik rá. Meleg, barna, lágyölelésű szempár. A hozzá tartozó arc nem éppen szép, de érdekes. Vastag, szépen ívelt ajkak uralkodnak a kissé hegyes áll fölött. Mintha egy hatalmas szív beszélne, amikor megszólal. „Úgyis elviszik” – gondolta, míg leült az asztalhoz, és rendelt egy sört. A zenekar éppen a „Nincs szerencsém, a szerelemben nincs szerencsém...” kezdetű dalt játszotta. És ekkor fölállt egy behemót szépfiú, megigazította a nyakkendőjét, s odalépett a szívarcúhoz. „Megmondtam, hogy elviszik...” nyugtázta magában. De nem. A behemót mondott valamit, a nő a fejét ingatta, a szépfiú megrándította a vállát, és odébbállt. A két barna szem viszont tovább leste őt, és a formás lábak kopogták az ütemet.

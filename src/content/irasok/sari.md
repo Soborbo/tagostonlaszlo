@@ -11,6 +11,7 @@ helyszin: "falusi temető"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 19}]
 szavak: 1687
+kepek: [{"fajl": "sari-1.webp", "alt": "Kőkereszt sötét körvonala a rózsaszínes alkonyi ég előtt", "szerzo": "aszak", "szerzoUrl": "https://pixabay.com/users/aszak-22997580/", "oldal": "https://pixabay.com/photos/cross-stone-against-sky-8192852/", "forras": "Pixabay"}]
 ---
 
 Az asszony elballagott a temetői kúthoz, hogy kicseréljék a virágtartóban a korábbról ott maradt poshadt vizet. Virágtartó – gondolta Bence. – Azaz, a leánykori nevén befőttes üveg. No, de miért is lenne más? Az apja temetése után néhány nappal ellopták a sírról a szép, simára csiszolt műkő virágtartót virágostul, meg a koszorúk egy részét is. Az utóbbit a drót miatt. Ragyogóan lehet kötni rá új koszorút… A virágtartó helyett hoztak befőttes üveget, meg üres, félbevágott mosószeres flakont. Az ronda, de legalább ott marad, nem lopja el senki. Most is azzal van tele a temető. Hová lett az ember önbecsülése, ha már a holtak emlékét se tiszteli? – bólintott a saját eszmefuttatására. – Mert az élő legalább visszaszólhat, ha tudja, akár meg is védheti magát, de a halottnak már csak az emléke marad… Az pedig szent, azt senkinek nem szabad bántania.

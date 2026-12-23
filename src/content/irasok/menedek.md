@@ -10,6 +10,7 @@ helyszin: "otthon, mozi"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "menedek", "sorrend": 5}, {"id": "hazatert-liliomok", "sorrend": 25}]
 szavak: 1065
+kepek: [{"fajl": "menedek-1.webp", "alt": "Üres, régi mozi kopott, felcsapható faszékei félhomályban", "szerzo": "coltsfan", "szerzoUrl": "https://pixabay.com/users/coltsfan-5936078/", "oldal": "https://pixabay.com/photos/theatre-seats-old-theater-cinema-2535552/", "forras": "Pixabay"}]
 ---
 
 Elégedett mosollyal nézte a heverőn szendergő asszonyt és rábólintott a magában megfogalmazott, régóta formálódó gondolatra. Bárki bármit mondjon is, a külvilág bántalmaival szemben csak egyetlen módon lehet védekezni; a belső béke, a minden hatástól független harmónia megteremtésével. Már akinek megadatik az a képesség, hogy a köznapi hajlamból művészetté nemesítse a szerelmet. A test és a lélek szerelmét. A legtöbb ember képtelen erre. Születésétől a haláláig könyököl, tolakszik, versenyt fut valamiféle elérhetetlen célért. Sebeket oszt és sebeket kap, gyűlölködik és minden erejét megfeszítve vermet ás másoknak, míg nyakát nem szegi az általuk vájt vermek valamelyikében. De az is lehet, hogy a magáéban. Egyre megy.

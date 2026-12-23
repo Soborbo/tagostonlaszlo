@@ -10,6 +10,7 @@ helyszin: "temető, falu"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 13}, {"id": "nomos-tassi-novellak", "sorrend": 12}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 6}]
 szavak: 706
+kepek: [{"fajl": "emlekek-parbeszede-1.webp", "alt": "Régi kőkereszt füves domboldalon, kék ég és felhők előtt", "szerzo": "artbejo", "szerzoUrl": "https://pixabay.com/users/artbejo-850426/", "oldal": "https://pixabay.com/photos/grave-sky-cross-old-stone-674443/", "forras": "Pixabay"}]
 ---
 
 – Elhoztam nektek megmutatni a fiamat – mondtam csak úgy magam elé, és letettem a sírra a kis szalmavirág-koszorút. – Nézzétek, mamikám, milyen keménykötésű, szép gyerek! Büszke vagyok rá. Az én fiam! A legkisebb dédunokátok. Alig tizenhárom hónapos, és hogy fut, hogy érdekli a világ...

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 14}, {"id": "hazatert-liliomok", "sorrend": 13}]
 szavak: 1517
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "mofetta-1.webp", "alt": "Ködpászmák egy fenyves hegyoldalon", "szerzo": "MolnarSzabolcsErdely", "szerzoUrl": "https://pixabay.com/users/MolnarSzabolcsErdely-2742379/", "oldal": "https://pixabay.com/photos/pine-forest-pine-trees-forest-pine-5572944/", "forras": "Pixabay"}]
 ---
 
 A magyar ember számára Erdély olyan, mint iszlám vallásúnak Mekka. Életében legalább egyszer látnia kell, hogy haláláig álmodozhasson róla. Látnia kell Ady Nagyváradját, Kolozsvárott a házat, ahol Mátyás király bölcsőjét ringatták, Segesvárt, ahol utoljára látták Petőfit, felnézni a Székelykőre, s legalább messziről megcsodálni a Gyergyói-havasokat.

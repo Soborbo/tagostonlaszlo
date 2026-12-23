@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 16}]
 szavak: 1823
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "valtsagdij-belaert-1.webp", "alt": "Régi tárcsás telefon számtárcsája közelről", "szerzo": "wal_172619", "szerzoUrl": "https://pixabay.com/users/wal_172619-12138562/", "oldal": "https://pixabay.com/photos/phone-dial-analog-communication-4686897/", "forras": "Pixabay"}]
 ---
 
 Az öregasszony kikapcsolta a televíziót és az oldalára fordult. Megpróbált elaludni. Minden este így szokta, mióta egyedül alszik ezen a nagy, családinak nevezett heverőn. Azzal vigasztalták, amikor eltemette a férjét, hogy majd megszokja ezt is, mint igás ló a hámot. Próbálja megszokni, de nem megy… Hiányzik, hogy nincs kitől elköszönni, amikor a feje alá szorítja a kispárnát és az oldalára fordul. Nincs kinek mondani, hogy „álmodj szépeket, kedves”, és nincs, aki visszadörmögné, hogy „te is, édesem!” Igen, ezek a mindennapi szokások rítussá emelkedtek az együtt töltött negyven év során. Olyanná váltak, mint az autóban a benzin. Enélkül nem megy… Éjszaka is sokszor felriad, hogy betakargassa ezt az álmában is forgolódó, nyugtalan, takarólerugdaló férjét, a Gézát, mert aztán főzheti neki a hársfa-, meg a kamillateát, mert meghűl és fájni fog a torka. Aztán csak fogja a takarót, és nincs alatta senki… Forgolódik ő is tovább, míg meg nem szánja az álom.

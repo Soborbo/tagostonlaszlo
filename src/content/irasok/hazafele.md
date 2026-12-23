@@ -10,6 +10,7 @@ helyszin: "város, bolt, patika"
 korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 9}]
 szavak: 655
+kepek: [{"fajl": "hazafele-1.webp", "alt": "Nyitott, csatos pénztárca, körülötte kiszóródott érmék", "szerzo": "ds_30", "szerzoUrl": "https://pixabay.com/users/ds_30-1795490/", "oldal": "https://pixabay.com/photos/coins-purse-wallet-money-currency-6100159/", "forras": "Pixabay"}]
 ---
 
 Az öregasszony átballagott az úton. Üres bevásárló szatyrát lengetve perlekedett a zebra előtt türelmetlenkedő autósokkal.

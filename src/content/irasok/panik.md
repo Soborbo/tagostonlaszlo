@@ -12,6 +12,7 @@ kotetek: [{"id": "menedek", "sorrend": 10}]
 szavak: 3050
 valogatas: 24
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "panik-1.webp", "alt": "Infúziós csepegtető egy fémállvány mellett, halvány fal előtt", "szerzo": "stux", "szerzoUrl": "https://pixabay.com/users/stux-12364/", "oldal": "https://pixabay.com/photos/hospital-infusion-drip-antibiotic-834152/", "forras": "Pixabay"}, {"fajl": "panik-2.webp", "alt": "Üres kórházi ágyak egy félhomályos kórteremben", "szerzo": "1662222", "szerzoUrl": "https://pixabay.com/users/1662222-1662222/", "oldal": "https://pixabay.com/photos/hospital-bed-doctor-surgery-1802680/", "forras": "Pixabay"}]
 ---
 
 Az orvos megértően bólintott, és feljegyzett valamit az előtte fekvő papírlapra.

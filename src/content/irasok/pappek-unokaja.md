@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 14}]
 szavak: 2698
 jelzes: ["erőszak", "erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "pappek-unokaja-1.webp", "alt": "Egy kőperemen magára hagyott plüssmackó", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/teddy-bear-toy-plush-stuffed-toy-1835598/", "forras": "Pixabay"}, {"fajl": "pappek-unokaja-2.webp", "alt": "Kopott fakapu és üres kőpad egy régi házfal előtt", "szerzo": "lecreusois", "szerzoUrl": "https://pixabay.com/users/lecreusois-25340/", "oldal": "https://pixabay.com/photos/door-entry-bench-drink-wall-7990937/", "forras": "Pixabay"}]
 ---
 
 – No, Marikám, mit szólsz ehhez a Rádai Gyöngyihez? – állította meg Ballánét a kisbolt előtt a barátnője, a kövér Takácsné. – Hallottad, mit csinált a saját gyerekével?

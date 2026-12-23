@@ -12,6 +12,7 @@ kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 14}]
 szavak: 1490
 valogatas: 65
 jelzes: ["erőszak"]
+kepek: [{"fajl": "karacsonyi-alamizsna-1.webp", "alt": "Ünnepi fényfüzérek színesen megvilágított házhomlokzatok előtt", "szerzo": "Couleur", "szerzoUrl": "https://pixabay.com/users/Couleur-1195798/", "oldal": "https://pixabay.com/photos/christmas-lights-street-town-3834926/", "forras": "Pixabay"}]
 ---
 
 A fene se érti a főnököt – gondolta magában, miközben fölfelé ballagott a kis mellékutcán a nővére házához. – Egyik nap olyan, mint egy harapós kutya, szólni se lehet hozzá, mert leüvölti az embert. Másnap meg akár kenyérre lehetne kenni... Ha nő lenne, azt mondaná az ember, hogy a klimax. No, de hát férfi az istenadta! Nagydarab, szőrösképű, pocakosodó férfi. Afféle új vállalkozó a második menetben. Igen, a másodikban. Egyet már elvesztett. A rendszerváltás idején, valamikor kilencven körül beleugrott egy káeftébe. Azóta se árulta el, kik adták az üzlethez a pénzt. Ő volt az igazgató. Nyugati kocsit bérelt, fogadásokat adott, csinos, fiatal titkárnő szolgálta föl nála a kávét. Aztán egyik napról a másikra tönkrement a cég. Elúszott minden, még a házat is elárverezték a feje fölül. Otthagyta a felesége, messziről elkerülték a régi barátai. Egy ideig még fel-feltűnt egyik – másik vendéglőben, aztán mintha a föld nyelte volna el, úgy eltűnt a városból. Azt rebesgették, Ausztriába ment teherautó sofőrnek.

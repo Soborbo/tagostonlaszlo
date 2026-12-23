@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 7}]
 szavak: 2487
 valogatas: 60
+kepek: [{"fajl": "pontyos-marci-1.webp", "alt": "Üres zöld csónak a nádas tóparton, fa alatt", "szerzo": "fietzfotos", "szerzoUrl": "https://pixabay.com/users/fietzfotos-6795508/", "oldal": "https://pixabay.com/photos/lake-boat-reflection-nature-calm-10290205/", "forras": "Pixabay"}]
 ---
 
 A tóhoz vezető dűlőútnál találkoztak. Onnét már csak néhány száz métert kellett zötykölődni a halőrházig, ahol megválthatták a napijegyet. Ahogy Marci, a nemrég megismert horgásztárs mondta, a belépőt a halparadicsomba, ahol kapitális pontyok, csukák és haris-mariskák, azaz harcsák várják a kizárólag nekik fent tűhegyes horgokat. Bodonyi kissé harsánynak, mondhatni tolakodónak érezte a fiatalembert, aki mindent jobban tudott, mindent jobban csinált, mint mások, és ráadásul még olyan rugalmas botjai voltak, hogy senki nem tudott akkorákat dobni, mint ő. Nem véletlen, hogy ő fogta a legszebb pontyokat is. No, és ez egyben válasz is arra a fel sem tett kérdésre, miért fogadták el a közeledését, meghívását erre a tóra. Mert Bodonyi Imre, meg a neje, Ibolyka csak ültek a parton reggel óta, és két, tenyérnyi kárászon kívül semmit se fogtak. Marci épp akkor húzta ki a harmadik kétkilós pontyot. Ibolya segített neki a szákolásban. Nem volt ebben semmi különös. A parton ülő horgászok mindig kisegítik egymást. Bodonyinak éppen kapása volt, a felesége ment segíteni.

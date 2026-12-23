@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 23}]
 szavak: 473
+kepek: [{"fajl": "uj-tortenelem-1.webp", "alt": "Nyitott régi könyv, földgömb, lámpás és nagyító gyertyafényben", "szerzo": "siala", "szerzoUrl": "https://pixabay.com/users/siala-719262/", "oldal": "https://pixabay.com/photos/old-book-lantern-magnifying-glass-1680637/", "forras": "Pixabay"}]
 ---
 
 Egyik este néztem a tévét... Igen, mert én ilyen konzervatív vagyok, hogy ha lemegy a nap, nekiülök tévét nézni, hátha megtudok valamit a világról. Ostobaság. Bezzeg ha kinéznék az ablakon, láthatnám a szomszéd Mariskát vetkőzés közben, mert mindig elfelejti elhúzni a függönyt. De nem, én a tévét bámulom...

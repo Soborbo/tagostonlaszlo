@@ -10,6 +10,7 @@ helyszin: "lakótelep, kocsma"
 korosztaly: "felnőtt"
 szavak: 2398
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "panelvaltok-1.webp", "alt": "Panelház homlokzata sorakozó ablakokkal", "szerzo": "11333328", "szerzoUrl": "https://pixabay.com/users/11333328-11333328/", "oldal": "https://pixabay.com/photos/prefab-concrete-4082213/", "forras": "Pixabay"}]
 ---
 
 – Én nem értem ezt a gyereket – morgolódott Sárosiné takarítás közben. – A jövő héten betölti a harmincötödik évét, és még mindig esze ágában sincs, hogy megnősüljön, családot alapítson, mint más normális ember.

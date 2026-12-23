@@ -12,6 +12,7 @@ kotetek: [{"id": "harangszo-elott", "sorrend": 12}]
 szavak: 1821
 valogatas: 70
 jelzes: ["erőszak"]
+kepek: [{"fajl": "ket-gazda-1.webp", "alt": "Fonott kosár uborkával, mellette hagyma, sárgarépa és kapor a kertben", "szerzo": "Marijakes", "szerzoUrl": "https://pixabay.com/users/Marijakes-14282294/", "oldal": "https://pixabay.com/photos/vegetables-harvest-6818428/", "forras": "Pixabay"}]
 ---
 
 Tabal, a kereskedő gyakran sétálgatott a kikötőben. Szívesen nézegette a dokkba érkező hajókat, vagy éppen a széltől dagadó vitorlákkal a nyílt tenger irányába indulókat. Tetszett neki ez a színes kavalkád, a sokféle, soknyelvű hajósok, meg a tarka vitorlák. De legfőképpen az áru érdekelte, amit a barnára sült, félmeztelen rakodómunkások hordtak a soha meg nem telő raktárakba. Mert ezeknek a tíruszi raktáraknak két hatalmas ajtajuk volt. Az egyik a tengerre nyílt, a másik a partmenti út felé. Olykor megpihenni se volt ideje a hajókról érkező rakománynak, már pakolták is a hatalmas társzekerekre a túloldalon, és indították az ökröket Főnicia, vagy Galilea felé.

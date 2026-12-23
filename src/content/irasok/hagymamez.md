@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "Balinka, Bakony alja"
 korosztaly: "minden korosztály"
 szavak: 812
+kepek: [{"fajl": "hagymamez-1.webp", "alt": "Poszméh virágzó hagymafejen", "szerzo": "jggrz", "szerzoUrl": "https://pixabay.com/users/jggrz-7998824/", "oldal": "https://pixabay.com/photos/bumblebee-insect-pollination-plant-5255760/", "forras": "Pixabay"}]
 ---
 
 Még az ötvenes évek elején történt, amikor a minisztériumban írták elő, mikor kell a búzát vetni és aratni. No, de ez még a kisebbik baj lett volna, hanem azt is előírták; hol, mit kell termelni. Ahol addig csak birkarágó füvet termett a kunsági szik, föl kellett törni az ugart, és búzát, meg kukoricát vetni bele. A zsíros, fekete alföldi szántókon, ahol elveszett az ember a búzakalászok között, gyapotot, meg ricinust ültettek. Azt tervezgették, hogy lecsapolják a Balatont, és rizsföldeket csinálnak a helyén. Így született meg az a határozat is, hogy a Bakony lábánál meghúzódó kis faluban, Balinkán vöröshagymát kell vetni.

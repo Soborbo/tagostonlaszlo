@@ -10,6 +10,7 @@ helyszin: "Magyarország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 42}]
 szavak: 792
+kepek: [{"fajl": "utazunk-europaba-1.webp", "alt": "Roncsos, öreg fahajók a sötét vízen, őszi part előtt", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/nature-boat-wood-waters-expired-3201015/", "forras": "Pixabay"}]
 ---
 
 / Kis magyar történelem /

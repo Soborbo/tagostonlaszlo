@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 20}, {"id": "a-bicskafalo-csuka", "sorrend": 34}]
 szavak: 669
 valogatas: 8
+kepek: [{"fajl": "a-szeklab-1.webp", "alt": "Kunkorodó faforgács egy kopott asztalosmunkapadon.", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/arts-and-crafts-blur-carpentry-1850025/", "forras": "Pixabay"}]
 ---
 
 Amikor én gyerek voltam, még nagyon sok ház falán tátongtak ágyúgolyó ütötte lyukak. Bombatölcsérekben bújócskáztunk, és kiégett harckocsik oldalán csapkodtuk le az ipi-apacsot. Anyám mindig ideges lett, ha megtudta, hogy már megint egész délután partizánosdit játszottunk a Bakér-parton. Hogyne lett volna az, amikor néhány hete robbantottak föl néhány döglött bombát a tűzszerészek a partoldalon. Meg is ígértem nap mint nap, hogy nem nyúlok semmiféle ócskavashoz, aztán siettem a műhelybe, mert a fél falu gyerekének én csináltam a játékpuskákat.

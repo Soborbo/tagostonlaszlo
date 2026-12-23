@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Eger, Arad"
 korosztaly: "felnőtt"
 szavak: 374
+kepek: [{"fajl": "lenkey-huszarok-1.webp", "alt": "Régi kézzel írt iratok viaszpecséttel és könyvek", "szerzo": "DKrue", "szerzoUrl": "https://pixabay.com/users/DKrue-3696334/", "oldal": "https://pixabay.com/photos/paper-certificate-seal-document-1941269/", "forras": "Pixabay"}]
 ---
 
 Mária Terézia a magyar nemzetnek a hétéves háborúban (1755-63) az uralkodóház iránt tanúsított hűsége és önfeláldozása jutalmául állította fel 1760.szeptember 11-én a Magyar Királyi Nemesi Testőrséget. A 120 főből álló gárda tagjait a vármegyék ajánlása alapján választották ki. E gárda tagja volt Lenkey Mihály is, akinek négy fia közül három apja példáját követve katonai pályára lépett. A legidősebb, Károly 1775. február 7-én született Lénárddarócon, s 1795.január 21-től 1798. február 2-ig szolgált a testőrségben Borsod vármegye ajánlatára.

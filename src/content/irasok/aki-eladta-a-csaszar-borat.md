@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Vukovár, Eger, Puszta Taskony"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 977
+kepek: [{"fajl": "aki-eladta-a-csaszar-borat-1.webp", "alt": "Rézcsapos, fémabroncsos tölgyfahordó közelről", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/beer-barrel-keg-cask-oak-barrel-956322/", "forras": "Pixabay"}]
 ---
 
 *Lenkeyné, a szlavón feleség*

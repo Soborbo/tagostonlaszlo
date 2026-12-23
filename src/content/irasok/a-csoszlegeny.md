@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 28}, {"id": "a-bicskafalo-csuka", "sorrend": 37}]
 szavak: 1353
+kepek: [{"fajl": "a-csoszlegeny-1.webp", "alt": "Díszített kantárral felszerszámozott barna ló feje", "szerzo": "4379051", "szerzoUrl": "https://pixabay.com/users/4379051-4379051/", "oldal": "https://pixabay.com/photos/horse-headband-garlands-water-7591048/", "forras": "Pixabay"}]
 ---
 
 A mi falunkban minden ősszel megtartották a szüreti bált. Nem olyan egyszerű táncmulatság volt ám ez, mint a többi. Már hetekkel előtte készült rá az egész falu apraja, nagyja. Kora délután, a szüreti fölvonulással kezdődött az ünnep. Elöl haladt egy ökrös szekér földíszítve a legszebb szőlőfürtökkel. A kocsiderékban meg hatalmas présből csordogált a must. Két nekigyürkőzött férfi húzta a prés rúdját, s a kármentőből egy nagy hordóba meregették a nedűt.

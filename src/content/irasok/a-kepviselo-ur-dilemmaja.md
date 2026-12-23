@@ -10,6 +10,7 @@ helyszin: "kisváros, lakótelep"
 korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 15}]
 szavak: 1273
+kepek: [{"fajl": "a-kepviselo-ur-dilemmaja-1.webp", "alt": "Üres, hosszú folyosó éles fényekkel és árnyékokkal", "szerzo": "TheFelip", "szerzoUrl": "https://pixabay.com/users/TheFelip-9796115/", "oldal": "https://pixabay.com/photos/corridor-building-shadows-4225636/", "forras": "Pixabay"}]
 ---
 
 Cs. Kiss János csak állt a folyosón, és sehogy se akarózott bemennie az ülésterembe. Már kétszer is csöngettek, jelezvén a képviselőknek, hogy véget ért a szünet, ő mégsem mozdult. Képtelen volt eldönteni, hogyan szavazzon. Egész éjjel ezen gondolkozott. Az asszony rá is mordult néhányszor, mondván, hogy „vagy próbálj meg elaludni, vagy kelj föl, mert addig-addig forgolódsz, míg az én szememből is kivered az álmot!” Hát jó, fölkelt. Kiment a konyhába, és az ablakon át bámulta a sötét, néptelen utcát.

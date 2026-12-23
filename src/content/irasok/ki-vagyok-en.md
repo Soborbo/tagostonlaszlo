@@ -9,6 +9,7 @@ kor: "1990–2004"
 helyszin: "Budapest"
 korosztaly: "felnőtt"
 szavak: 647
+kepek: [{"fajl": "ki-vagyok-en-1.webp", "alt": "Állványos fúrógép egy régi műhely munkapadján", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/drill-equipments-garage-tools-1839030/", "forras": "Pixabay"}]
 ---
 
 Kérem, én előrebocsátom, hogy utálom a politikát. Tudom, hogy ezzel a kijelentéssel befellegzett a karrieremnek, de még ezt is emelt fővel vállalom. Már csak azért is, mert mint mondják, lógatva nehezebb hordani. Köztudottan antikarrierista vagyok, a saját erőmből küzdöttem le magam ide, ahol vagyok, s ennél lejjebb már mások se tudnak segíteni. Olykor zavar egy kicsit, ha fölöttem elkezdenek kuruttyolni a békák, de hát ezt is megszokja az ember.

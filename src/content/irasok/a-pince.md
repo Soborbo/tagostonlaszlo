@@ -10,6 +10,7 @@ helyszin: "kertvárosi társasház, kórház"
 korosztaly: "felnőtt"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 4}, {"id": "napijegy-a-holtagra", "sorrend": 7}]
 szavak: 2257
+kepek: [{"fajl": "a-pince-1.webp", "alt": "Lekváros üvegek sora egy fapolcon", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/jam-fruit-jars-fruit-jams-428094/", "forras": "Pixabay"}]
 ---
 
 Nagy öröm volt kiszabadulni a lakótelep betonfalai közül. Legalább akkora, mint tizenhét év előtt az, hogy beköltözhettek. No igen, de hát akkor született a Jóska gyerek, kicsi volt a családnak a másfél szoba. Az új lakásban egy plusz két félszoba volt, étkező, meg világos konyha. Igaz, mindenből egy kicsi, viszont Rácznak jutott egy falatnyi dolgozószoba, meg a gyereknek is volt helye. Ebbe a cserébe fektették az apai örökségét.

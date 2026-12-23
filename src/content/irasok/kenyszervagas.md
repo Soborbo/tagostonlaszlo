@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 4}]
 szavak: 1456
 jelzes: ["erőszak"]
+kepek: [{"fajl": "kenyszervagas-1.webp", "alt": "Régi asztalosműhely gyalupaddal, gyalukkal, forgáccsal és egy fakerékkel", "szerzo": "Ajale", "szerzoUrl": "https://pixabay.com/users/Ajale-1481387/", "oldal": "https://pixabay.com/photos/old-historical-the-past-museum-4051217/", "forras": "Pixabay"}]
 ---
 
 Apám az ötvenes évek elején sok mindennel megpróbálkozott, hogy valahogy megélhessünk. Egy ideig asztalosműhelyét bezárva az útépítő vállalatnál öntögette a bitument, de ezt csak néhány hónapig bírta. Egy alkalommal olyan szerencsétlenül fogta meg a merítőedény nyelét, hogy az egész lábfejét leöntötte fortyogó masszával. Sokáig betegállományban volt vele, aztán vissza se ment többé. Vagy két évig a Rózsa szigetre járt dolgozni a MOHOSZ – hoz. Akkor építették a horgásztanyákat, és valami protekció révén bekerült asztalosnak. Télen, nyáron, térdig érő sárban, hófúvásban kerékpározott a szigetig, meg vissza, pedig lényegében nem volt rákényszerítve, hiszen a többiek a már elkészült horgászházakban laktak egész héten, csak szombaton karikáztak haza.

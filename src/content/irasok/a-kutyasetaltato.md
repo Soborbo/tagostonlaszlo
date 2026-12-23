@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 1}]
 szavak: 2907
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-kutyasetaltato-1.webp", "alt": "Régi írógép sötét faasztalon, mellette nyitott fedele és két üveggömb", "szerzo": "Tama66", "szerzoUrl": "https://pixabay.com/users/Tama66-1032521/", "oldal": "https://pixabay.com/photos/typewriter-antique-vintage-old-5626841/", "forras": "Pixabay"}, {"fajl": "a-kutyasetaltato-2.webp", "alt": "Ceruzával kitöltögetett rejtvényrács közelről", "szerzo": "garten-gg", "szerzoUrl": "https://pixabay.com/users/garten-gg-201217/", "oldal": "https://pixabay.com/photos/mystery-sudoku-leisure-time-rates-647700/", "forras": "Pixabay"}]
 ---
 
 Zsengellér, a költő, író, újságíró, keresztrejtvény szerkesztő és esszéista ott állt a lépcső alján és a vállát söprő ősz haját lengetve motyogta:

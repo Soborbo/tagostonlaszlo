@@ -9,6 +9,7 @@ kor: "1990–2004"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 18}]
 szavak: 617
+kepek: [{"fajl": "meg-es-kitekintve-1.webp", "alt": "Deres, osztott ablaküveg, mögötte homályos téli házak", "szerzo": "JillWellington", "szerzoUrl": "https://pixabay.com/users/JillWellington-334088/", "oldal": "https://pixabay.com/photos/frost-on-window-winter-cold-ice-637531/", "forras": "Pixabay"}]
 ---
 
 Kovács megtekintett állapotban vette meg a lakását. Tekintett jobbra, tekintett balra, aztán kitekintett, mert jött a következő érdeklődő. Másnap mondták neki, hogy tekintettel a felfokozott érdeklődésre, gyorsan írja oda a nevét a papír aljára, mert nem érnek rá, hogy néven ne nevezzem, mit csinálni vele. Aztán elmentek a templom melletti Hét csibésznek nevezett kocsmába, ahol éppen nyolc csibész tartott posztgraduális képzést átverés szakon. Valamennyien megitták a két korsó sört két fél rummal, amit tekintettel Kovács úr briliáns üzletkötésére, áldomásnak neveztek.

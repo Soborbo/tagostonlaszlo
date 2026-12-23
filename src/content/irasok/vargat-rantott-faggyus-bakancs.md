@@ -10,6 +10,7 @@ helyszin: "alföldi falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 10}]
 szavak: 1124
+kepek: [{"fajl": "vargat-rantott-faggyus-bakancs-1.webp", "alt": "Régi faszánkó hóbuckának támasztva, hóesésben", "szerzo": "Couleur", "szerzoUrl": "https://pixabay.com/users/Couleur-1195798/", "oldal": "https://pixabay.com/photos/sleds-snow-fun-toboggan-snowfall-4616330/", "forras": "Pixabay"}]
 ---
 
 Szánkózás nélkül nem élet az élet – vallottuk mély meggyőződéssel gyermekkoromban. Mert mi már akkor, az ötvenes évek elején tudtuk, hogy az egészség megőrzésének legfontosabb eleme a mozgás. És ezt a bölcsességet szüleink, nagyszüleink is épp úgy birtokolták, mint mi. Nem ültettek a tévé elé, hogy csöndben maradjunk, nem vettek nekünk különféle számítógépes játékprogramokat, hogy elfoglaljuk magunkat a tanítási szünet idejére, sőt...

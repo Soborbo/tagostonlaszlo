@@ -12,6 +12,7 @@ kotetek: [{"id": "hazatert-liliomok", "sorrend": 21}]
 szavak: 1273
 valogatas: 25
 jelzes: ["erőszak"]
+kepek: [{"fajl": "liliomok-1.webp", "alt": "Nyíló fehér liliomok a kék ég előtt", "szerzo": "Ralphs_Fotos", "szerzoUrl": "https://pixabay.com/users/Ralphs_Fotos-1767157/", "oldal": "https://pixabay.com/photos/lily-flower-white-lily-petals-3514352/", "forras": "Pixabay"}]
 ---
 
 – Te, szomszéd! – állította meg a kapu előtt Buda Mihály a kerékpárjáról lekászálódó Varga Danit. – Míg nem voltál itthon, jött egy nagydarab, ragyásképű ember, és az után érdeklődött, hogy laknak-e még itt Varga nevűek. Mondtam neki, hogy laknak, de éppen nincsenek itthon. Kérdeztem tőle, milyen ügyben jött, de azt mondta, hogy azt majd elmondja neked.

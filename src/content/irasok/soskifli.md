@@ -10,6 +10,7 @@ helyszin: "falu a Duna mellett, ártér"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 22}, {"id": "a-bicskafalo-csuka", "sorrend": 2}]
 szavak: 514
+kepek: [{"fajl": "soskifli-1.webp", "alt": "Frissen sült kiflik és zsemlék fonott kosárban", "szerzo": "DomPixabay", "szerzoUrl": "https://pixabay.com/users/DomPixabay-5302478/", "oldal": "https://pixabay.com/photos/baked-breads-basket-bread-basket-2313462/", "forras": "Pixabay"}]
 ---
 
 Jóska a barátom volt. Együtt jártunk iskolába, focizni, mindenhová. No meg olyan jóízű sóskifliket senki se tudott sütni a környéken, mint az ő apja. Be is lopóztunk a pékműhelybe, amikor csak tehettük. De nem erről akarok most mesélni, hanem a balul sikerült halászatunkról.

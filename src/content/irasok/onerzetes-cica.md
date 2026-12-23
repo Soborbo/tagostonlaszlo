@@ -10,6 +10,7 @@ helyszin: "Budapest, Balaton"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 14}, {"id": "durci", "sorrend": 15}]
 szavak: 1206
+kepek: [{"fajl": "onerzetes-cica-1.webp", "alt": "Hosszú szőrű tarka cirmos macska hátat fordítva ül a fűben, fejét oldalra fordítja", "szerzo": "IShootTheNews", "szerzoUrl": "https://pixabay.com/users/IShootTheNews-33005891/", "oldal": "https://pixabay.com/photos/cat-feline-furry-whiskers-pet-7732877/", "forras": "Pixabay"}]
 ---
 
 Nyár volt, afféle igazi harminc fok fölötti júliusi nyár, amikor még a kukorica levele is összesodródik esőért könyörögve. Furulyázik – mondja a parasztember és megtörli gyöngyöző homlokát. A városi meg leereszti az ablakon a redőnyt és arról tanakodik a feleségével, hová lehetne elmenekülni a forróság elől. Valamiféle enyhet adó vízpartra, vagy a hegyek közé.

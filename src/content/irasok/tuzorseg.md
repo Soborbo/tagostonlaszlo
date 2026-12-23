@@ -11,6 +11,7 @@ korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 9}]
 szavak: 1285
 valogatas: 37
+kepek: [{"fajl": "tuzorseg-1.webp", "alt": "Falusi templomtorony napraforgóföld és erdős dombok között", "szerzo": "Walkerssk", "szerzoUrl": "https://pixabay.com/users/Walkerssk-1409366/", "oldal": "https://pixabay.com/photos/sunflower-sunflowers-sunflower-field-5241526/", "forras": "Pixabay"}]
 ---
 
 Gyermekkoromban mindig irigyeltem a felnőtteket, mert ők fölmehettek a templomtoronyba, és egész nap onnét föntről nézegethették a környéket. Mi az, hogy nézegethették? Az volt a dolguk. Amint elkezdett érni a búza, elrendelték a tűzőrséget. Nappal az asszonyok, éjjel a férfiak őrködtek. Dohogtak is miatta eleget: „nem elég az adó, meg a beszolgáltatás, még a toronyba is fölrendeli az embert a tanács…” Talán ha nem lett volna kötelező, meg ha nem írták volna rá a papírra, hogy „elővezetés terhe mellett…” Csak az orvos által igazolt betegek úszhatták meg a tűzőrséget, de még őket is megnézték, valóban ágyban fekvők-e.

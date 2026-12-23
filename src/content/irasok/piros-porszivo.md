@@ -10,6 +10,7 @@ helyszin: "lakás, áruház"
 korosztaly: "felnőtt"
 szavak: 1527
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "piros-porszivo-1.webp", "alt": "Porszívó szívófeje és csöve sötét padlón, fekete-fehér felvételen", "szerzo": "jarmoluk", "szerzoUrl": "https://pixabay.com/users/jarmoluk-143740/", "oldal": "https://pixabay.com/photos/vacuum-cleaner-vacuuming-cleaning-268149/", "forras": "Pixabay"}]
 ---
 
 Nagyon unta már Fehérné, a Bori, hogy állandóan azzal cikizi a férje, hogy nem tudja beosztani a konyhapénzt. Bezzeg a húga, a Jolán tök jól bánik a manival. Most is, az ünnepek alatt három napot töltöttek valami wellness szállodában és még a félpanzió is belefért a költségekbe. Állítólag svédasztalos kaja volt. Hosszú, nagy asztalokon párolgott a melegítő edényekben kitálalt, többféle frissen főtt étel, meg hatalmas tálakon a különféle ízesítésű kolbászoktól a szalámikon át a legízletesebb holland sajtokig minden, ami szem-szájnak ingere. Annyit zabálhattak, amennyi beléjük fért. Volt olyan, aki kétszer is fordult a tányérjával. Nem cikizés ez, maga a Pista mesélte, amikor hazaértek. No, meg aztán az se mindegy, ki az a szakács, aki megfőzi azt a kaját. Mert végeredményben előbb-utóbb minden asszony megtanul főzni a saját konyháján, csak ki kell várni az idejét. Nem véletlen ám, hogy ezekben a nagy szállodákban szinte kizárólag férfi szakácsok főznek, és séfnek hívják őket.

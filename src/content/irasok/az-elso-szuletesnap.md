@@ -10,6 +10,7 @@ helyszin: "lakás és kert"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 12}, {"id": "durci", "sorrend": 13}]
 szavak: 1048
+kepek: [{"fajl": "az-elso-szuletesnap-1.webp", "alt": "Zöld szemű cirmos macska virágzó faágak között", "szerzo": "miezekieze", "szerzoUrl": "https://pixabay.com/users/miezekieze-607096/", "oldal": "https://pixabay.com/photos/cat-pet-feline-kitty-flower-tree-7204934/", "forras": "Pixabay"}]
 ---
 
 Durci ül a szekrény tetején, ott középen, a virágcsendélet alatt, és láthatóan töri a fejét valamin. Valami csibészségen, amivel fölbosszanthat vagy játékra ingerelhet bennünket. Mintha tudná, hogy ma, az első születésnapján mindent elnézünk neki. Bármit megtehet, nem zavarjuk ki hangos szóval a konyhába, nem emeljük rá a félbe hajtott újságot, sőt még a szemöldökünket se húzzuk össze mondván: „Durci, Durci, te csibész jószág, megkomolyodhatnál végre, hiszen már nagy kislány vagy!” Azt is mondhatnám, felnőtt.

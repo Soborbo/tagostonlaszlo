@@ -10,6 +10,7 @@ helyszin: "H. városa és zártkerti telek"
 korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 16}]
 szavak: 2241
+kepek: [{"fajl": "a-miniszter-ur-latogatasa-1.webp", "alt": "Kiemelt, régi ablakkeret egy fabódé falának támasztva, elburjánzott kertben", "szerzo": "estockiausdel", "szerzoUrl": "https://pixabay.com/users/estockiausdel-36852/", "oldal": "https://pixabay.com/photos/old-old-window-the-atmosphere-114120/", "forras": "Pixabay"}]
 ---
 
 Mint minden hét végén, most is a telkére igyekezett Balogh Péter. Felkötözte az öreg Trabant csomagtartójára a hét közben guberált faanyagot, mondván, hogy nagyon jó lesz az még ott valamire. Ha másra nem, hát befoltozza vele a szakadozott kerítés lyukait. Ilyen csillagászati árakon nem lehet új kerítésdrótot venni.

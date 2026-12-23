@@ -11,6 +11,7 @@ helyszin: "Magyarország"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 37}]
 szavak: 487
+kepek: [{"fajl": "takarekos-kapanyel-1.webp", "alt": "Földbe vágott kapa a nyelével", "szerzo": "Goumbik", "szerzoUrl": "https://pixabay.com/users/Goumbik-3752482/", "oldal": "https://pixabay.com/photos/equipment-outdoors-dirt-dig-2047314/", "forras": "Pixabay"}]
 ---
 
 Élni kell, takarékoskodni muszáj – mondta a pénzügyminiszter. – Különösen akkor válik alapigazsággá ez a tétel, ha más gyakorolja e nemes erényt. Melyik pénzügyminiszter mondta? Hát az éppen soron következő. Mert nálunk az a szokás, hogy a miniszterelnök megbízza XY-t, a Parlament megszavazza, ő elmondja a fenti tételt, amivel mindenki messzemenően egyetért, aztán hamarosan kiderül, hogy ez azért nem mindenkire vonatkozik, mert hogy a demokráciában is vannak egyenlőek és még egyenlőbbek. Erre aztán a pénzügyminiszter vagy levonja a konzekvenciát, vagy ha már középiskolában is gyenge volt matematikából, kirúgja a miniszterelnök. De azért nem haragszanak ám egymásra... Mosolyogva mennek együtt ebédelni a kamerák kereszttüzében, és a desszert után az expénzügyminiszter fölveszi a végkielégítését. Hát így én is mosolyognék. Mi az, hogy mosolyognék? Végigröhögném a körutat.

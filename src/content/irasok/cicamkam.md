@@ -10,6 +10,7 @@ helyszin: "lakótelepi lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 11}, {"id": "durci", "sorrend": 12}]
 szavak: 1110
+kepek: [{"fajl": "cicamkam-1.webp", "alt": "Cirmos macska néz ki egy ablak üvege mögül", "szerzo": "652234", "szerzoUrl": "https://pixabay.com/users/652234-652234/", "oldal": "https://pixabay.com/photos/cat-animal-domestic-animal-portrait-4021547/", "forras": "Pixabay"}]
 ---
 
 A hosszú, kemény tél embert és állatot egyaránt megvisel. Különösen az olyan fiatal jószágot, mint Durci, akinek még nem volt vele dolga, s fogalma sincs, mit kezdjen a fogcsikorgató hideggel, a mindent beterítő, de jéghideg paplannal, és azzal az egésszel, amit télnek neveznek az emberek. Könnyű a falusi, meg a kertes házban lakó macskáknak. Ők összebújhatnak, csapatba verődve sírhatják el nagy bánatukat a Holdnak, meg egymásnak, de mit tegyen egy ilyen emeleten lakó, szobafogságban élő cica, aki legföljebb a gazdinak nyafoghat? Ő meg vagy megérti, vagy nem.

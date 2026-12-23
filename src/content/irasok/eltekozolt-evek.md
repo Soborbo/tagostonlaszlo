@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "felnőtt"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 13}, {"id": "eltekozolt-evek", "sorrend": 8}]
 szavak: 1940
+kepek: [{"fajl": "eltekozolt-evek-1.webp", "alt": "Körzők és rajzeszközök egy rajzasztalon, tompa, kékesszürke fényben", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/tools-table-paper-compass-design-2592501/", "forras": "Pixabay"}]
 ---
 
 Csak ült a szobájában, és nézte az üres rajzállványt. Máskor is megtörtént ez vele, hiszen világéletében úgy szeretett dolgozni, hogy először maga elé képzelte a már kész épületet kerítéssel, parkkal, a teljes környezettel, és ebből bontotta le a részleteket. Most azonban nem volt papír a rajztáblán. Minek is lett volna? Senkitől se kapott megrendelést, és a feje is olyan üres volt, mint a kifüstölt méhkas. Nézte az állvány padlóba gyökerezett lábait, és kesernyésen elmosolyodott. Gyantaszagot érzett, a frissen gyalult fenyő édeskés gyantaszagát. Aztán meg a halottasház illatemlékei kavarodtak föl benne. Kesernyés krizantémok, gyertyák, művirág koszorúk, dohos gyászdrapériák... A koporsóban apja kisimult arcát látta.

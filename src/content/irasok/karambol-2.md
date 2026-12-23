@@ -10,6 +10,7 @@ helyszin: "falu a Duna mellett"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 33}]
 szavak: 536
+kepek: [{"fajl": "karambol-2-1.webp", "alt": "Kopott, rozsdás kerékpárnyereg zöld levelek előtt", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/bicycle-saddle-bicycle-saddle-wheel-1611087/", "forras": "Pixabay"}]
 ---
 
 Perzselő nyár volt. Úgy szikrázott a nap a templom rézkakasán, mintha legalábbis aranyból lett volna. A földeken dolgozók mind árnyékba húzódtak, onnan lesték az eget, nem hoz-e a szél enyhet adó felhőt. De nem hozott. A fák levele se rezdült, mi hozta volna?

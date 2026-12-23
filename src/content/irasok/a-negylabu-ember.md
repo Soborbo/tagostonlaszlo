@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 7}, {"id": "pacsirta-a-diofan", "sorrend": 18}]
 szavak: 2671
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "a-negylabu-ember-1.webp", "alt": "Idős férfi keze egy fa sétabot fogantyúján", "szerzo": "stevepb", "szerzoUrl": "https://pixabay.com/users/stevepb-282134/", "oldal": "https://pixabay.com/photos/hand-walking-stick-arm-elderly-588982/", "forras": "Pixabay"}, {"fajl": "a-negylabu-ember-2.webp", "alt": "Üres kórházi folyosó a fal mellett sorakozó székekkel", "szerzo": "cezjaw", "szerzoUrl": "https://pixabay.com/users/cezjaw-500873/", "oldal": "https://pixabay.com/photos/hospital-corridor-operating-room-484848/", "forras": "Pixabay"}]
 ---
 
 Sötét volt még a szobában, csak a televízió apró, piros készenléti fényjelzője világított szemben, a szekrénysor polcáról. Az utca felől se hallatszott különösebb zaj. Nagy ritkán egy-egy elkésett, vagy korán ébredő autós kocsija búgott föl az ablak alatt. Korán van még ─ gondolta.─ A buszok se járnak. Vissza kellene aludni, mert különben egész nap olyan bágyadt, fáradt lesz, mint egy alvajáró. Lám, az asszony is olyan édesdeden fújja mellette a kását, hogy vétek lenne fölébreszteni. Nem is teszi, ─ határozta el magában ─ csak csendben kimegy könnyíteni magán, aztán visszakéredzkedik az álmok országába.

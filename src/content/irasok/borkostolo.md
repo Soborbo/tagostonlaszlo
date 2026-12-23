@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 19}]
 szavak: 1540
 valogatas: 52
+kepek: [{"fajl": "borkostolo-1.webp", "alt": "Cserépkorsó, kis cseréppohár borral és egy kerek kenyér fehér abroszon", "szerzo": "matthiasboeckel", "szerzoUrl": "https://pixabay.com/users/matthiasboeckel-3930681/", "oldal": "https://pixabay.com/photos/loaf-wine-supper-worship-church-5045426/", "forras": "Pixabay"}]
 ---
 
 Amikor Jézus a galileai Kánában járt a tanítványaival, elújságolták neki a helybeliek, hogy nagy lakodalomra készülnek a faluban. Az egyik jómódú gazda felserdült lányát kísérik az oltár elé. A vőlegény családjának is van mit a tejbe aprítania, így aztán egész héten át tart majd a vigadalom. Több, mint száz vendéget várnak, de bőven jut majd enni-innivaló annak is, aki az úton járók közül betéved a portára. Meghívták a menyegzőre Jézus anyját, Máriát, meg a gyerekeit is.

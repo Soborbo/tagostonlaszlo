@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 14}]
 szavak: 2014
 jelzes: ["erőszak", "erős szavak"]
+kepek: [{"fajl": "a-feher-por-1.webp", "alt": "Falusi templomtorony a hajnali ködben úszó dombok között", "szerzo": "FMedic_photography", "szerzoUrl": "https://pixabay.com/users/FMedic_photography-14826015/", "oldal": "https://pixabay.com/photos/church-sunrise-fog-environment-6853164/", "forras": "Pixabay"}]
 ---
 
 Kissé fejfájósan ébredt Peregi Pongrác ezen a kora tavaszi reggelen. Mire kinyitotta a szemét, az asszony helye már üres volt az ágyban. Na persze – gondolta ‒, mondta is az este, hogy kiugrik a piacra valami friss zöldségért, mert ilyenkor, tél végén már kiürül a szervezet minden vitamintartaléka. Fel kell tölteni, mert különben az első szembe jövő influenzavírus ledönti az embert a lábáról. Biztosan így igaz, ha a Niki mondja. Okos asszony, jó asszony… A konyha, meg a vásárlás az ő dolga. Meg az efféle egészségügyi problémák is. Ő arra ügyel, hogy jól működjenek a zárak, égjen a villanykörte, és az udvaron lefolyjon az esővíz. Ezzel volt is elég vesződsége az idei télen, mert hó ugyan alig esett, de eső annyi volt, mint más években fél év alatt. Egyik front követte a másikat, csendes eső a felhőszakadást. Ki hallott már olyat, hogy decemberben belecsap a villám a gesztenyefába? Most meg pont ez történt a domboldalon, nem messze a Rátkaiék házától. Akkorát csattant, hogy még a harang is megkondult tőle a templomtoronyban.

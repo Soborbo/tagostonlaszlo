@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "tuzpiros-rozsak-aginak", "sorrend": 3}]
 szavak: 2832
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "amerigo-szerencseje-1.webp", "alt": "Poros, elhagyott padlás gerendákkal és régi faládákkal", "szerzo": "FrankyFromGermany", "szerzoUrl": "https://pixabay.com/users/FrankyFromGermany-64960/", "oldal": "https://pixabay.com/photos/ruin-lumber-decay-expired-540835/", "forras": "Pixabay"}, {"fajl": "amerigo-szerencseje-2.webp", "alt": "Használt festőecsetek csokorban, mögöttük elmosódott festmény", "szerzo": "coyot", "szerzoUrl": "https://pixabay.com/users/coyot-2009089/", "oldal": "https://pixabay.com/photos/brushes-art-paint-tool-decor-1683134/", "forras": "Pixabay"}]
 ---
 
 Tóth Pista negyvenes, kefefrizurás rajztanár volt az egyik külvárosi gimnáziumban. A diákjai csak Amerigonak becézték nagynevű névrokona után. Később a szülők is rászoktak erre a becézésre. Már csak azért is, mert egyre többen voltak a szülői értekezleten olyanok, akiket hajdan ő nevelt Picasso, Munkácsy és a többiek tiszteletére.

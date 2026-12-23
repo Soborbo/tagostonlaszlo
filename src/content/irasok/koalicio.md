@@ -10,6 +10,7 @@ kor: "1957–1989"
 helyszin: "Budapest, lakótelep"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 694
+kepek: [{"fajl": "koalicio-1.webp", "alt": "Friss zöldségekkel megrakott vesszőkosár", "szerzo": "congerdesign", "szerzoUrl": "https://pixabay.com/users/congerdesign-509903/", "oldal": "https://pixabay.com/photos/vegetables-basket-vegetable-basket-752153/", "forras": "Pixabay"}]
 ---
 
 – Alapítsunk pártot! – mondta a nejem a minap lihegve, miután fölcaplatott a lépcsőn negyedik emeleti lakásunkba, s ledobta a konyhaasztalra a bevásárlószatyrokat.

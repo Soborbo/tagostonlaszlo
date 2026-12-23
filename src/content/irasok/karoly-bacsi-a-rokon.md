@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 24}]
 szavak: 782
+kepek: [{"fajl": "karoly-bacsi-a-rokon-1.webp", "alt": "Két rozsdás szög áll ki egy öreg, repedezett deszkából.", "szerzo": "_Alicja_", "szerzoUrl": "https://pixabay.com/users/_Alicja_-5975425/", "oldal": "https://pixabay.com/photos/nail-pounded-wood-rusty-old-4157033/", "forras": "Pixabay"}]
 ---
 
 Károly bácsi szegről – végről a rokonunk volt. Olyankor szokták ezt mondani, amikor már nem tudja az ember meghatározni a rokonság fokát, hogy valaki hányadik unokatestvére, vagy melyik sógor sógorasszonyának a kisöccse. No, de nem is ez a lényeg, hiszen ilyen alapon az egész falu rokonunk volt. Csupán azon múlott a dolog, kivel akarja közülük tartani a rokonságot az ember, vagy éppen ki hajlandó rokonának vallani magát. A legtöbb kis faluban így volt ez, ahol évszázadok óta éltek együtt szinte ugyanazok a családok, s ritkaságszámba ment, ha befogadtak valahol vőnek, vagy menynek egy szomszéd falubelit. Már az is nagy szó volt, ha a bálba beengedték. De akkor nagyon illedelmesen kellett ám viselkednie, mert különben hazafelé menet megvárták a legények valamelyik utcasarkon, és úgy ellátták a baját, hogy kétszer is meggondolta, legközelebb mikor lépje át a falu határát.

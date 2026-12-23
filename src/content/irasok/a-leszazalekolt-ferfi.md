@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 1}]
 szavak: 1068
 valogatas: 72
+kepek: [{"fajl": "a-leszazalekolt-ferfi-1.webp", "alt": "Esőcseppes ablaküveg, mögötte elmosódó esti ég.", "szerzo": "Kranich17", "szerzoUrl": "https://pixabay.com/users/Kranich17-11197573/", "oldal": "https://pixabay.com/photos/rain-window-raindrop-water-wet-6243559/", "forras": "Pixabay"}]
 ---
 
 Amikor P. reggel kitekintett az ablakon, ólomszürke eget látott, és nekikeseredetten esett az eső. – Hát ez az – gondolta magában -, a front! – Mióta egyedül élt egy alig háromszor három méteres szobában, egyre rosszabbul viselte a frontátvonulásokat.

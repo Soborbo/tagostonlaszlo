@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Nagykőrös"
 korosztaly: "minden korosztály"
 szavak: 637
+kepek: [{"fajl": "a-csikosok-ezredese-1.webp", "alt": "Lovak a sík pusztán, felhős alkonyi ég és telihold alatt", "szerzo": "lecreusois", "szerzoUrl": "https://pixabay.com/users/lecreusois-25340/", "oldal": "https://pixabay.com/photos/animal-horses-mammal-nature-sky-7050010/", "forras": "Pixabay"}]
 ---
 
 Amikor 1848 októberében Kossuth megbízta Lenkey Jánost a Hunyadi huszárezred megszervezésével, ugyancsak morfondírozott magában az ezredes, miért rendelték vissza a harctérről. Ő volt az a Lenkey kapitány, aki az év tavaszán 130 huszárt vezetett haza Galíciából a magyar forradalom védelmére. „De hiszen mindenki csak dicsérte a századom vitézségét – gondolta magában. – Még az ellenség is kék farkasoknak nevezett bennünket... Kossuth azt mondta, nehéz feladatot bíz rám, és tessék, idevezényelt Nagykőrösre, hogy tanítsam meg a gatyás, lajbis paraszt-meg csikóslegényeket verekedni az ellenséggel. Ez hát az a fontos, nehéz feladat? Igazi katonának való cselekedet ezekben a nehéz időkben?”

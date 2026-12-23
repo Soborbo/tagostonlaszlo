@@ -10,6 +10,7 @@ helyszin: "Duna-part, rendelő"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 11}]
 szavak: 541
+kepek: [{"fajl": "ultimatum-1.webp", "alt": "Égő cigaretta kékes füsttel, sötét háttér előtt", "szerzo": "realworkhard", "szerzoUrl": "https://pixabay.com/users/realworkhard-23566/", "oldal": "https://pixabay.com/photos/cigarette-smoke-burning-cigarette-110849/", "forras": "Pixabay"}]
 ---
 
 Azt mondja a gégész doktornő, hogy szokjak le a dohányzásról, mert különben megmetszi a gégémet. Ez a kérés felér egy ultimátummal. Persze könnyű neki, hiszen ő sohasem dohányzott. Fogalma sincs arról, milyen földöntúli érzés langyos nyári estén kiülni a teraszra, elnézni az alattunk nyüzsgő város éppen kigyúló fényei fölött, belekortyintani a pincehideg vörösborba, és az egészet lefújni egy pofa langyos füsttel. Honnét is tudná, hiszen orvos? Már az egyetemen beleverték a kobakjába, hogy csalókák a langyosnak hitt nyári esték. Elég egy hűvös fuvallat, s máris kész a megfázás. Ha mégsem, hát jönnek a szúnyogok, vagy a lovagok. Egyik veszélyesebb, mint a másik. A vörösbor nyomorba dönt, a lovag ágyba, a dohányfüst meg gégerákot okoz. No, kis kezét csókolom, most tessék választani!

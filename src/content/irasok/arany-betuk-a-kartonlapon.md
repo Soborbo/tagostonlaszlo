@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 14}, {"id": "nomos-tassi-novellak", "sorrend": 11}, {"id": "arany-betuk-a-kartonlapon", "sorrend": 3}, {"id": "napijegy-a-holtagra", "sorrend": 1}]
 szavak: 903
 valogatas: 44
+kepek: [{"fajl": "arany-betuk-a-kartonlapon-1.webp", "alt": "Nyitott régi énekeskönyv egy templomban, félhomályban", "szerzo": "matthiaskost", "szerzoUrl": "https://pixabay.com/users/matthiaskost-15902545/", "oldal": "https://pixabay.com/photos/book-piano-church-old-vintage-6186166/", "forras": "Pixabay"}]
 ---
 
 Az első pap, akivel dolgom akadt, Szőnyeghy Sándor bácsi volt. Ő öntötte a keresztvizet a homlokomra valamikor 1942 őszén a tassi református templomban. Erről a találkozásról csak neki maradhattak emlékei, meg a család idősebb tagjainak, hiszen én abban az időben még az emberi lét legelemibb kihívásaival küzdöttem, lévén néhány hetes, vagy tán hónapos. Aztán egy légópince fából eszkábált emeletes priccse tolakszik elő ifjúkori ködös emlékeim aljáról. Attila barátommal – aki akkor lehetett négyéves, én meg kettő – ültünk a felső priccsen, egy szürke lópokrócon és főtt kukoricát szemezgettünk a fából faragott nyuszi puttonyából. Nagyon álmos lehettem, mert alig találtam a számat, s a fehér kukoricaszemek egy része végiggurult a fekete-fehér pepita flanelingemen.

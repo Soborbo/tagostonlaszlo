@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Debrecen, Buda, Eger"
 korosztaly: "felnőtt"
 szavak: 6331
+kepek: [{"fajl": "a-vilmos-huszarok-parancsnoka-1.webp", "alt": "Három régi szablya sötétkék háttéren", "szerzo": "AlLes", "szerzoUrl": "https://pixabay.com/users/AlLes-2597842/", "oldal": "https://pixabay.com/photos/saber-weapons-blade-hilt-checker-1750504/", "forras": "Pixabay"}, {"fajl": "a-vilmos-huszarok-parancsnoka-2.webp", "alt": "Üres levélpapír tollal, pecsétviasszal és pecsétnyomóval faasztalon", "szerzo": "sik-life", "szerzoUrl": "https://pixabay.com/users/sik-life-2171488/", "oldal": "https://pixabay.com/photos/letter-envelope-wax-seal-2742640/", "forras": "Pixabay"}]
 ---
 
 Az aradi várban 1850. január 31-én megtartott haditörvényszéki tárgyaláson Daubeck császári és királyi hadbíró tiszti rangja elvételére, vagyona elkobzására, lőpor és golyó általi halálra ítélte Lenkey Károly honvéd ezredest. Ezt az ítéletet Haynau táborszernagy február 15-én 12 évi vasban töltendő várfogságra változtatta. / A haditörvényszéki ítélet teljes szövege a Magyar Hírlap 1850. május 6-i számának címoldalán olvasható. /

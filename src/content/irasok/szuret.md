@@ -10,6 +10,7 @@ helyszin: "falu, szőlőhegy"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 35}]
 szavak: 722
+kepek: [{"fajl": "szuret-1.webp", "alt": "Szőlőfürt és levelek egy fakád peremén", "szerzo": "blickpixel", "szerzoUrl": "https://pixabay.com/users/blickpixel-52945/", "oldal": "https://pixabay.com/photos/press-wine-grapes-fruit-vine-475407/", "forras": "Pixabay"}]
 ---
 
 Gyermekkoromban a legnagyobb őszi ünnep a szüret volt. Tudom, ez kissé furcsán hangzik, de így igaz. Jó, tegyük hozzá a hitelesség kedvéért, hogy nekünk gyerekeknek, hiszen a felnőtteknek nagyon komoly munka volt még akkor is, ha énekeltek közben. Méghozzá olyan ünnep, amelyikhez nem kellett ünneplő ruhába öltözni, sőt még olyan igazán jól viselkedni sem. Mai szóhasználattal élve azt is mondhatnám, hogy lazíthattunk. Lazíthattunk, mert bár hétköznap volt, nem kellett iskolába menni, a szüreten ott volt az összes rokon gyerek, sőt még a nem rokonok is. Az egyetlen hátránya az volt, hogy többnyire ránk bízták a kicsiket, és ebből olykor adódtak kisebb nézeteltérések.

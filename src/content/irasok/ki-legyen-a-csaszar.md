@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "erdő"
 korosztaly: "felnőtt"
 szavak: 776
+kepek: [{"fajl": "ki-legyen-a-csaszar-1.webp", "alt": "Magas fatönk egy erdei tisztáson, ferde napsugarak fényében", "szerzo": "guvo59", "szerzoUrl": "https://pixabay.com/users/guvo59-9285194/", "oldal": "https://pixabay.com/photos/forest-trees-tribe-mushrooms-4689249/", "forras": "Pixabay"}]
 ---
 
 Meghalt a király! Éljen a király! Így szokott ez lenni minden tisztességes birodalomban, mióta halandó uralkodók ülnek az istenadta trónusokon. Ezért is fontos, hogy mindig legyen kéznél legalább egy herceg, akit rá lehet ültetni az üresen maradt aranyozott trónszékre. Aztán majd kiderül a gyászév letelte után, hogy gyászolunk, vagy ünnepelünk.

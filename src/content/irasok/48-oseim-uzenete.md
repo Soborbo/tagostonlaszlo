@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "Eger, Budapest, Zádorfalva"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 2298
+kepek: [{"fajl": "48-oseim-uzenete-1.webp", "alt": "Vastag köteg megsárgult levél és irat egy asztalon", "szerzo": "Andrys", "szerzoUrl": "https://pixabay.com/users/Andrys-439428/", "oldal": "https://pixabay.com/photos/stack-of-letters-letter-handwriting-447578/", "forras": "Pixabay"}]
 ---
 
 Jó néhány éve már – közben ő is megtért őseihez -, amikor egy nap így szólt hozzám anyám:

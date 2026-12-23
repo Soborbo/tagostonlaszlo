@@ -10,6 +10,7 @@ helyszin: "kertes ház"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 16}, {"id": "durci", "sorrend": 18}]
 szavak: 746
+kepek: [{"fajl": "egy-szal-virag-1.webp", "alt": "Kíváncsian néző macska a kerti zöld levelek mögött", "szerzo": "MINDSTEEL", "szerzoUrl": "https://pixabay.com/users/MINDSTEEL-2741880/", "oldal": "https://pixabay.com/photos/cat-pet-feline-animal-leaves-fur-6380095/", "forras": "Pixabay"}]
 ---
 
 Azt mondják, aki szeretettel neveli a gyermekét, öreg korára nevel barátot magának. Számtalanszor bebizonyosodott már e szólás igazsága, de meggyőződésem, hogy ez a tétel nemcsak a gyermekeinkre igaz. A kertész, aki naponta végigjárja az ágyásokat, s nemcsak kapál, permetez, hanem a kezével, szemével simogatja a növényeit, sokkal szebb virágokat nevel, mint aki a tudomány legújabb vívmányait hasznosítja a földjén. És aki egy állatot nevel gondos szeretettel, nem kapja-e vissza százszorosan a rá irányított szeretetét? S nem ő lesz-e több attól, amit adott?

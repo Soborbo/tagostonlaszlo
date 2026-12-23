@@ -8,6 +8,7 @@ ev: 2016
 kor: "2005–2017"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 1103
+kepek: [{"fajl": "az-istent-kereso-ember-1.webp", "alt": "Fénysugarak törnek át a ködös, sötét fenyőerdőn", "szerzo": "pixifant", "szerzoUrl": "https://pixabay.com/users/pixifant-2995268/", "oldal": "https://pixabay.com/photos/sunbeams-forest-fog-trees-woods-1547273/", "forras": "Pixabay"}]
 ---
 
 Isten keresése egyidős az emberiséggel. Létének okát, értelmét és lehetőségeit kutatja, mert nem fogadja el a puszta létezés tényét ok és cél nélkül. Ez pedig Isten, a Világegyetem megteremtője és mozgásban tartója, a cél, eszköz és akarat egy személyben. Szellemi és fizikai valóság anélkül, hogy az emberi értelem konkrét formába öltöztethetné. Pedig az ember alapvető tulajdonsága a tapasztalatszerzés, a környezete minél szélesebb körű feltárása, megismerése, értelmezése és hasznosítása.

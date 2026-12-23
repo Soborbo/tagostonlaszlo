@@ -10,6 +10,7 @@ helyszin: "Budapest"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 40}]
 szavak: 845
+kepek: [{"fajl": "gazdagne-lanya-1.webp", "alt": "Régi fekete tárcsás telefon világos háttér előtt", "szerzo": "analogicus", "szerzoUrl": "https://pixabay.com/users/analogicus-8164369/", "oldal": "https://pixabay.com/photos/phone-dial-technology-historical-4464687/", "forras": "Pixabay"}]
 ---
 
 Gazdagné lánya anyányivá serdült, férjhez kéne adni. Igen, ám, de kihez? Ez a gond nyomasztotta immár hónapok óta az ügyvezető manager nagyságos asszonyt, de bárhogy törte is azt az okos, nagy fejét, nem találta meg az igazi megoldást. Vegyen neki egy jóképű fiatal képviselőt, akiből még akár minisztert is lehet csinálni némi segítséggel? Vagy eleve egy minisztert? No igen, de mi a biztosíték arra, hogy négy év múlva miniszterelnök lesz belőle? Igaz, hogy a csodák korát éljük, de néha abból is megárt a sok...

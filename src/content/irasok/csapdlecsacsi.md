@@ -10,6 +10,7 @@ helyszin: "vidéki kisváros"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 11}, {"id": "pacsirta-a-diofan", "sorrend": 19}]
 szavak: 1923
+kepek: [{"fajl": "csapdlecsacsi-1.webp", "alt": "Szűk, kihalt kisvárosi utca kopott házak között, kövezett csatornával", "szerzo": "Tama66", "szerzoUrl": "https://pixabay.com/users/Tama66-1032521/", "oldal": "https://pixabay.com/photos/road-houses-city-village-old-town-6881040/", "forras": "Pixabay"}]
 ---
 
 **–** Raboljunk bankot – mondta a pattanásos arcú Sárosi Pista és az orrát felhúzva afféle félmosollyal várta a barátja reagálását.

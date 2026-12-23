@@ -10,6 +10,7 @@ helyszin: "városi lakás"
 korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 2}]
 szavak: 1060
+kepek: [{"fajl": "aniko-1.webp", "alt": "Kopott játékmackó támaszkodik az esőcseppes ablaknál", "szerzo": "Laney5569", "szerzoUrl": "https://pixabay.com/users/Laney5569-2477194/", "oldal": "https://pixabay.com/photos/raining-teddy-bear-stuffed-toy-toy-7617837/", "forras": "Pixabay"}]
 ---
 
 Reggel borongós hangulatban ébredtem. A macskák egész éjjel hancúroztak a padláson. Mintha házibulit tartottak volna. Alig hogy abbahagyták, a szomszéd kezdte el bőgetni a motorját. Indulni akart valahová, az öreg járgány meg hol indult, hol nem. Fogalmam sincs, meddig jutott vele, de az én szememből sikerült végképp kivernie az álmot. No, meg a rosszkedvemet is megalapozta vele.

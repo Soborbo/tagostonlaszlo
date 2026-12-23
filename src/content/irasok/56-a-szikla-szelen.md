@@ -10,6 +10,7 @@ helyszin: "sziklapárkány a mindenség szélén"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 30}]
 szavak: 965
+kepek: [{"fajl": "56-a-szikla-szelen-1.webp", "alt": "Lemenő nap a felhőtenger fölött", "szerzo": "macayran", "szerzoUrl": "https://pixabay.com/users/macayran-3105531/", "oldal": "https://pixabay.com/photos/sunset-clouds-sky-sun-sunlight-1670219/", "forras": "Pixabay"}]
 ---
 
 Az öregember egy kiugró sziklapárkány szélén ült és a távolban szikrázó csillagokat figyelte. Úgy érezte, hogy ha kinyújtaná értük a karját, bármelyiket elérhetné. Elérhetné, de minek? Mit kezdene vele itt a mindenség szélén? Különben is fáradt, reszket a karja, meg a lábai, nincs már kedve utána járni, milyen is a mindenség vége. No, igen, a mindenség vége, vagy a semmi kezdete? Mert a tudós elmék azt mondják, hogy a vég az egyben valami más kezdete. Mert hogy a világ már csak úgy van megalkotva, hogy a vég a végtelenbe torkollik. De vajon tényleg vég nélküli a végtelen, vagy csak nem találtak nevet a végtelenen túlinak? No, és ez a sziklapárkány, amelyiken most légtornász módjára egyensúlyoz, ez a határ melyik oldalán található? Még a minden, már a semmi, vagy akár a névtelen?

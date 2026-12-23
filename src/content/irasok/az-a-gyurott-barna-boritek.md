@@ -10,6 +10,7 @@ helyszin: "Budapest, Óbuda"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "bumerang", "sorrend": 16}, {"id": "hazatert-liliomok", "sorrend": 16}]
 szavak: 1341
+kepek: [{"fajl": "az-a-gyurott-barna-boritek-1.webp", "alt": "Zsineggel átkötött régi, kézzel írt levelek és lapok köteg", "szerzo": "margarita_kochneva", "szerzoUrl": "https://pixabay.com/users/margarita_kochneva-11806996/", "oldal": "https://pixabay.com/photos/text-letter-old-letters-retro-4095909/", "forras": "Pixabay"}]
 ---
 
 Eltemettük Kopré Jóskát, Móricz Zsigmond egykori mindenesét. Nem kapott díszsírhelyet a Farkasréti temető művész parcellájában, sem posztumusz Kossuth – díjat, csak két négyzetmétert a Kerepesi temető félreeső sarkában a széltől zúgatott nyárfák alatt. Ennek is csak a felét, mert néhány éve már ott alussza örök álmát élete párja, a Mama. Igen, így becézte a feleségét, aki – amíg a betegség otthon nem tartotta – oly gyakran elkísérte az irodalmi estekre, s hallgatta a fenegyerek Jóska gyémántként csiszolt verseit. Mert afféle fenegyerek volt ő, aki a nagydorogi zsellérsorról indult neki, hogy megmássza az Olympost, és feljutott a csúcsra. Most is látom őt, amint fekete csikós pörgekalapját félrevágva, görbebotját szorongatva nekivág a pesti körútnak.

@@ -10,6 +10,7 @@ helyszin: "lakótelep"
 korosztaly: "felnőtt"
 szavak: 499
 jelzes: ["erőszak"]
+kepek: [{"fajl": "egy-kisgyermek-panaszai-1.webp", "alt": "Kopott piros tricikli egy kisgyerek lábával, hátulról", "szerzo": "Soledadsnp", "szerzoUrl": "https://pixabay.com/users/Soledadsnp-1798197/", "oldal": "https://pixabay.com/photos/child-tricycle-play-drive-bike-1217246/", "forras": "Pixabay"}]
 ---
 
 Bosszantó, mennyire nem hagyják kibontakozni az embert, ha gyerek. Pedig hát mi nagyon sokszor okosabb dolgokat művelünk, mint a felnőttek. Itt van például a szomszédban a Józsi bácsi, meg a Manci néni. Rájuk azt mondják; okos felnőttek. No hiszen... A múltkor a Józsi bácsi nagyon fáradtan jött haza. A Manci néni is mondta, hogy alig áll a lábán. Én is voltam már így, előfordul az emberrel. Annyit fociztunk, meg bújócskáztunk a barátaimmal, hogy estére kelve alig álltam a lábamon. Mondta is az anyu, hogy „vacsora, fürdés, aztán mars az ágyba!” Nem mondom, én is nyűgösködtem egy kicsit, mert férfiember nem szívesen ismeri be a gyöngeségét, de ezért én még soha nem verekedtem.

@@ -9,6 +9,7 @@ kor: "1945–1956"
 helyszin: "Balinka, falusi kovácsműhely"
 korosztaly: "minden korosztály"
 szavak: 856
+kepek: [{"fajl": "szurke-1.webp", "alt": "Patkó és kalapács egy üllőn", "szerzo": "Foto-Rabe", "szerzoUrl": "https://pixabay.com/users/Foto-Rabe-715168/", "oldal": "https://pixabay.com/photos/horseshoe-glow-farrier-happiness-1516273/", "forras": "Pixabay"}]
 ---
 
 Lenkey nagyapám nagyon értett a lovak patkolásához. Nemhiába tartották a környék legjobb kovácsának. Nem is volt a faluban olyan ló, amelyik az ő patkójával sántikált volna. No de hiszen becsülettel megtanulta ő a mesterségét, meg volt módja gyakorolni is. Nemcsak a gazdák jártak hozzá vasaltatni, hanem a sok kordés is, akik a bányánál dolgoztak.

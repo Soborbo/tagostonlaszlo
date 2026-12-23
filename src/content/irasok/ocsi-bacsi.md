@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "eltekozolt-evek", "sorrend": 20}]
 szavak: 1505
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "ocsi-bacsi-1.webp", "alt": "Üres csónak a Balatonon naplemente után", "szerzo": "Bergadder", "szerzoUrl": "https://pixabay.com/users/Bergadder-20679/", "oldal": "https://pixabay.com/photos/lake-boat-sunset-lake-balaton-2914292/", "forras": "Pixabay"}]
 ---
 
 Esteledett, amikor Berendék hazaérkeztek. Délben kellett elhagyniuk az üdülőt. Igaz, a takarítónő már tizenegy órakor ott toporgott a szobájuk előtt, de Berend úr tizenkettőig bérelte a helyiséget, így aztán éberen figyelte az órát, nehogy egy perccel is megrövidítsék. Végtére is a szerződés az szerződés, és az üzleti életben rendnek kell lennie. Ő sem fizethet ezer helyett kilencszázkilencvenkilenc forint adót.

@@ -12,6 +12,7 @@ kotetek: [{"id": "menedek", "sorrend": 2}]
 szavak: 1083
 valogatas: 27
 jelzes: ["erős szavak", "erőszak"]
+kepek: [{"fajl": "esik-1.webp", "alt": "Esőcseppes ablaküveg mögött elmosódó városi házak", "szerzo": "Pexels", "szerzoUrl": "https://pixabay.com/users/Pexels-2286921/", "oldal": "https://pixabay.com/photos/buildings-droplets-drops-glass-1867550/", "forras": "Pixabay"}]
 ---
 
 Az egyre sűrűsödő esőcseppek vékony, szaggatott vonalat rajzolnak a villamos koszos ablaküvegére. A tarkód minden fékvisításra összerándul, mintha nem is hozzád tartozna. Külön életet él. Zsibbad, sajog, benne dübörög, zakatol a villamos, meg az egész bomlott város. Legszívesebben a kerekek alá löknéd, és röhögnél rajta, amint sárgás piros, mocskos péppé dagasztja a botrányokra éhes csodálkozók döngölő pislogása.

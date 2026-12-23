@@ -10,6 +10,7 @@ helyszin: "rét, falu széle"
 korosztaly: "kamasz (12–18)"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 1}]
 szavak: 703
+kepek: [{"fajl": "a-lo-1.webp", "alt": "Fekete ló vágtat a réten, mögötte dombok", "szerzo": "Atlantios", "szerzoUrl": "https://pixabay.com/users/Atlantios-4957810/", "oldal": "https://pixabay.com/photos/horse-stallion-equine-equestrian-6351668/", "forras": "Pixabay"}]
 ---
 
 A ló két lábra állt és fölnyerített. Hosszú, fekete sörényét meglobogtatta a szél. Két hátsó lábán és a nyakán kidagadtak az erek. Várt. Türelmetlenül topogva nézett a rét szélén guggoló fehérre meszelt, piros cserepes házak felé.

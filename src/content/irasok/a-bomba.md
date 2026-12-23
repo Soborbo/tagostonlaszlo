@@ -10,6 +10,7 @@ helyszin: "falu, domboldali erdő"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 16}, {"id": "pacsirta-a-diofan", "sorrend": 5}]
 szavak: 2243
+kepek: [{"fajl": "a-bomba-1.webp", "alt": "Vén, terebélyes fa mohos gyökerekkel egy dombtetőn", "szerzo": "jplenio", "szerzoUrl": "https://pixabay.com/users/jplenio-7645255/", "oldal": "https://pixabay.com/photos/tree-nature-wood-landscape-plant-3249744/", "forras": "Pixabay"}]
 ---
 
 A Pista gyerek, a Balláék középső fia, aki a keresztúri gimnáziumba jár, a minap talált egy bombát az erdőben. Az apja, a Jani mondta így, hogy az erdőben találta, különben meg a fene tudja, hol, merre császkálnak ezek a mai suhanc kölykök azzal a francos okos telefonnal a fülükön, amelyikkel még fényképezni is lehet. No, mindegy, az ő dolguk, de mostanában a tévéhíradó is tele van ezekkel a második világháborús bombákról, meg aknákról szóló tudósításokkal, amiket az építkezéseknél emelnek ki az árokásó gépek, szántás közben forgatnak ki a traktorok. Csak azt nem értem, hol voltak ezek a bombák hetven évig, hogy mindegyikre most találnak rá. Persze az is lehet, hogy eddig is találtak bombákat, csak nem kötötték az orrunkra a dolgot. Most meg ott az a rengeteg tévé csatorna a sok nyikhaj riporterével, és mindegyik valami szenzációt akar mutatni. Talán ezért van annyi lakástűz, közlekedési baleset, meg gyilkosság is mostanában.

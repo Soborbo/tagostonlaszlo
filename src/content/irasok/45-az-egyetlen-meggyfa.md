@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "a-negylabu-ember", "sorrend": 15}]
 szavak: 972
 valogatas: 50
+kepek: [{"fajl": "45-az-egyetlen-meggyfa-1.webp", "alt": "Fehér virágfürtök egy gyümölcsfa ágán, lágy fényben", "szerzo": "RuslanSikunov", "szerzoUrl": "https://pixabay.com/users/RuslanSikunov-11647343/", "oldal": "https://pixabay.com/photos/spring-bloom-flowers-garden-cherry-10063884/", "forras": "Pixabay"}]
 ---
 
 Tavaszodott. Eltűntek a kertekből az utolsó makacs hófoltok is. Az egyre világosabb kék égen egymásba hömpölygő bárányfelhők váltották fel a hópelyhektől terhes, sötét borulást. És észak helyett délről fújt a langyos szellő. Bodor Péter kinézett az ablakon, megvakarta lisztes üstökét és halkan odaszólt asszonyának:

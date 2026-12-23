@@ -11,6 +11,7 @@ helyszin: "Budapest, Rákosmente"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "arany-betuk-a-kartonlapon", "sorrend": 7}, {"id": "eltekozolt-evek", "sorrend": 24}]
 szavak: 1061
+kepek: [{"fajl": "46-koltozes-hoesesben-1.webp", "alt": "Lila krókuszbimbók a friss hóban", "szerzo": "HelgaKa", "szerzoUrl": "https://pixabay.com/users/HelgaKa-2849566/", "oldal": "https://pixabay.com/photos/crocus-flowers-snow-ice-plants-7842797/", "forras": "Pixabay"}]
 ---
 
 Március… Rügyfakasztó, esőáztatta március. A költöző madarak hónapja… Vagy éppen hófelhőkergető, mint amikor Keresztúrra költöztünk húsz évvel ezelőtt. Március elseje volt nyolcvanhétben. Úgy gondoltuk, akkorra már elolvad a hó, panyókára vethetjük a kabátot,és ragyogó napsütésben kocsikázhatunk át Újpalotáról. Néhány nappal előbb még ezzel kecsegtetett az időjárás. Aztán fordult egyet a szél, és a költözködés napján elkezdett esni a hó.

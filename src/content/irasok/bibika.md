@@ -9,6 +9,7 @@ kor: "időtlen"
 helyszin: "falu"
 korosztaly: "gyerek (6–12)"
 szavak: 775
+kepek: [{"fajl": "bibika-1.webp", "alt": "Fehér-cirmos macska és csíkos kölyökkutya egymás mellett a szabadban", "szerzo": "rohitink", "szerzoUrl": "https://pixabay.com/users/rohitink-76998/", "oldal": "https://pixabay.com/photos/pet-cute-animal-domestic-mammal-3157961/", "forras": "Pixabay"}]
 ---
 
 Bibika, a kis cirmos szőrgomolyag szinte véletlenül került hozzánk. A szomszédék Cirmijének a kölyke volt. Három kiscicát hagytak meg a hatból. Az egyiket azért, hogy Jóskának, a szomszéd fiúnak legyen játszópajtása, a másik kettőt meg odaígérték valakinek. Amikor eljött értük az új gazdájuk, a kis fekete kandúrt nagy szeretettel rakta bele a fedeles kosárba, de a cirmos nem kellett neki.

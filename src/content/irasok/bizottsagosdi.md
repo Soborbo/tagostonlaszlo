@@ -10,6 +10,7 @@ helyszin: "hivatal"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 27}]
 szavak: 568
+kepek: [{"fajl": "bizottsagosdi-1.webp", "alt": "Üres tárgyalóterem hosszú faasztallal és barna bőrszékekkel", "szerzo": "patricksommer", "szerzoUrl": "https://pixabay.com/users/patricksommer-6021945/", "oldal": "https://pixabay.com/photos/meeting-conference-meet-teamwork-2548826/", "forras": "Pixabay"}]
 ---
 
 Végre megalakult a Bizottságok Munkáját Véleményező Bizottság. Én lettem az elnöke. Mindkettő fölöttébb időszerű volt már. Mert ugye annyi a bizottság, hogy kell egy szerv, amelyik ellenőrzi, koordinálja a munkájukat. Aztán meg az is tarthatatlan állapot volt, hogy minden kollégának volt már bizottsága, csak nekem nem. Miért pont én legyek bizottságtalan? Néhány rosszindulatú egyén már azt kezdte el híresztelni, hogy alacsonyabb beosztásba helyeznek, mert hogy nekem még egy albizottság se jutott. Sőt, arról kezdtek suttogni a hátam mögött, hogy kegyvesztetté válok. Most aztán törülgethetik a szemüket: az enyém a legfontosabb bizottság.

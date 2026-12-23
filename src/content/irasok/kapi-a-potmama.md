@@ -10,6 +10,7 @@ helyszin: "falu, baromfiudvar"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 17}]
 szavak: 637
+kepek: [{"fajl": "kapi-a-potmama-1.webp", "alt": "Pihés kiscsibék egy kövön és körülötte a fűben.", "szerzo": "MrsBrown", "szerzoUrl": "https://pixabay.com/users/MrsBrown-692504/", "oldal": "https://pixabay.com/photos/jugs-ornithology-fauna-animal-farm-2652695/", "forras": "Pixabay"}]
 ---
 
 Tavasszal, amikor a falusi udvarok megteltek csirke csipogással, nagyanyám körül is megélénkült a világ. A piacra igyekvő parasztasszonyok máskor is be-bekiabáltak a kiskapuból; nem kell-e tejföl, túró a konyhára. Most azonban fedeles kosárral jöttek nyájas szóval kérni, nem kappanyolná-e meg a baromfiudvarban fölösleges kiskakasokat, mert az én nagyanyám nemcsak a sütéshez, főzéshez értett, hanem a szárnyasok operálásához is.

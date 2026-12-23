@@ -10,6 +10,7 @@ helyszin: "kis lakás, gyári műhely"
 korosztaly: "felnőtt"
 szavak: 890
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-ko-forog-tovabb-1.webp", "alt": "Forgó köszörűkő és szikrák egy műhelyben", "szerzo": "emkanicepic", "szerzoUrl": "https://pixabay.com/users/emkanicepic-7638451/", "oldal": "https://pixabay.com/photos/grinding-machine-flying-sparks-3398503/", "forras": "Pixabay"}]
 ---
 
 Fáradt és ideges vagyok. Ülök a széken, a rádió mellett, és nem akarok gondolni semmire. Pihenni akarok. Súlytalanul, gondtalanul, süketen és vakon; pi-hen-ni! Jó lenne most valami határtalanul nagy és nyugodt vízen hanyatt feküdni, sütkérezni a napon és elúszni az ismeretlen, véget nem érő semmibe.

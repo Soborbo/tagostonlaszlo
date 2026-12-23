@@ -10,6 +10,7 @@ helyszin: "piac és gyümölcsös"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 25}]
 szavak: 290
+kepek: [{"fajl": "a-futyulos-barack-1.webp", "alt": "Érett sárgabarackok a faágon, zöld levelek között", "szerzo": "1010888", "szerzoUrl": "https://pixabay.com/users/1010888-1010888/", "oldal": "https://pixabay.com/photos/apricots-apricot-tree-fruit-yellow-824626/", "forras": "Pixabay"}]
 ---
 
 Jancsi, és Pisti, a két tizenkét éves kamasz nagyon szerette a gyümölcsöt. Akár reggeltől estig elmajszolgatták volna az ízletes barackot, cseresznyét, málnát, vagy ami éppen adódott. Csakhogy elég ritkán adódott, mert egyikük szüleinek se volt telke, ahová gyümölcsfát ültethettek volna. A piacon meg olyan drágán mérték, hogy csak néha napján jutott egy-egy kiló anyu bevásárlószatyrába.

@@ -10,6 +10,7 @@ kor: "1990–2004"
 helyszin: "Budapest külvárosa"
 korosztaly: "idősebb felnőtt (50+)"
 szavak: 555
+kepek: [{"fajl": "kulvarosi-karacsony-96-1.webp", "alt": "Egyetlen égő gyertya a sötétben.", "szerzo": "41330", "szerzoUrl": "https://pixabay.com/users/41330-41330/", "oldal": "https://pixabay.com/photos/light-memorial-isolated-wax-1551386/", "forras": "Pixabay"}]
 ---
 
 „...nagy, álmos dzsungel volt a lelkem / s háltak az utcán...”– írta József Attila több, mint hat évtizeddel ezelőtt. A mi lelkünk is álmos dzsungel itt, a város peremén ’96 karácsonyán. Kialudtuk a nagy eufóriát, s rá kellett ébrednünk, hogy az álmok álmok maradtak, a szavak tovaszálltak, s bár kies mezőinkről elnyargaltak a merániak, Tiborc asztalára nem jutott több kenyér.

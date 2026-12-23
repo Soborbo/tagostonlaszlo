@@ -10,6 +10,7 @@ helyszin: "orvosi rendelő, Duna"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 11}]
 szavak: 1036
+kepek: [{"fajl": "sporthorgasz-1.webp", "alt": "Két horgászbot a párás folyó partján napkeltekor", "szerzo": "szjeno09190", "szerzoUrl": "https://pixabay.com/users/szjeno09190-702158/", "oldal": "https://pixabay.com/photos/dawn-river-summer-drava-602849/", "forras": "Pixabay"}]
 ---
 
 A múlt héten elmentem az orvosomhoz, mert olyan nyugtalanító érzés fészkelte be magát a tudatomba, mintha beteg lennék. Nagy baj ám ez az én pozíciómban, mert egy osztályvezetőt alulról is fúrnak, meg fölülről is faragnak Ha beteg, akár a helyét is megfúrják, s csak a végén veszik észre, hogy ott sincs...

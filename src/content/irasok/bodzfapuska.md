@@ -10,6 +10,7 @@ helyszin: "falu"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "nomos-tassi-novellak", "sorrend": 19}, {"id": "a-bicskafalo-csuka", "sorrend": 23}]
 szavak: 802
+kepek: [{"fajl": "bodzfapuska-1.webp", "alt": "Érett fekete bodzabogyók ágon, napfényben", "szerzo": "Antranias", "szerzoUrl": "https://pixabay.com/users/Antranias-50356/", "oldal": "https://pixabay.com/photos/elderberries-black-berry-elder-7416116/", "forras": "Pixabay"}]
 ---
 
 Jancsi a szomszédunkban lakott, és négy évvel volt idősebb nálam. Az apja kötélgyártó mesterként kereste a kenyerét. Nagy bálákban hozták hozzájuk a kócot. Gyakran elnézegettem, amint a nagy, vaskefén húzogatja a rostokat. El is magyarázta, miért teszi. A kenderszálak kiegyenesednek a vasfogak között, kihullik belőlük a törmelék, meg az apró, törött szálak. Ebből a megtisztított kenderből lehet igazán erős kötelet fonni. Ő úgy nevezte, hogy kártolja a kendert. Bizonyosan igaza volt, de mi csak azt mondtuk rá, hogy a Jani bácsi fésüli a szakállát. Hát persze, hiszen amint ott hajlongott a sűrű vasfogak fölött, pont úgy festett, mintha a szakálla lobogna. Pedig minden reggel megborotválkozott.

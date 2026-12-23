@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "országút, vidéki kisváros, Budapest"
 korosztaly: "felnőtt"
 szavak: 660
+kepek: [{"fajl": "brek-1.webp", "alt": "Régi autórádió egy fapolcon, téglafal előtt", "szerzo": "pixel2013", "szerzoUrl": "https://pixabay.com/users/pixel2013-2364555/", "oldal": "https://pixabay.com/photos/car-radio-retro-generations-past-4672254/", "forras": "Pixabay"}]
 ---
 
 A vidéki kisváros utcáján éppen a vasútállomásra igyekeztem, amikor megállt a járda mellett egy kocsi, és rég nem látott barátom, Bendegúz ugrott ki belőle lelkedezve.

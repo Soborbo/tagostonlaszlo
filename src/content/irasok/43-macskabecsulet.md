@@ -10,6 +10,7 @@ helyszin: "város, lakás"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "csendelet-tigrissel", "sorrend": 9}, {"id": "durci", "sorrend": 10}]
 szavak: 1191
+kepek: [{"fajl": "43-macskabecsulet-1.webp", "alt": "Fonott kosárban összegömbölyödve alvó macska", "szerzo": "Chikilino", "szerzoUrl": "https://pixabay.com/users/Chikilino-9126931/", "oldal": "https://pixabay.com/photos/cat-pet-feline-animal-fur-sleep-6514584/", "forras": "Pixabay"}]
 ---
 
 Van az úgy, hogy az ember nem tudja eldönteni, melyik ujját harapja, mert mindegyik neki fáj. Így történt ez Durcival is. Kandúrként kapta a nejem az egyik kolléganőjétől, és amikor már teljesen belopta magát a szívünkbe ez az okos, játékos, bohém kis szőrgombóc, Maris néni, a szomszédasszonyunk kiderítette róla, hogy nőstény. Gyönyörű szép cicalány, akiért a kandúrok hamarosan szét fogják rágni a küszöbünket. No, de ez a dolognak csak az egyik oldala. Mit kezdjünk a születendő kiscicákkal?

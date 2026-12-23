@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "bumerang", "sorrend": 13}]
 szavak: 1829
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "don-jani-1.webp", "alt": "Vasúti sínpár fut a lemenő nap felé a síkságon", "szerzo": "pixifant", "szerzoUrl": "https://pixabay.com/users/pixifant-2995268/", "oldal": "https://pixabay.com/photos/railway-rocks-sunset-sun-sunlight-1555348/", "forras": "Pixabay"}]
 ---
 
 Az öreg vasutas a sarokasztalnál ült, és az öklére támasztotta az állát. Előtte a kisfröccs szinte érintetlen. A cigaretta is csak füstölgött a hamutartóban. „Háromszázötven kilométer egy óra alatt...” motyogta maga elé. „Ez már egy repülőgépnek is becsületére válna... Egy olyan kis motoros gépnek...”

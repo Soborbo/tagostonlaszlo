@@ -10,6 +10,7 @@ helyszin: "hétvégi telek, bungaló"
 korosztaly: "gyerek (6–12)"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 26}]
 szavak: 542
+kepek: [{"fajl": "erzsike-poszatai-1.webp", "alt": "Apró poszáta egy zuzmós ágon", "szerzo": "Erik_Karits", "szerzoUrl": "https://pixabay.com/users/Erik_Karits-15012370/", "oldal": "https://pixabay.com/photos/willow-warbler-leaf-warbler-bird-8071471/", "forras": "Pixabay"}]
 ---
 
 – Ezek a randa verebek már megint összepiszkították a teraszt – zsörtölődött Erzsike anyja egyik tavaszi reggelen kilépve a bungaló ajtaján. – Nem győzöm letakarítani róla a koszt. – Aztán seprőt ragadott, és indulatosan nekiállt a rendteremtésnek. Közben a cirokseprőt magasra emelve ekképp fenyegette meg a széldeszka alatt fészkelő betolakodókat:

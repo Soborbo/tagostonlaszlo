@@ -10,6 +10,7 @@ helyszin: "kert"
 korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 31}]
 szavak: 1747
+kepek: [{"fajl": "58-akacvirag-1.webp", "alt": "Fehér akácfürtök csüngenek az ágról, elmosódott zöld háttér előtt", "szerzo": "KIMDAEJEUNG", "szerzoUrl": "https://pixabay.com/users/KIMDAEJEUNG-7703165/", "oldal": "https://pixabay.com/photos/acacia-flowers-flowers-wildflowers-7196434/", "forras": "Pixabay"}]
 ---
 
 A kertben üldögéltek a kispadon, és a fák ágain fecserésző rigók énekét hallgatták. Ösztönösen kereste egymást a két öreg kéz, és egymásba kulcsolódott, amint összetalálkoztak. A nap éppen lebukóban volt a nyugati ég alján. Körötte fehér felhők fodrozódtak, és mintha valami piros tóba temetnék, közéjük fröccsent egy-egy bíborszín napsugár.

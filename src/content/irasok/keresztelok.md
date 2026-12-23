@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harangszo-elott", "sorrend": 17}]
 szavak: 2500
 jelzes: ["erőszak"]
+kepek: [{"fajl": "keresztelok-1.webp", "alt": "Két barna ló a párás reggeli legelőn", "szerzo": "ulleo", "szerzoUrl": "https://pixabay.com/users/ulleo-1834854/", "oldal": "https://pixabay.com/photos/horses-meadow-pasture-animals-haze-3747374/", "forras": "Pixabay"}]
 ---
 
 Nagy útra készülődött Fülöp apostol Samária városában. Miután Péter és János elvitte hozzájuk a Lélek ajándékát, alaposan megszaporodott a gyülekezet létszáma. Nemcsak zsidók, hanem görögök és más népek fiai is sorra megkeresztelkedtek és Jézus követőivé váltak. Nagy szerepe volt ebben Fülöpnek, aki Jeruzsálemből érkezve hirdette köztük Isten igéjét, meg Krisztus cselekedeteit. Hatalmat adott neki az Úr ahhoz is, hogy felmutassa a jeleket, amelyek őt Istenhez kötik. Tisztátalan lelkeket űzött ki a megszállottakból, sántákat, vakokat, bénákat gyógyított, s beszéde örömmel töltötte be a város lakóinak szívét. Úgy gondolta, hogy ha a városban ilyen nagy megértéssel és hittel fogadják Jézust, a többi samáriai helységbe is el kell vinnie, s hirdetnie kell az emberek között az evangéliumot. Izrael Istenét, és az Ő törvényeit ismerték a samáriaiak. Jézust, a Messiást kellett felmutatni nekik, az üdvajándékot és az újszövetséget, melyet az Úr az emberekkel kötött.

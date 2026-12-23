@@ -13,6 +13,7 @@ kotetek: [{"id": "pacsirta-a-diofan", "sorrend": 9}]
 szavak: 1559
 valogatas: 58
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "kulvarosi-jarat-1.webp", "alt": "Esőverte ablaküveg mögött elmosódó esti közlekedési lámpák", "szerzo": "AveCalvar", "szerzoUrl": "https://pixabay.com/users/AveCalvar-17265152/", "oldal": "https://pixabay.com/photos/windshield-rain-glass-surface-5366584/", "forras": "Pixabay"}]
 ---
 
 Az utas leszállt a hátsó ajtón. A sofőr hosszan csengetett, megvárta, míg az elsőn felszáll a botját szorongató, idős férfi. Azt is megvárta, míg kezeli a jegyét, csak aztán pörgette föl menetkészen a motort. Már csukódott befelé a hátsó ajtó két szárnya, amikor egy csizmás női láb jelent meg a szűkülő résben. Azután egy táskát tartó kéz ragadta meg a kapaszkodót és a sofőr rokonságát pocskondiázó női fej tolakodott elő a lépcsőn. A kocsi fékje jól vizsgázott. Az utasok mind rábólintottak.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "harom-drama", "sorrend": 2}]
 szavak: 13902
 jelzes: ["erős szavak", "erőszak", "szexuális utalások"]
+kepek: [{"fajl": "ramazuri-1.webp", "alt": "Rozsdás üst kövekre állítva, alatta fahasábok, mögötte magas fű.", "szerzo": "jackmac34", "szerzoUrl": "https://pixabay.com/users/jackmac34-483877/", "oldal": "https://pixabay.com/photos/cauldron-cooking-rust-907406/", "forras": "Pixabay"}, {"fajl": "ramazuri-2.webp", "alt": "Üres kerti asztal és székek, rajtuk és körülöttük lehullott őszi levelek.", "szerzo": "RitaE", "szerzoUrl": "https://pixabay.com/users/RitaE-19628/", "oldal": "https://pixabay.com/photos/fall-beer-garden-chairs-tables-2842347/", "forras": "Pixabay"}]
 ---
 
 / *színmű két részben /*

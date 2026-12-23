@@ -10,6 +10,7 @@ helyszin: "falu, szőlőhegy"
 korosztaly: "minden korosztály"
 kotetek: [{"id": "a-bicskafalo-csuka", "sorrend": 36}]
 szavak: 970
+kepek: [{"fajl": "jani-bacsi-a-tuzolto-1.webp", "alt": "Sötét fapipa világos vásznon", "szerzo": "ConstantLorelai", "szerzoUrl": "https://pixabay.com/users/ConstantLorelai-4026560/", "oldal": "https://pixabay.com/photos/pipe-brown-canvas-old-design-2193716/", "forras": "Pixabay"}]
 ---
 
 Nagyapámmal nagyon szerettem a szőlőbe járni. Különösen nyár vége felé, amikor már elkezdett zsendülni a szőlő. Ilyenkor kézen fogott, odavezetett az éppen akkor érő tőkéhez. A bicskájával levágta a legszebb fürtöt, aztán leültünk a borozdahátra, és csipegettük a mézédes szemeket. Mindig mesélt hozzá valamit. A tőkék között ugrándozó vadnyulakról, a fák ágain csiripelő verebekről, a búbos bankáról, melyet oly sokszor megcsodáltam.

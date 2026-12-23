@@ -10,6 +10,7 @@ helyszin: "kisváros, vendéglő"
 korosztaly: "felnőtt"
 szavak: 2763
 jelzes: ["erős szavak", "szexuális utalások"]
+kepek: [{"fajl": "csaladfa-1.webp", "alt": "Régi fekete-fehér fényképek egy fadobozban", "szerzo": "olkbp", "szerzoUrl": "https://pixabay.com/users/olkbp-1013994/", "oldal": "https://pixabay.com/photos/old-vintage-retro-box-people-791756/", "forras": "Pixabay"}, {"fajl": "csaladfa-2.webp", "alt": "Megterített kerti asztal poharakkal, szalvétákkal és virágokkal", "szerzo": "Pitsch", "szerzoUrl": "https://pixabay.com/users/Pitsch-3124612/", "oldal": "https://pixabay.com/photos/party-garden-party-garden-dinner-3655712/", "forras": "Pixabay"}]
 ---
 
 Csak ült az ágyban és nem akarta elhinni, hogy hat óra van, mégsem csörög a vekker. Nem kell gyorsan kiugrani az ágyból, félhülyén kitámolyogni a fürdőszobába, jéghideg vízben mosakodni, hogy fölébredjen, aztán a langyosban fogat mosni, aztán reggelit készíteni. Aztán gyorsan fölrakni a sminket, hogy mégis valahogy kinézzen az ember lánya… Mindeközben irigykedve nézni, hogy a Gergő átfordul a másik oldalára, és édesdeden horkol tovább. Nem tagadja, hogy ilyenkor utálja a férjét. No persze könnyű neki, ő már öt éve nyugdíjban van. Most meg már ő is. Egy hete nem kell hatkor ébrednie, nem kell rohanni a buszhoz, nem kell elviselni a sok hülye, hisztis kolléganőt, meg a buta, esetlen ügyfeleket. Kár is tovább ragozni a dolgot, Ő IS NYUGDÍJAS LETT.

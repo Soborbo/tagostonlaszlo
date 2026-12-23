@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Arad, vár"
 korosztaly: "felnőtt"
 szavak: 3793
+kepek: [{"fajl": "a-suszterinas-1.webp", "alt": "Rusztikus fa műhely cipészszerszámokkal, munkapaddal és székekkel", "szerzo": "alandsmann", "szerzoUrl": "https://pixabay.com/users/alandsmann-25753869/", "oldal": "https://pixabay.com/photos/workshop-cobbler-boat-tools-work-7106787/", "forras": "Pixabay"}, {"fajl": "a-suszterinas-2.webp", "alt": "Boltíves kőfalú helyiség rácsos ablakkal, a padlón beeső fénnyel", "szerzo": "martex5", "szerzoUrl": "https://pixabay.com/users/martex5-11007080/", "oldal": "https://pixabay.com/photos/castle-light-prison-gratings-3925038/", "forras": "Pixabay"}]
 ---
 
 / színmű egy felvonásban /

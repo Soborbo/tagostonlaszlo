@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 16}, {"id": "napijegy-a-holtagra", "sorrend": 22}]
 szavak: 1419
 valogatas: 35
+kepek: [{"fajl": "a-lovak-allva-almodnak-1.webp", "alt": "Lovak legelnek a fakerítés mögött a ködös hajnali réten", "szerzo": "FotoRieth", "szerzoUrl": "https://pixabay.com/users/FotoRieth-837884/", "oldal": "https://pixabay.com/photos/horses-grazing-ranch-sunrise-5716127/", "forras": "Pixabay"}]
 ---
 
 – Alszol, öreg? – fordult a férje felé az asszony. Megigazította feje alatt a kispárnát, és lélekben felkészült a nagy beszélgetésre.

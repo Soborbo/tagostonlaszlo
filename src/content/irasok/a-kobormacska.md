@@ -9,6 +9,7 @@ kor: "1957–1989"
 helyszin: "szőlőhegyi hétvégi ház"
 korosztaly: "minden korosztály"
 szavak: 840
+kepek: [{"fajl": "a-kobormacska-1.webp", "alt": "Fiatal cirmos macska néz felfelé a drótkerítés mellett", "szerzo": "rihaij", "szerzoUrl": "https://pixabay.com/users/rihaij-2145/", "oldal": "https://pixabay.com/photos/cat-kitten-puss-mackerel-tiger-cat-1366167/", "forras": "Pixabay"}]
 ---
 
 A kapu zörgésére egy cirmos macska futott át a teraszon. Legalább tizenöt méterre volt tőlünk, nem sokat láthattunk belőle. Nekem a soványsága tűnt föl, és rögtön arra gondoltam, hogy az eresz alatt fészkelő verebekre vadászik. Laci fiam, aki négyéves volt ezen a nyáron, rögtön a nyomába eredt. Szerette volna megsimogatni a cicát. Ő azonban koránt sem volt hozzá ekkora bizalommal. Bárhogy hívta, csalogatta is, nem volt hajlandó előbújni a biztonságot jelentő bokrok közül. A duzzogás, sírás se segített. Legföljebb annyit, hogy jó ideig hárman kerestük a szökevényt. Mindhiába.
