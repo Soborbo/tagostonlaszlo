@@ -128,6 +128,11 @@
   .sor-szam { flex: none; width: 24px; padding-top: 3px; color: var(--color-halvany); font-variant-numeric: tabular-nums; }
   /* Amíg egy íráshoz nincs kép, a sor csak szöveg. */
   .sor-kep { flex: none; align-self: flex-start; width: 34%; max-width: 220px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; }
+  /* Telefonon a kép teljes szélességben a cím fölé kerül. */
+  @media (width < 640px) {
+    .sor { flex-wrap: wrap; gap: 14px 8px; }
+    .sor-kep { order: -1; width: 100%; max-width: none; }
+  }
 
   /* Kötetek */
   .csempe { display: block; color: var(--color-szoveg); text-decoration: none; }

@@ -1,5 +1,5 @@
 ---
-import { kisKep, irasMeta, type Iras } from '../data/irasok';
+import { kisKep, nagyKep, irasMeta, type Iras } from '../data/irasok';
 interface Props { iras: Iras; szam?: number; ajanlo?: boolean; cimszint?: 'h2' | 'h3' }
 const { iras, szam, ajanlo = true, cimszint: Cim = 'h3' } = Astro.props;
 const d = iras.data;
@@ -7,7 +7,7 @@ const d = iras.data;
 
 <a href={`/irasok/${iras.id}`} class="sor">
   {szam && <span class="sor-szam">{szam}.</span>}
-  {d.kepek[0] && <img class="sor-kep" src={kisKep(d.kepek[0].fajl)} alt="" width="480" height="320" loading="lazy" decoding="async" />}
+  {d.kepek[0] && <img class="sor-kep" src={kisKep(d.kepek[0].fajl)} srcset={`${kisKep(d.kepek[0].fajl)} 480w, ${nagyKep(d.kepek[0].fajl)} 1200w`} sizes="(width < 640px) calc(100vw - 48px), 220px" alt="" width="480" height="320" loading="lazy" decoding="async" />}
   <div class="min-w-0 flex-1">
     <Cim class="sor-cim">{d.title}</Cim>
     <p class="adat mt-1">{irasMeta(d)}</p>
