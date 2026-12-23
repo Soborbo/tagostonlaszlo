@@ -4,6 +4,7 @@ import IrasSor from '../components/IrasSor.astro';
 import Dijak from '../components/Dijak.astro';
 import { mindenIras, kotetIrasai, irasMeta, temaLista } from '../data/irasok';
 import { kotetek } from '../data/kotetek';
+import { honlapAdat } from '../data/keresoadat';
 
 const irasok = await mindenIras();
 const [elso, ...tobbi] = irasok.slice(0, 5);
@@ -20,7 +21,7 @@ const velemenyek = [
 ];
 ---
 
-<Layout title="Kezdőlap" description="T. Ágoston László író, újságíró (1942-2017) hivatalos weboldala." kep="/images/hero-bg.jpg">
+<Layout title="Kezdőlap" description="T. Ágoston László író, újságíró (1942-2017) hivatalos weboldala." kep="/images/hero-bg.jpg" adat={[honlapAdat]}>
   <section class="hos">
     <img
       class="hos-kep leul"
