@@ -4,6 +4,7 @@ import Borito from '../../components/Borito.astro';
 import IrasSor from '../../components/IrasSor.astro';
 import { mindenIras, kotetIrasai } from '../../data/irasok';
 import { kotetek } from '../../data/kotetek';
+import { kotetAdat } from '../../data/keresoadat';
 
 export async function getStaticPaths() {
   const irasok = await mindenIras();
@@ -15,7 +16,7 @@ export async function getStaticPaths() {
 const { kotet, irasok } = Astro.props;
 ---
 
-<Layout title={kotet.cim} description={`${kotet.cim} (${kotet.ev}), ${kotet.tipus}: ${irasok.length} írás a szerző sorrendjében.`} kep={kotet.borito}>
+<Layout title={kotet.cim} description={`${kotet.cim} (${kotet.ev}), ${kotet.tipus}: ${irasok.length} írás a szerző sorrendjében.`} kep={kotet.borito} adat={[kotetAdat(kotet, `/konyvek/${kotet.id}/`)]}>
   <section class="oldal keret md:grid md:grid-cols-[minmax(200px,300px)_1fr] gap-x-10 lg:gap-x-[72px] items-start">
     <div class="max-w-[200px] md:max-w-none mb-8 md:mb-0"><Borito kotet={kotet} nagy /></div>
     <div class="min-w-0">

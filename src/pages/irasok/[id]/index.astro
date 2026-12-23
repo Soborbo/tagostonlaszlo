@@ -8,6 +8,7 @@ import KotetLapozo from '../../../components/KotetLapozo.astro';
 import TovabiIrasok from '../../../components/TovabiIrasok.astro';
 import { mindenIras, irasMeta, olvasasiIdo, nagyKep } from '../../../data/irasok';
 import { kotetek, kotetNev } from '../../../data/kotetek';
+import { irasAdat } from '../../../data/keresoadat';
 
 export async function getStaticPaths() {
   return (await mindenIras()).map((iras) => ({ params: { id: iras.id }, props: { iras } }));
@@ -25,7 +26,7 @@ const kaphato = kotetek.find((k) => k.rendelheto && k.borito && d.kotetek.some((
 const jelzes = d.jelzes.length > 0 && `Felnőtteknek ajánljuk (${d.jelzes.join(', ')})`;
 ---
 
-<Layout title={d.title} description={d.ajanlo} kep={d.kepek[0] ? nagyKep(d.kepek[0].fajl) : konyv?.borito}>
+<Layout title={d.title} description={d.ajanlo} kep={d.kepek[0] ? nagyKep(d.kepek[0].fajl) : konyv?.borito} adat={[irasAdat(iras, konyv)]}>
   {fejezetek.length > 0 ? (
     <article class="oldal keret">
       <div class="flex flex-wrap items-center gap-x-[72px] gap-y-9">
