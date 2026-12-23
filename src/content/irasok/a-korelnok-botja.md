@@ -12,6 +12,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tukorponty-a-harangozonak", "sorrend": 8}, {"id": "napijegy-a-holtagra", "sorrend": 14}]
 szavak: 1280
 jelzes: ["erős szavak"]
+kepek: [{"fajl": "a-korelnok-botja-1.webp", "alt": "Üres rendelői váróterem székekkel", "szerzo": "aldineiderios", "szerzoUrl": "https://pixabay.com/users/aldineiderios-1849769/", "oldal": "https://pixabay.com/photos/clinic-front-desk-architecture-1198337/", "forras": "Pixabay"}]
 ---
 
 Az öreg Patonai a hatvanötödik születésnapjára kapott egy csinos görbebotot. Öreg ám az a roggyant lábú nénikéd – szokta mondogatni, ha szóba kerül a kora –, pedig hát akár honnét nézzük is a dolgot, mióta meghalt az apja, ő lett a korelnök a családban. Mennyivel szebb ez a szó, hogy körelnök, mint mondjuk az öreg, a vén, az idős… Nem is beszélve az aggról, meg a hasonló, már-már becsmérlő kifejezésekről. A korelnök, az igen. Abban benne van a megbecsülés, a családi demokrácia, meg minden. Mert nem mindegy ám, hogy milyen alapokra épül föl egy család. Mármint az igazi család, amelyikben anya is van, meg apa is, aztán meg nagyszülők, sőt rokonok, akik nemcsak egy-egy temetés alkalmával találkoznak. Hanem mikor? No igen, ez szinte megválaszolhatatlan kérdés manapság. Mert ma már nem úgy van ám, mint régen, hogy összetoljuk az asztalokat, aztán körül üljük vagy harmincan. A nagycsalád. Elütjük egy birka lábát, a Pista sógor megnyúzza, a Jani sógor megfőzi a nagy bográcsban, a Lajosék hozzák a bort a hegyről, a Bori keresztanyám segít sütni, a Mari sógorasszony megterít a lányaival…

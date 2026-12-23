@@ -10,6 +10,7 @@ helyszin: "Budapest, lakótelep"
 korosztaly: "felnőtt"
 szavak: 3911
 jelzes: ["szexuális utalások", "erős szavak"]
+kepek: [{"fajl": "peter-es-julia-1.webp", "alt": "Egyetlen kulcs sötét faasztalon, meleg fényben", "szerzo": "cosmix", "szerzoUrl": "https://pixabay.com/users/cosmix-592642/", "oldal": "https://pixabay.com/photos/key-table-chrome-brown-key-1243758/", "forras": "Pixabay"}, {"fajl": "peter-es-julia-2.webp", "alt": "Talpas pohár borostyánszínű itallal kopott faasztalon", "szerzo": "ClickerHappy", "szerzoUrl": "https://pixabay.com/users/ClickerHappy-324082/", "oldal": "https://pixabay.com/photos/cognac-wine-wine-glass-glass-498513/", "forras": "Pixabay"}]
 ---
 
 *(hangjáték)*

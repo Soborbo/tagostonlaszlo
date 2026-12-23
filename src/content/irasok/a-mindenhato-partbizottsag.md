@@ -10,6 +10,7 @@ helyszin: "Budapest, Csepel"
 korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 6}]
 szavak: 771
+kepek: [{"fajl": "a-mindenhato-partbizottsag-1.webp", "alt": "Régi írógép és egy füzet kopott faasztalon, felülről nézve", "szerzo": "AnnieSpratt", "szerzoUrl": "https://pixabay.com/users/AnnieSpratt-4900708/", "oldal": "https://pixabay.com/photos/vintage-typewriter-plant-book-2168174/", "forras": "Pixabay"}]
 ---
 
 Emléktöredékek újságírói pályámról

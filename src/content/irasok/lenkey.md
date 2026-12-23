@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Arad, várbörtön"
 korosztaly: "felnőtt"
 szavak: 686
+kepek: [{"fajl": "lenkey-1.webp", "alt": "Rácsos, boltíves ablak vastag kőfalban, sötét helyiségből nézve", "szerzo": "MariamS", "szerzoUrl": "https://pixabay.com/users/MariamS-130196/", "oldal": "https://pixabay.com/photos/prison-captivity-jail-freedom-726662/", "forras": "Pixabay"}]
 ---
 
 Az aradi vár börtöncellává alakított földszinti szobájában ült egy koszos priccsen. Tábornoki atillája gyűrött, pecsétes, a rangjelzés helyén felfeslett a varrás. Szeme alatt az átvirrasztott éjszakák szarkalábai, hosszú, hajdan nyalkán pödört bajsza belelóg ápolatlan szakállába. Révedező tekintettel mered maga elé, mint aki minden erejével el akarja feledni a jelent, hogy a múltból merítsen erőt az eljövendő borzalmak elviseléséhez.

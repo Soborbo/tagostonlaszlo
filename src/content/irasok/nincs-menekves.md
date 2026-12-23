@@ -10,6 +10,7 @@ helyszin: "Eger és Pest közötti út, pesti fogadó"
 korosztaly: "felnőtt"
 kotetek: [{"id": "hazatert-liliomok", "sorrend": 17}]
 szavak: 1308
+kepek: [{"fajl": "nincs-menekves-1.webp", "alt": "Lámpás hintó két lóval, éjszaka, kőfalak közötti macskaköves úton", "szerzo": "garten-gg", "szerzoUrl": "https://pixabay.com/users/garten-gg-201217/", "oldal": "https://pixabay.com/photos/winter-coach-castle-cold-surreal-589600/", "forras": "Pixabay"}]
 ---
 
 Köllő őrnagy szállásáról már fogolyként indult Lenkey Károly Pestre. Egy fiatal őrmester ült mellé a kocsiba. Hetyke bajszú, sudár legény volt. Az őrnagy a nevét is megmondta, de olyan kacifántos név volt, tele dzsékkel, meg egyéb fura mássalhangzó torlódásokkal, hogy ő bizony azonnal el is felejtette. Megelégedett annyival, hogy a keresztneve Josef.

@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 39}]
 szavak: 526
 jelzes: ["erőszak"]
+kepek: [{"fajl": "tiszteletdij-3-1.webp", "alt": "Szivar üveg hamutálon, mellette egy pohár vörös ital", "szerzo": "StockSnap", "szerzoUrl": "https://pixabay.com/users/StockSnap-894430/", "oldal": "https://pixabay.com/photos/cigar-smoking-ashtray-wine-glass-925825/", "forras": "Pixabay"}]
 ---
 
 Morcz Tihamér, az Átver-Lek Kft. alapító ügyvezető igazgatója felhörpintette a reggeli fél liter kávéját, aztán két szivar közt átnézte a Csödértesítőt. Elégedett mosollyal nyugtázta, hogy a hitelezője, és a legádázabb konkurense is felkerült a kimúlt cégek listájára.

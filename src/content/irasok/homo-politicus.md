@@ -9,6 +9,7 @@ kor: "időtlen"
 korosztaly: "felnőtt"
 kotetek: [{"id": "a-kiraly-nem-meztelen", "sorrend": 28}]
 szavak: 582
+kepek: [{"fajl": "homo-politicus-1.webp", "alt": "Üres elnökségi asztal mikrofonokkal, piros függöny előtt", "szerzo": "somorgado", "szerzoUrl": "https://pixabay.com/users/somorgado-1485773/", "oldal": "https://pixabay.com/photos/living-room-conference-red-1032999/", "forras": "Pixabay"}]
 ---
 
 A *Homo Politicus* a *Homo Sapiens* (ember) fajához tartozó, annak *Minimus Deus* (kisisten) alfajába sorolható élőlény. Az alfajba sorolásról évezredek óta folyik a vita a tudósok körében. Egyes, magukat függetlennek valló természettudósok szerint a Homo Politicus bizonyos mutációi kétséget kizáróan a *puhatestűek* rendjébe sorolhatók, mivel semmiféle jel nem mutatható ki náluk a csontozat azon elemének kifejlődésére, amit a köznyelv gerincnek nevez. A vita végleges és megnyugtató lezárására mindeddig nem kerülhetett sor, mert e nézet vallói rövid életűnek bizonyultak fenti tételük bizonyításához. A Homo Politicus ugyanis soha nem független, s ha érdekeit bárki által sértve érzi, hajlamos arra, hogy függővé tegye ellenfelét akár egy kenderkötél által is.

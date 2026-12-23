@@ -11,6 +11,7 @@ korosztaly: "felnőtt"
 kotetek: [{"id": "menedek", "sorrend": 4}]
 szavak: 2437
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "furcsa-szerelem-1.webp", "alt": "Szürke téli vasútállomás szétágazó sínekkel és piros jelzővel", "szerzo": "GoranH", "szerzoUrl": "https://pixabay.com/users/GoranH-3989449/", "oldal": "https://pixabay.com/photos/semaphore-railway-station-snowy-3126309/", "forras": "Pixabay"}]
 ---
 
 Fölült az ágyban, aztán mintha mindegy lenne, újra elnyújtózott. Tenyerébe fektette a lány csupasz mellét, és a fülébe súgta:

@@ -9,6 +9,7 @@ kor: "19. század"
 helyszin: "Galícia, Arad"
 korosztaly: "felnőtt"
 szavak: 200
+kepek: [{"fajl": "lenkey-szerelme-1.webp", "alt": "Megsárgult, kézzel írt régi levéllapok", "szerzo": "Nile", "szerzoUrl": "https://pixabay.com/users/Nile-598962/", "oldal": "https://pixabay.com/photos/paper-writing-old-antique-write-623167/", "forras": "Pixabay"}]
 ---
 
 Az osztrák-magyar monarchia hadseregének katonái közül (főleg a tisztek és tiszthelyettesek) nagyon sokan abból az országból „vettek maguknak feleséget”, ahol a csapattestük állomásozott. Lenkey János századában is 25 nős huszár volt. Nem véletlen, hiszen 16 évre sorozták ezeket a katonákat.

@@ -11,6 +11,7 @@ korosztaly: "idősebb felnőtt (50+)"
 kotetek: [{"id": "tapicskolo", "sorrend": 7}]
 szavak: 1420
 jelzes: ["szexuális utalások"]
+kepek: [{"fajl": "szexnovella-1.webp", "alt": "Tál érett málna és egy bögre a kerti asztalon", "szerzo": "JillWellington", "szerzoUrl": "https://pixabay.com/users/JillWellington-334088/", "oldal": "https://pixabay.com/photos/fruit-raspberries-berry-snack-2665615/", "forras": "Pixabay"}]
 ---
 
 A külső megfog, a belső megtart, a jó szex hozzáláncol. Valahol a facebookon olvasta Baranyai ezt a bölcs bejegyzést, és mélységesen egyetértett vele. Az alatta lévő grafika is vonzotta a férfiszemet. Tűzrőlpattant, csinos ördöglányka csábító mosollyal, alig semmiben. Úgy érezte, a teljes élettapasztalata igazolja az ismeretlen szerző állítását. Az pedig nem kevés, hiszen már ingyen utazik a vasúton is.
